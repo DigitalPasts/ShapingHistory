@@ -1,0 +1,57 @@
+\documentclass[9pt,twocolumn,twoside]{pnas-new}
+\templatetype{pnasresearcharticle}
+\setboolean{displaywatermark}{false}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{FreeSans}
+\setmonofont{DejaVu Sans Mono}[Scale=0.85]
+\makeatletter
+\renewcommand{\titlefont}{\sffamily\bfseries\fontsize{22pt}{24pt}\selectfont}
+\renewcommand{\dropcapfont}{\sffamily\bfseries\fontsize{26pt}{28pt}\selectfont}
+\makeatother
+\usepackage{longtable,booktabs,array,calc}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newlength{\cslhangindent}\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}\setlength{\csllabelwidth}{2em}
+\newlength{\cslentryspacingunit}\setlength{\cslentryspacingunit}{\parskip}
+\newenvironment{CSLReferences}[2]{\setlength{\parindent}{0pt}\normalfont\sffamily\fontsize{6}{8}\selectfont
+  \ifodd #1\let\oldpar\par\def\par{\hangindent=\cslhangindent\oldpar}\fi\setlength{\parskip}{#2\cslentryspacingunit}}{}
+\newcommand{\CSLBlock}[1]{#1\hfill\break}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{#1}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{#1}\break}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\setcounter{secnumdepth}{0}
+
+\title{$title$}
+\author[a,b,1]{Shai Gordin}
+\author[c]{Danielle Kapon Epshtain}
+\author[d]{Morris Alper}
+\author[c]{Michael Fire}
+\affil[a]{Department of Land of Israel Studies and Archaeology, Ariel University, Ariel 40700, Israel}
+\affil[b]{Digital Humanities and Social Sciences Hub, Open University of Israel, Ra'anana 4353701, Israel}
+\affil[c]{Department of Software and Information Systems Engineering, Ben-Gurion University of the Negev, Be'er Sheva 8410501, Israel}
+\affil[d]{Affiliation to confirm}
+\leadauthor{Gordin}
+\significancestatement{$significance$}
+\authorcontributions{S.G. conceived the research, provided Assyriological and diplomatic expertise, performed the historical analysis and wrote the paper; D.K.E. designed and implemented the machine learning models and performed data analysis; M.A. (role to confirm); M.F. supervised the computational methodology. All authors reviewed the paper. (Draft wording, to confirm.)}
+\authordeclaration{The authors declare no competing interest.}
+\correspondingauthor{\textsuperscript{1}To whom correspondence should be addressed. E-mail: shaigo@ariel.ac.il}
+\keywords{$keywords$}
+
+\begin{abstract}
+$abstract$
+\end{abstract}
+
+\dates{Draft compiled on \today. Version B of the guide-based rebuild; not for circulation.}
+\doi{\url{www.pnas.org/cgi/doi/10.1073/pnas.XXXXXXXXXX}}
+
+\begin{document}
+\maketitle
+\thispagestyle{firststyle}
+\ifthenelse{\boolean{shortarticle}}{\ifthenelse{\boolean{singlecolumn}}{\abscontentformatted}{\abscontent}}{}
+
+$body$
+
+
+
+\end{document}
