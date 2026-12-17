@@ -1,0 +1,13 @@
+panel,event,side,id,site,genre,bce,dist
+B,Sulgi 39,before,P117374,Umma,Administrative,2064,0.97
+B,Sulgi 39,before,P130659,Umma,Administrative,2058,1.4
+B,Sulgi 39,before,P200890,Umma,Administrative,2062,1.42
+B,Sulgi 39,after,P129065,Umma,Administrative,2046,0.86
+B,Sulgi 39,after,P104315,Puzriš-Dagan,Administrative,2036,0.87
+B,Sulgi 39,after,P406519,Girsu,Administrative,2051,0.87
+C,Hammurabi 1763,before,P266781,Nippur,Legal,1769,1.25
+C,Hammurabi 1763,before,P262060,Sippar-Yahrurum,Legal,1772,1.35
+C,Hammurabi 1763,before,P267113,Nippur,Legal,1776,1.44
+C,Hammurabi 1763,after,P249642,Larsa,Business / Contracts,1762,1.2
+C,Hammurabi 1763,after,P249622,Larsa,Business / Contracts,1745,1.37
+C,Hammurabi 1763,after,P262117,Nippur,Legal,1762,1.42
