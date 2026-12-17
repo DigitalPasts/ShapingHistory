@@ -1,0 +1,141 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix pdo: <http://n2t.net/ark:/99152/> .
+@prefix cdli: <https://cdli.earth/periods/> .
+
+cdli:3 skos:prefLabel "Uruk IV"@en ;
+    skos:exactMatch pdo:p07ffbfz8rq ;
+    skos:broadMatch pdo:p08m57hcq7b ;
+    skos:relatedMatch pdo:p0m64td23dg ;
+    skos:relatedMatch pdo:p0m64tdczcn ;
+    skos:broadMatch pdo:p03wskdt55s .
+
+cdli:4 skos:prefLabel "Uruk III"@en ;
+    skos:exactMatch pdo:p07ffbf3bb5 ;
+    skos:closeMatch pdo:p08m57hvj75 ;
+    skos:relatedMatch pdo:p08m57hcq7b ;
+    skos:closeMatch pdo:p0m64tddbc7 ;
+    skos:broadMatch pdo:p03wskdt55s .
+
+cdli:5 skos:prefLabel "Proto-Elamite"@en ;
+    skos:exactMatch pdo:p07ffbfn97j ;
+    skos:closeMatch pdo:p08m57hskps ;
+    skos:closeMatch pdo:p0m64tdc53b ;
+    skos:broadMatch pdo:p03wskddbqj .
+
+cdli:6 skos:prefLabel "ED I-II"@en ;
+    skos:exactMatch pdo:p07ffbfd3w3 ;
+    skos:narrowMatch pdo:p08m57hw3wm ;
+    skos:narrowMatch pdo:p08m57hv8mb ;
+    skos:narrowMatch pdo:p0m64tdzs88 ;
+    skos:narrowMatch pdo:p0m64td7xqg ;
+    skos:broadMatch pdo:p03wskdsdnb .
+
+cdli:7 skos:prefLabel "ED IIIa"@en ;
+    skos:exactMatch pdo:p07ffbfx3sh ;
+    skos:broadMatch pdo:p08m57hwzn2 ;
+    skos:broadMatch pdo:p0m64tdfq8d ;
+    skos:broadMatch pdo:p03wskdsdnb .
+
+cdli:8 skos:prefLabel "ED IIIb"@en ;
+    skos:exactMatch pdo:p07ffbfjtm2 ;
+    skos:broadMatch pdo:p08m57hwzn2 ;
+    skos:broadMatch pdo:p0m64tdfq8d ;
+    skos:broadMatch pdo:p03wskdsdnb .
+
+cdli:9 skos:prefLabel "Ebla"@en ;
+    skos:exactMatch pdo:p07ffbfh6rb ;
+    skos:broadMatch pdo:p0m64tdz5dr ;
+    skos:broadMatch pdo:p03wskdvwkb .
+
+cdli:10 skos:prefLabel "Old Akkadian"@en ;
+    skos:exactMatch pdo:p07ffbfs7xt ;
+    skos:exactMatch pdo:p08m57hjhm5 ;
+    skos:closeMatch pdo:p0m64td7whf ;
+    skos:broadMatch pdo:p03wskdbvmg .
+
+cdli:13 skos:prefLabel "Lagash II"@en ;
+    skos:exactMatch pdo:p07ffbf9qf7 ;
+    skos:exactMatch pdo:p08m57h5crt ;
+    skos:relatedMatch pdo:p0m64td7whf ;
+    skos:relatedMatch pdo:p0m64tdkfpr ;
+    skos:broadMatch pdo:p03wskdbvmg .
+
+cdli:15 skos:prefLabel "Ur III"@en ;
+    skos:exactMatch pdo:p07ffbfhfkn ;
+    skos:exactMatch pdo:p08m57hn3w3 ;
+    skos:exactMatch pdo:p0m64tdkfpr ;
+    skos:broadMatch pdo:p03wskdbvmg .
+
+cdli:16 skos:prefLabel "Early Old Babylonian"@en ;
+    skos:exactMatch pdo:p07ffbftf7p ;
+    skos:closeMatch pdo:p08m57h9fsj ;
+    skos:broadMatch pdo:p08m57h2xz4 ;
+    skos:closeMatch pdo:p0m64tdw8bh ;
+    skos:broadMatch pdo:p03wskdr7sw .
+
+cdli:17 skos:prefLabel "Old Assyrian"@en ;
+    skos:exactMatch pdo:p07ffbfm56z ;
+    skos:exactMatch pdo:p08m57hxqkt ;
+    skos:relatedMatch pdo:p0m64tdw8bh ;
+    skos:broadMatch pdo:p03wskdr7sw ;
+    skos:relatedMatch pdo:p03wskdnzgc .
+
+cdli:18 skos:prefLabel "Old Babylonian"@en ;
+    skos:exactMatch pdo:p07ffbfw885 ;
+    skos:closeMatch pdo:p08m57h2xz4 ;
+    skos:exactMatch pdo:p0m64td859f ;
+    skos:broadMatch pdo:p03wskdr7sw .
+
+cdli:19 skos:prefLabel "Middle Hittite"@en ;
+    skos:exactMatch pdo:p07ffbf8qk6 ;
+    skos:closeMatch pdo:p08m57h2cd7 ;
+    skos:relatedMatch pdo:p08m57hcgzq ;
+    skos:closeMatch pdo:p03wskdcmjz ;
+    skos:closeMatch pdo:p03wskd2qsd .
+
+cdli:20 skos:prefLabel "Middle Babylonian"@en ;
+    skos:exactMatch pdo:p07ffbfch4f ;
+    skos:closeMatch pdo:p08m57hjzt9 ;
+    skos:narrowMatch pdo:p08m57hbdv4 ;
+    skos:exactMatch pdo:p0m64tdpvjc ;
+    skos:narrowMatch pdo:p0m64td282s ;
+    skos:broadMatch pdo:p03wskdfpqr .
+
+cdli:21 skos:prefLabel "Middle Assyrian"@en ;
+    skos:exactMatch pdo:p07ffbfnbsj ;
+    skos:exactMatch pdo:p08m57hg7gf ;
+    skos:narrowMatch pdo:p0m64tdcjqh ;
+    skos:narrowMatch pdo:p0m64td9rbc ;
+    skos:broadMatch pdo:p03wskdfpqr .
+
+cdli:22 skos:prefLabel "Middle Elamite"@en ;
+    skos:exactMatch pdo:p07ffbfknpj ;
+    skos:closeMatch pdo:p08m57hkvbk ;
+    skos:exactMatch pdo:p0m64tdvvtt ;
+    skos:broadMatch pdo:p03wskddbqj .
+
+cdli:23 skos:prefLabel "Neo-Assyrian"@en ;
+    skos:exactMatch pdo:p07ffbfzf7k ;
+    skos:exactMatch pdo:p08m57htgkc ;
+    skos:exactMatch pdo:p0m64td6qd2 ;
+    skos:relatedMatch pdo:p03wskd58xv ;
+    skos:relatedMatch pdo:p03wskdxgnx .
+
+cdli:35 skos:prefLabel "Neo-Babylonian"@en ;
+    skos:exactMatch pdo:p07ffbfqvg7 ;
+    skos:exactMatch pdo:p08m57h3sk2 ;
+    skos:closeMatch pdo:p0m64tdt67n ;
+    skos:broadMatch pdo:p03wskdxgnx .
+
+cdli:26 skos:prefLabel "Achaemenid"@en ;
+    skos:exactMatch pdo:p07ffbfrzfw ;
+    skos:exactMatch pdo:p08m57hsmnr ;
+    skos:closeMatch pdo:p0m64td3htc ;
+    skos:exactMatch pdo:p03wskds5dn .
+
+cdli:27 skos:prefLabel "Hellenistic"@en ;
+    skos:exactMatch pdo:p07ffbfhnns ;
+    skos:narrowMatch pdo:p0m64tds5x4 ;
+    skos:narrowMatch pdo:p0m64td75gp ;
+    skos:closeMatch pdo:p03wskd4rpp ;
+    skos:broadMatch pdo:p03wskddwzm .

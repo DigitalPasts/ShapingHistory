@@ -13,6 +13,7 @@ gzipped (`pandas.read_csv` reads them as they are).
 | `derived/turning_points/` | Dated counts, candidate testability, Hammurabi cells, group scan | scripts 94, 98-98k, 99 |
 | `derived/archives/` | Shape groups across and within archives | script 99b |
 | `derived/old_assyrian/` | Revised Eponym List (REL), eponym dates of Old Assyrian tablets, OARE genre and object type | scripts 37h, 37i |
+| `derived/periodo/` | Corpus period labels linked to PeriodO (CDLI, British Museum, EAMENA, Pleiades definitions), per pair and per tablet, with SKOS match types | script 110 |
 
 ## Inputs (download into `$SH_WORK`)
 
@@ -30,6 +31,7 @@ gzipped (`pandas.read_csv` reads them as they are).
 | OARE published texts | Deep Past Challenge release (Kaggle, deep-past-initiative-machine-translation) | **not redistributed**; see below |
 | Revised Eponym List | Barjamovic, Hertel and Larsen 2012, PIHANS 120, Appendix 1, transcribed in `derived/old_assyrian/rel_bhl2012.csv` | cite the book |
 | Seshat Equinox-2020 | seshatdatabank.info (70) | CC BY-NC-SA |
+| PeriodO dataset | [perio.do](https://perio.do), `https://data.perio.do/d.json` (110) | CC0 |
 
 ## Withheld or reduced
 
