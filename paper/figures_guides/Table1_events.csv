@@ -1,0 +1,11 @@
+event,type,year,n_before,n_after,vae_excess,vae_q,vae_museum_q,vae_power_at_Puzris-Dagan,dino_excess,dino_q,dino_museum_q,dino_power_at_Puzris-Dagan
+"Urukagina, Lagaš (c. 2351)",reform,2351,439,362,0.71,0.002,0.001,0.99,0.47,0.003,0.003,0.88
+Šulgi year 21 (2072),reform,2072,19,235,0.06,0.421,,0.2,0.61,0.035,,0.14
+Puzriš-Dagan founded (2054),foundation,2054,1306,12798,0.71,0.002,0.001,1.0,0.48,0.003,0.003,1.0
+Ibbi-Suen year 3 (2024),collapse,2024,14048,687,0.06,0.247,0.568,1.0,0.26,0.003,0.003,1.0
+Hammurabi takes Larsa (1763),conquest,1763,72,282,0.06,0.417,0.306,0.67,-0.07,0.783,0.98,0.41
+Samsu-iluna loses south (1739),collapse,1739,271,235,0.07,0.417,0.043,0.97,-0.06,0.783,0.052,0.71
+Sargon II to Sennacherib (705),succession,705,1039,190,0.58,0.002,0.001,0.93,0.05,0.589,0.505,0.45
+Esarhaddon (681),succession,681,96,105,0.06,0.417,0.535,0.72,-0.05,0.783,0.795,0.35
+Cyrus takes Babylon (539),conquest,539,103,103,0.28,0.14,0.568,0.59,0.05,0.589,0.7,0.37
+Darius I (521),succession,521,60,36,0.05,0.421,0.043,0.29,-0.08,0.783,0.252,0.17
