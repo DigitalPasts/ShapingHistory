@@ -1,0 +1,124 @@
+"""Build the Word files of the long draft of 18 December 2026: the 10 November text with the guide-style figures and
+tables (paper/figures_guides, scripts 120 and 128), the 10,000-permutation scan, the 1756 Larsa section, the Late Bronze Age
+tests (scripts 124, 125) and the SI additions of paper/article/draft_guides/si_18dec.md. Tables are read from data/derived.
+Main = 01_front_intro + 02_results_turning + 03_results_long + 05_discussion + 04_methods (+ references);
+SI = si_header + old SI S1-S6 + si_new_sections (tables filled from the result CSVs) + codebook appendix.
+Paths: FIGDIR = new figures, FIGS = project figures folder, REPRO = analysis work folder."""
+import os, re, subprocess, pandas as pd, numpy as np
+H = os.path.dirname(os.path.abspath(__file__)); P = os.path.abspath(f'{H}/../..')
+REPRO = os.environ.get('SH_WORK', '/home/user/repro'); FIGDIR = f'{P}/figures_guides'
+FIGS = '/mnt/project-files/ShapingHistory/figures'; OUT = os.environ.get('SH_OUT', '/mnt/project-files/ShapingHistory/paper/draft_long_18dec')
+os.makedirs(OUT, exist_ok=True)
+BIB = [f'{P}/Library300326.bib', f'{P}/deeplomatics.bib', f'{P}/sections/05_new_refs.bib', f'{P}/article/article_refs.bib',
+       f'{P}/centralization/codebook_theory.bib', f'{P}/centralization/lit_centralization.bib', f'{P}/centralization/lit_extra.bib',
+       f'{H}/article_refs_10nov.bib', f'{P}/article/draft_guides/refs_guides.bib']
+BIB = [b for b in BIB if os.path.exists(b)]
+DER = os.path.abspath(f'{P}/../data/derived'); T = f'{DER}/turning'; C = f'{DER}/centralization'
+
+def paths(s):
+    s = s.replace('FIGDIR/', FIGDIR + '/').replace('FIGS/', FIGS + '/').replace('REPRO/', REPRO + '/')
+    return s.replace('../../figures/', FIGS + '/')
+
+def md(df, cap):
+    df = df.copy()
+    for c in df.columns:
+        if df[c].dtype.kind == 'f': df[c] = df[c].map(lambda v: '' if pd.isna(v) else (f'{v:.3f}' if abs(v) < 10 else f'{v:.0f}'))
+    head = '| ' + ' | '.join(map(str, df.columns)) + ' |\n|' + '---|' * len(df.columns) + '\n'
+    rows = ''.join('| ' + ' | '.join(str(x) for x in r) + ' |\n' for r in df.itertuples(index=False))
+    return f'{head}{rows}\n: {cap}\n\n'
+
+def tables():
+    t = {}
+    D = pd.read_csv(f'{DER}/dating/tablet_dates_consolidated_public.csv.gz'); g = D[D.bce.notna()]
+    s = g.groupby('date_source').agg(tablets=('id', 'size'), to_the_year=('year_known', lambda v: int(v.astype(bool).sum()))).sort_values('tablets', ascending=False).reset_index()
+    t['si_dates_sources'] = md(s, 'Table S7.1. Source of the final date of each tablet dated in years BCE.')
+    for suf, lab in [('', 'VAE'), ('_dinov2', 'DINOv2')]:
+        if not os.path.exists(f'{T}/tp_protocol_events{suf}.csv'): continue
+        E = pd.read_csv(f'{T}/tp_protocol_events{suf}.csv')
+        e = E[['event', 'type', 'control', 'n_before', 'n_after', 'strata', 'vae_shift', 'vae_shift_null_median', 'vae_shift_excess', 'p_vae_shift', 'q_vae_shift', 'vae_disp', 'q_vae_disp']].rename(columns={
+            'vae_shift': 'change', 'vae_shift_null_median': 'null median', 'vae_shift_excess': 'excess', 'p_vae_shift': 'p', 'q_vae_shift': 'q', 'vae_disp': 'log dispersion ratio', 'q_vae_disp': 'q (dispersion)'})
+        t.setdefault('si_tp_events', ''); t['si_tp_events'] += md(e, f'Table S8.1{"a" if suf == "" else "b"}. Turning-point protocol, {lab} features: change in form (length of the 12 stratum-weighted median shifts, robust SD units), its null median, excess, permutation p and BH q; dispersion after vs before.')
+        F = pd.read_csv(f'{T}/tp_protocol_features{suf}.csv')
+        f = F[F.feature.isin(['loghw', 'corner_fill', 'rect', 'taper', 'thick_side', 'thick_end']) & F.control.str.startswith('site x type,') & F['shift'].notna()]
+        f = f[['event', 'feature', 'n_measured', 'shift', 'p_shift', 'q_shift', 'log_disp', 'q_disp']]
+        t.setdefault('si_tp_features', ''); t['si_tp_features'] += md(f, f'Table S8.2{"a" if suf == "" else "b"}. Simple measures at each event ({lab} run; strata of site and type): median shift in robust SD units and dispersion ratio. loghw = log height/width; corner_fill, rect (rectangularity), taper, thick_side, thick_end as defined in S6.4.')
+        if os.path.exists(f'{T}/tp_power{suf}.csv'):
+            pw = pd.read_csv(f'{T}/tp_power{suf}.csv')[['event', 'n_before', 'n_after', 'strata', 'null_95', 'observed', 'mds_sulgi39_direction', 'mds_random_direction', 'power_at_Sulgi39_excess', 'power_at_Ibbi-Suen3_excess']]
+            t.setdefault('si_tp_power', ''); t['si_tp_power'] += md(pw, f'Table S8.3{"a" if suf == "" else "b"}. Power of each test ({lab}): 95th percentile of the null, observed change, smallest change detectable with 80% power (in the direction of the Puzriš-Dagan change, and averaged over random directions), and power at the excess observed at Šulgi 39 and at Ibbi-Suen 3.')
+            pp = pd.read_csv(f'{T}/tp_power_pooled{suf}.csv')
+            t.setdefault('si_tp_pooled', ''); t['si_tp_pooled'] += md(pp, f'Table S8.4{"a" if suf == "" else "b"}. Pooled tests by type of event ({lab}).')
+    import glob
+    fs = sorted(glob.glob(f'{T}/cp_scan_points_10kg_*.csv'))
+    sp = pd.concat([pd.read_csv(f) for f in fs])[['stretch', 'group', 'year', 'n_before', 'n_after', 'strata', 'excess', 'q', 'near_event']].round(3).fillna('')
+    t['si_scan_points'] = md(sp, '**Table S9.1. Change points of the blind scan** (10,000 permutations a year), for all sites and types together and within site and type groups of at least 200 dated tablets.')
+    k = pd.read_csv(f'{T}/tp_kassite_events.csv')[['event', 'control', 'n_before', 'n_after', 'vae_shift', 'vae_shift_null_median', 'vae_shift_excess', 'p_vae_shift', 'q_vae_shift', 'vae_disp', 'q_vae_disp', 'note']].rename(columns={'vae_shift': 'change', 'vae_shift_null_median': 'null median', 'vae_shift_excess': 'excess', 'p_vae_shift': 'p', 'q_vae_shift': 'q', 'vae_disp': 'log dispersion ratio', 'q_vae_disp': 'q (dispersion)'}).round(3).fillna('')
+    t['si_kassite'] = md(k, '**Table S8.5. Kassite successions at Nippur** (VAE features; archival tablets of Nippur; 2,000 permutations). Columns as in Table S8.1a; q across the eight events. Dates from Brinkman 1976 and Sassmannshausen 2001 (S7). Script 124.')
+    d6 = pd.read_csv(f'{T}/scan_1756_dossiers.csv')[['subset', 'strata_by', 'dropped', 'n_before', 'n_after', 'strata', 'shift', 'excess', 'p']]
+    t['si_scan_1756'] = md(d6, '**Table S9.2. The change point of 1756 BCE under every specification** (10,000 permutations). dropped, tablets removed: the harvest reports of Hammurabi 32 (TEBA 1 to 11 and parallels), the harvest registers and yield tables of Hammurabi 35 to 36, and all tablets labelled as the Šamaš-ḫazir archive. Script 125.')
+    pt = pd.read_csv(f'{C}/stats_period_table.csv').rename(columns={'Unnamed: 0': 'period'})
+    t['si_period_table'] = md(pt, 'Table S10.1. Uniformity of archival tablets and polity indices by period. MAD = median absolute deviation of log height/width (pooled, and within museum); VAEd = median distance from the period median in the 12 VAE dimensions.')
+    t['si_spearman'] = md(pd.read_csv(f'{C}/stats_spearman.csv'), 'Table S10.2. Spearman correlation of uniformity with each index (14 periods), permutation p (50,000), and the median and 2.5-97.5% range across 2,000 redraws of the score table.')
+    t['si_wild'] = md(pd.read_csv(f'{C}/stats_wild_cluster.csv'), 'Table S10.3. Tablet-level regressions of deviation from the period median (dev_period) and from the period-by-museum median (dev_pm) on each index, museum fixed effects; p from the wild cluster restricted bootstrap (14 clusters).')
+    t['si_arch_across'] = md(pd.read_csv(f'{T}/archive_across.csv'), 'Table S11.1. Predicting the archive of a tablet from its shape (leave-one-out nearest median) against permuted labels.')
+    t['si_arch_mantel'] = md(pd.read_csv(f'{T}/archive_mantel.csv'), 'Table S11.2. Mantel tests: distances between archive medians against distances in metadata (Spearman, 2,000 permutations).')
+    w = pd.read_csv(f'{T}/archive_within.csv')
+    keep = [c for c in ['period', 'archive', 'n', 'k', 'silhouette', 'variable', 'levels', 'nmi', 'nmi_null', 'q'] if c in w.columns]
+    t['si_arch_within'] = md(w[keep], 'Table S11.3. Within archives: normalised mutual information between shape groups (k-means) and each field, its permutation mean, and BH q.')
+    return t
+
+def table1():
+    t = pd.read_csv(f'{FIGDIR}/Table1_events.csv').sort_values('year', ascending=False)
+    def cell(e, q, mq):
+        s = f'{e:.2f} ({q:.3f})' if q >= 0.001 else f'{e:.2f} (<0.001)'
+        return s + (' m' if pd.notna(mq) and mq < 0.05 else '')
+    out = pd.DataFrame({
+        'Event': t.event, 'Type': t.type, 'n before / after': t.n_before.astype(str) + ' / ' + t.n_after.astype(str),
+        'VAE excess (q)': [cell(*r) for r in zip(t.vae_excess, t.vae_q, t.vae_museum_q)],
+        'DINOv2 excess (q)': [cell(*r) for r in zip(t.dino_excess, t.dino_q, t.dino_museum_q)],
+        'Power, VAE / DINOv2': [f'{a:.0%} / {b:.0%}' for a, b in zip(t['vae_power_at_Puzris-Dagan'], t['dino_power_at_Puzris-Dagan'])]})
+    cap = ('**Table 1. Ten political turning points and one test.** Events fixed before the test, in date order, typed by what '
+           'they did to the institution that wrote the tablets. n, dated archival tablets in the 20 years before and from the '
+           'event (VAE run) at the same sites and document types. Excess, change in form beyond its median under the null, in '
+           'robust SD units; q, Benjamini-Hochberg across the ten events; m, significant (q < 0.05) when the '
+           'comparison is also stratified by holding museum. Power, the chance that the test detects a change of the size observed at the foundation of '
+           'Puzriš-Dagan. Bold rows change under every test. Scripts 100 (test) and 105 (power); *SI Appendix*, S8.')
+    s = md(out, cap)
+    for ev in ['Urukagina', 'Puzriš-Dagan']:
+        s = re.sub(rf'^\| ({ev}[^|]*)\|', lambda m: f'| **{m.group(1).strip()}** |', s, flags=re.M)
+    return s
+
+def groupstat():
+    """Share of Ur III group change points within three years of a listed event, against chance (Poisson-binomial)."""
+    import glob
+    fs = sorted(glob.glob(f'{T}/cp_scan_points_10kg_ur3.csv'))
+    if not fs: return '*[group statistic pending]*'
+    return open(f'{T}/cp_groupstat_10kg.txt').read().strip() if os.path.exists(f'{T}/cp_groupstat_10kg.txt') else '*[group statistic pending]*'
+
+def pandoc(src, dst, extra=()):
+    cmd = ['pandoc', src, '-o', dst, '--citeproc', '--resource-path', f'{H}:{FIGS}:{FIGDIR}'] + sum([['--bibliography', b] for b in BIB], []) + list(extra)
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    warn = [l for l in r.stderr.splitlines() if 'Citeproc' in l or 'not found' in l]
+    print(dst, 'ok' if r.returncode == 0 else r.stderr[:500]); print('\n'.join(sorted(set(warn))[:80]))
+
+ref = ['--reference-doc', f'{H}/reference.docx'] if os.path.exists(f'{H}/reference.docx') else []
+main = ''.join(open(f'{H}/{f}').read() for f in ['01_front_intro.md', '02_results_turning.md', '03_results_long.md', '05_discussion.md', '04_methods.md'])
+main = main.replace('TABLE1', table1()).replace('{{GROUPSTAT}}', groupstat())
+main += '\n\n# References\n\n::: {#refs}\n:::\n'
+open(f'{H}/_main.md', 'w').write(paths(main)); pandoc(f'{H}/_main.md', f'{OUT}/ShapingHistory_main_long_18dec.docx', ref)
+
+old = open(f'{P}/article/supplementary_information.md').read()
+body = old[old.index('# S1.'):old.index('# S7.')]
+tb = tables(); new = open(f'{H}/si_new_sections.md').read()
+add = open(f'{P}/article/draft_guides/si_18dec.md').read()
+def addpart(tag):
+    i = add.index(f'<!-- {tag} -->') + len(f'<!-- {tag} -->'); j = add.find('<!--', i); return add[i:j if j > 0 else None]
+new = new.replace('# S8. The turning-point protocol', addpart('S6') + '\n# S8. The turning-point protocol')
+new = new.replace('# S9. The blind change-point scan', addpart('S7') + '\n# S9. The blind change-point scan')
+new = new.replace('# S10. Polity scores', addpart('S8') + '\n# S10. Polity scores')
+new = new.replace('and 300 permutations per year', 'and 10,000 permutations per year')
+new = re.sub(r'\{\{TABLE:(\w+)\}\}', lambda m: tb.get(m.group(1), f'*[table {m.group(1)} not available]*'), new)
+cb = ''.join(open(f'{P}/centralization/{f}').read() + '\n\n' for f in ['si_codebook_0_intro.md', 'si_codebook_1_A.md', 'si_codebook_2_B.md', 'si_codebook_3_C.md', 'si_codebook_4_limits.md'])
+cb = re.sub(r'^(#+) ', lambda m: '#' + m.group(1) + ' ', cb, flags=re.M)   # codebook headings one level down
+si = open(f'{H}/si_header.md').read() + body + new + '\n\n# Appendix: Codebook for the polity scores\n\n' + cb + '\n\n# References\n\n::: {#refs}\n:::\n'
+open(f'{H}/_si.md', 'w').write(paths(si)); pandoc(f'{H}/_si.md', f'{OUT}/ShapingHistory_SI_long_18dec.docx', ref)
+

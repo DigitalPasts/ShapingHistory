@@ -68,13 +68,8 @@ def si_tables():
         pw = pd.read_csv(f'{T}/tp_power{suf}.csv')[['event', 'n_before', 'n_after', 'strata', 'null_95', 'observed', 'mds_sulgi39_direction', 'mds_random_direction', 'power_at_Sulgi39_excess', 'power_at_Ibbi-Suen3_excess']]
         t.setdefault('si_tp_power', ''); t['si_tp_power'] += md(pw, f'**Table S8.3{"a" if suf == "" else "b"}. Power of each test ({lab}).** 95th percentile of the null, observed change, smallest change detectable with 80% power (in the direction of the Puzriš-Dagan change, and averaged over random directions), and power at the excess observed at Šulgi 39 and at Ibbi-Suen 3.')
         t.setdefault('si_tp_pooled', ''); t['si_tp_pooled'] += md(pd.read_csv(f'{T}/tp_power_pooled{suf}.csv'), f'**Table S8.4{"a" if suf == "" else "b"}. Pooled tests by type of event ({lab}).**')
-    import glob
-    sp = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(f'{T}/cp_scan_points_10kg_*.csv'))] or [pd.read_csv(f'{T}/cp_scan_points.csv')])[['stretch', 'group', 'year', 'n_before', 'n_after', 'strata', 'excess', 'q', 'near_event']].fillna('')
-    t['si_scan_points'] = md(sp, '**Table S9.1.** Change points of the blind scan (10,000 permutations a year), for all sites and types together and within site and type groups of at least 200 dated tablets.')
-    k = pd.read_csv(f'{T}/tp_kassite_events.csv')[['event', 'control', 'n_before', 'n_after', 'vae_shift', 'vae_shift_null_median', 'vae_shift_excess', 'p_vae_shift', 'q_vae_shift', 'vae_disp', 'q_vae_disp', 'note']].rename(columns={'vae_shift': 'change', 'vae_shift_null_median': 'null median', 'vae_shift_excess': 'excess', 'p_vae_shift': 'p', 'q_vae_shift': 'q', 'vae_disp': 'log dispersion ratio', 'q_vae_disp': 'q (dispersion)'}).fillna('')
-    t['si_kassite'] = md(k, '**Table S8.5. Kassite successions at Nippur (VAE features; archival tablets of Nippur; 2,000 permutations).** Columns as in Table S8.1a; q across the eight events. Dates from Brinkman 1976 and Sassmannshausen 2001 (S6). Script 124.')
-    d6 = pd.read_csv(f'{T}/scan_1756_dossiers.csv')[['subset', 'strata_by', 'dropped', 'n_before', 'n_after', 'strata', 'shift', 'excess', 'p']]
-    t['si_scan_1756'] = md(d6, '**Table S9.2. The change point of 1756 BCE under every specification (10,000 permutations).** dropped, tablets removed: the harvest reports of Hammurabi 32 (TEBA 1 to 11 and parallels), the harvest registers and yield tables of Hammurabi 35 to 36, and all tablets labelled as the Šamaš-ḫazir archive. Script 125.')
+    sp = pd.read_csv(f'{T}/cp_scan_points.csv')[['stretch', 'group', 'year', 'n_before', 'n_after', 'strata', 'excess', 'q', 'near_event']].fillna('')
+    t['si_scan_points'] = md(sp, '**Table S9.1.** Change points of the blind scan, for all sites and types together and within site and type groups of at least 200 dated tablets.')
     pt = pd.read_csv(f'{C}/stats_period_table.csv').rename(columns={'Unnamed: 0': 'period'})
     t['si_period_table'] = md(pt, '**Table S10.1. Uniformity of archival tablets and polity indices by period.** MAD, median absolute deviation of log height to width (pooled, and within museum); VAEd, median distance from the period median in the twelve VAE features.')
     t['si_spearman'] = md(pd.read_csv(f'{C}/stats_spearman.csv'), '**Table S10.2.** Spearman correlation of uniformity with each index** (fourteen periods), permutation p (50,000), and the median and 2.5 to 97.5% range across 2,000 redraws of the score table.')
@@ -122,12 +117,9 @@ SEC.append((2, 'Periods in PeriodO', po + '\nTable P.1 lists every period of the
 SEC.append((3, 'Silhouettes and damage', sub_heads(retitle(o['S2'], ''), 3)))
 SEC.append((4, 'What the VAE features measure', retitle(o['S6.4'], '')))
 SEC.append((5, 'The museum layer', sub_heads(retitle(o['S3'], ''), 5)))
-add = open(f'{H}/si_18dec.md').read()
-def addpart(tag):
-    i = add.index(f'<!-- {tag} -->') + len(f'<!-- {tag} -->'); j = add.find('<!--', i); return add[i:j if j > 0 else None]
-SEC.append((6, 'Dates from the databases', retitle(n['S7'], '') + '\n' + addpart('S6')))
-SEC.append((7, 'Ten turning points', retitle(n['S8'], '') + '\n' + addpart('S7')))
-SEC.append((8, 'The blind scan', retitle(n['S9'], '').replace('and 300 permutations per year', 'and 10,000 permutations per year') + '\n' + addpart('S8')))
+SEC.append((6, 'Dates from the databases', retitle(n['S7'], '')))
+SEC.append((7, 'Ten turning points', retitle(n['S8'], '')))
+SEC.append((8, 'The blind scan', retitle(n['S9'], '')))
 SEC.append((9, 'Archives and collections', retitle(n['S11'], '') + '\n' + o['S4.1'] + '\n' + o['S4.2']))
 SEC.append((10, 'Polity scores', retitle(n['S10'], '')))
 SEC.append((11, 'Form mapped', retitle(geo, '') + '\n' + o['S4.3']))
