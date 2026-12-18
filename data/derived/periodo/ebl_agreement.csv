@@ -1,0 +1,18 @@
+period,tablets,agree,disagree,eBL instead (most frequent)
+Neo-Assyrian,21794,0.8465632742956777,3344,Neo-Babylonian 3256; Middle Babylonian 33
+Old Babylonian,8653,0.9818560036981394,157,Middle Babylonian 63; Neo-Babylonian 56
+Middle Babylonian,4672,0.983304794520548,78,Old Babylonian 59; Neo-Babylonian 19
+Ur III,2246,0.9732858414959928,60,Old Babylonian 58; Neo-Babylonian 2
+Neo-Babylonian,2022,0.9080118694362018,186,Old Babylonian 100; Persian 53
+Achaemenid,820,0.7841463414634147,177,Neo-Babylonian 172; Old Babylonian 3
+Early Old Babylonian,722,0.9722991689750693,20,Middle Babylonian 8; Neo-Babylonian 8
+Old Akkadian,613,0.967373572593801,20,Presargonic 11; Ur III 5
+ED IIIb,250,0.908,23,Sargonic 14; ED I-II 5
+Old Assyrian,128,0.984375,2,Neo-Assyrian 1; Middle Babylonian 1
+Middle Assyrian,125,0.784,27,Neo-Assyrian 25; Ur III 1
+Hellenistic,87,0.9080459770114943,8,Parthian 5; Neo-Babylonian 3
+ED IIIa,80,1.0,0,
+Middle Elamite,21,1.0,0,
+Proto-Elamite,6,1.0,0,
+Lagash II,2,0.0,2,Ur III 2
+ED I-II,2,1.0,0,
