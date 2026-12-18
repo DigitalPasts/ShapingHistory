@@ -12,7 +12,7 @@ os.makedirs(OUT, exist_ok=True)
 BIB = [f'{P}/Library300326.bib', f'{P}/deeplomatics.bib', f'{P}/sections/05_new_refs.bib', f'{P}/article/article_refs.bib',
        f'{P}/centralization/codebook_theory.bib', f'{P}/centralization/lit_centralization.bib', f'{P}/centralization/lit_extra.bib',
        f'{H}/article_refs_10nov.bib', f'{P}/article/draft_guides/refs_guides.bib']
-BIB = [b for b in BIB if os.path.exists(b)]
+BIB = [b for b in BIB + [f'{H}/refs_long18dec.bib'] if os.path.exists(b)]
 DER = os.path.abspath(f'{P}/../data/derived'); T = f'{DER}/turning'; C = f'{DER}/centralization'
 
 def paths(s):
@@ -67,6 +67,14 @@ def tables():
     w = pd.read_csv(f'{T}/archive_within.csv')
     keep = [c for c in ['period', 'archive', 'n', 'k', 'silhouette', 'variable', 'levels', 'nmi', 'nmi_null', 'q'] if c in w.columns]
     t['si_arch_within'] = md(w[keep], 'Table S11.3. Within archives: normalised mutual information between shape groups (k-means) and each field, its permutation mean, and BH q.')
+    e = pd.read_csv(f'{T}/tp_protocol_events_signs.csv')
+    e = e[['event', 'control', 'n_before', 'n_after', 'strata', 'vae_shift', 'vae_shift_excess', 'q_vae_shift']].rename(columns={'vae_shift': 'shift', 'vae_shift_excess': 'excess', 'q_vae_shift': 'q'})
+    t['si_signs_profile'] = md(e.round(3).fillna(''), '**Table S13.1. Sign-use profile before and after each event.** Same windows, strata and permutations as the shape protocol (S8), with the 12 principal components of the reading profile in place of the VAE numbers; Larsa 1756 is the scan change point, not an event. Cyrus and Darius I: too few transliterated tablets. Scripts 134, 100.')
+    i = pd.read_csv(f'{T}/sign_indices_events.csv')
+    i = i[i['index'].notna()][['event', 'index', 'n_before', 'n_after', 'median_before', 'median_after', 'shift_sd', 'q']]
+    t['si_signs_idx'] = md(i.round(3).fillna(''), '**Table S13.2. Indices of the syllabary.** inventory40, distinct readings in 40 signs; logo_share, logograms (meaningful for Akkadian only); nondefault_share, syllabic values with homophone index 2 or more; cvc_share, CVC syllabograms. Shift in robust SD, stratified permutation (2,000), BH q over events. Script 135.')
+    c = pd.read_csv(f'{T}/text_coverage_events.csv').groupby(['event', 'side'], sort=False)[['tablets', 'cdli_atf', 'bdtns', 'oracc', 'archibab', 'ebl', 'any_text']].sum().reset_index()
+    t['si_signs_cov'] = md(c, '**Table S13.3. Transliterated tablets in each window.** Archival tablets at sites present on both sides; any_text counts CDLI, BDTNS, Oracc and Archibab (eBL records mostly lack transliterations). Script 133.')
     return t
 
 def table1():
@@ -119,6 +127,7 @@ def addpart(tag):
 new = new.replace('# S8. The turning-point protocol', addpart('S6') + '\n# S8. The turning-point protocol')
 new = new.replace('# S9. The blind change-point scan', addpart('S7') + '\n# S9. The blind change-point scan')
 new = new.replace('# S10. Polity scores', addpart('S8') + open(f'{H}/si_bdtns.md').read() + '\n# S10. Polity scores')
+new = new.replace('# S13. Code, data and datasets', open(f'{H}/si_signs.md').read() + '\n# S14. Code, data and datasets')
 new = new.replace('and 300 permutations per year', 'and 10,000 permutations per year')
 new = re.sub(r'\{\{TABLE:(\w+)\}\}', lambda m: tb.get(m.group(1), f'*[table {m.group(1)} not available]*'), new)
 cb = ''.join(open(f'{P}/centralization/{f}').read() + '\n\n' for f in ['si_codebook_0_intro.md', 'si_codebook_1_A.md', 'si_codebook_2_B.md', 'si_codebook_3_C.md', 'si_codebook_4_limits.md'])

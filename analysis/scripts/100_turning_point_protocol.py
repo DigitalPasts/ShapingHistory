@@ -32,6 +32,10 @@ SUF = '' if REP == 'vae' else '_dinov2'
 d = pd.read_parquet(f'{R}/master_tablets.parquet')
 D = pd.read_csv(f'{O}/tablet_dates_consolidated.csv')[['id', 'king_final', 'bce', 'year_known']]
 d = d.merge(D, on='id', how='left')
+if REP == 'signs':   # sign use (script 134): the 12 principal components of the reading profile replace the VAE numbers
+    P = pd.read_parquet(f'{R}/signs/sign_profile_pca.parquet')[['id'] + [f'S{i}' for i in range(1, 13)]]
+    d = d.drop(columns=[f'X{i}' for i in range(1, 13)]).merge(P.rename(columns={f'S{i}': f'X{i}' for i in range(1, 13)}), on='id', how='inner')
+    SUF = '_signs'
 if REP == 'dinov2':
     P = pd.read_parquet(f'{R}/dinov2_pca.parquet')[['id'] + [f'D{i}' for i in range(1, 13)]]
     d = d.drop(columns=[f'X{i}' for i in range(1, 13)]).merge(P.rename(columns={f'D{i}': f'X{i}' for i in range(1, 13)}), on='id', how='inner')
@@ -63,6 +67,9 @@ EV = [  # name, short, type, periods, before, after, year
     ('Cyrus takes Babylon', 'Cyrus 539', 'conquest', ['Neo-Babylonian', 'Achaemenid'], *win(539), 539),
     ('Darius I reorganises the empire', 'Darius I 521', 'succession', ['Neo-Babylonian', 'Achaemenid'], *win(521), 521),
 ]
+
+if os.environ.get('SH_ADD_1756'):   # the 1756 scan change point as a window (not an event; for the sign-use comparison)
+    EV.append(('Larsa 1756 (scan change point)', 'Larsa 1756 (scan)', 'scan', ['Old Babylonian'], *win(1756), 1756))
 
 def mad(x, axis=0):
     m = np.nanmedian(x, axis=axis, keepdims=True)
