@@ -118,7 +118,7 @@ def addpart(tag):
     i = add.index(f'<!-- {tag} -->') + len(f'<!-- {tag} -->'); j = add.find('<!--', i); return add[i:j if j > 0 else None]
 new = new.replace('# S8. The turning-point protocol', addpart('S6') + '\n# S8. The turning-point protocol')
 new = new.replace('# S9. The blind change-point scan', addpart('S7') + '\n# S9. The blind change-point scan')
-new = new.replace('# S10. Polity scores', addpart('S8') + '\n# S10. Polity scores')
+new = new.replace('# S10. Polity scores', addpart('S8') + open(f'{H}/si_bdtns.md').read() + '\n# S10. Polity scores')
 new = new.replace('and 300 permutations per year', 'and 10,000 permutations per year')
 new = re.sub(r'\{\{TABLE:(\w+)\}\}', lambda m: tb.get(m.group(1), f'*[table {m.group(1)} not available]*'), new)
 cb = ''.join(open(f'{P}/centralization/{f}').read() + '\n\n' for f in ['si_codebook_0_intro.md', 'si_codebook_1_A.md', 'si_codebook_2_B.md', 'si_codebook_3_C.md', 'si_codebook_4_limits.md'])
