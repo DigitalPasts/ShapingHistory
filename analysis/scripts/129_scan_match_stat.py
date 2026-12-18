@@ -14,7 +14,9 @@ hit = P.year.map(lambda y: any(abs(k - y) <= 3 for k in EVENTS)); n, k = len(P),
 p = sum(math.comb(n, i) * p0**i * (1 - p0)**(n - i) for i in range(k, n + 1))
 pd.DataFrame([dict(change_points=n, near_event=k, share=k / n, chance=p0, p_binomial=p)]).to_csv(f'{T}/cp_groupstat_10kg.csv', index=False)
 grp = P[P.group != 'all sites and types']
-txt = (f'Within single sites and types the Ur III change points cluster in the same years ({len(grp)} in all). '
+top = grp.loc[grp.excess.idxmax()]
+txt = (f'Within single sites and types the scan finds {len(grp)} more Ur III change points, clustered in the same years; the largest single change '
+       f'is in the {top.group.split()[0]} archive in {int(top.year)} BCE ({top.excess:.2f} SD beyond chance), in the first years of Šū-Suen, when the agency\'s documents were reorganised. '
        f'Across the stretch and the groups, {k / n:.0%} of the {n} Ur III change points lie within three years of a listed event, '
        f'against {p0:.0%} expected by chance, a difference that {n} change points cannot establish (binomial p = {p:.2f}).')
 if p < 0.05: txt = txt.replace(f', a difference that {n} change points cannot establish (binomial p = {p:.2f})', f' (binomial p = {p:.3f})')

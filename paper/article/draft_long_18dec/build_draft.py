@@ -49,12 +49,14 @@ def tables():
             t.setdefault('si_tp_pooled', ''); t['si_tp_pooled'] += md(pp, f'Table S8.4{"a" if suf == "" else "b"}. Pooled tests by type of event ({lab}).')
     import glob
     fs = sorted(glob.glob(f'{T}/cp_scan_points_10kg_*.csv'))
-    sp = pd.concat([pd.read_csv(f) for f in fs])[['stretch', 'group', 'year', 'n_before', 'n_after', 'strata', 'excess', 'q', 'near_event']].round(3).fillna('')
+    sp = pd.concat([pd.read_csv(f) for f in fs]); sp['group'] = sp['group'].fillna('all sites and types') if 'group' in sp else 'all sites and types'
+    sp = sp[['stretch', 'group', 'year', 'n_before', 'n_after', 'strata', 'excess', 'q', 'near_event']].round(3).fillna('')
     t['si_scan_points'] = md(sp, '**Table S9.1. Change points of the blind scan** (10,000 permutations a year), for all sites and types together and within site and type groups of at least 200 dated tablets.')
     k = pd.read_csv(f'{T}/tp_kassite_events.csv')[['event', 'control', 'n_before', 'n_after', 'vae_shift', 'vae_shift_null_median', 'vae_shift_excess', 'p_vae_shift', 'q_vae_shift', 'vae_disp', 'q_vae_disp', 'note']].rename(columns={'vae_shift': 'change', 'vae_shift_null_median': 'null median', 'vae_shift_excess': 'excess', 'p_vae_shift': 'p', 'q_vae_shift': 'q', 'vae_disp': 'log dispersion ratio', 'q_vae_disp': 'q (dispersion)'}).round(3).fillna('')
     t['si_kassite'] = md(k, '**Table S8.5. Kassite successions at Nippur** (VAE features; archival tablets of Nippur; 2,000 permutations). Columns as in Table S8.1a; q across the eight events. Dates from Brinkman 1976 and Sassmannshausen 2001 (S7). Script 124.')
     d6 = pd.read_csv(f'{T}/scan_1756_dossiers.csv')[['subset', 'strata_by', 'dropped', 'n_before', 'n_after', 'strata', 'shift', 'excess', 'p']]
     t['si_scan_1756'] = md(d6, '**Table S9.2. The change point of 1756 BCE under every specification** (10,000 permutations). dropped, tablets removed: the harvest reports of Hammurabi 32 (TEBA 1 to 11 and parallels), the harvest registers and yield tables of Hammurabi 35 to 36, and all tablets labelled as the Šamaš-ḫazir archive. Script 125.')
+    t['si_periodo'] = md(pd.read_csv(f'{DER}/periodo/si_table_periodo.csv').fillna('-'), '**Table S1.4. Corpus periods linked to four PeriodO authorities.** = exact, ~ close, > broader, < narrower (the listed parts together cover the period), & overlapping; PeriodO identifiers in brackets. Tablets, photographed tablets of the period. Script 110, PeriodO dataset version 307.')
     pt = pd.read_csv(f'{C}/stats_period_table.csv').rename(columns={'Unnamed: 0': 'period'})
     t['si_period_table'] = md(pt, 'Table S10.1. Uniformity of archival tablets and polity indices by period. MAD = median absolute deviation of log height/width (pooled, and within museum); VAEd = median distance from the period median in the 12 VAE dimensions.')
     t['si_spearman'] = md(pd.read_csv(f'{C}/stats_spearman.csv'), 'Table S10.2. Spearman correlation of uniformity with each index (14 periods), permutation p (50,000), and the median and 2.5-97.5% range across 2,000 redraws of the score table.')
@@ -108,6 +110,7 @@ open(f'{H}/_main.md', 'w').write(paths(main)); pandoc(f'{H}/_main.md', f'{OUT}/S
 
 old = open(f'{P}/article/supplementary_information.md').read()
 body = old[old.index('# S1.'):old.index('# S7.')]
+body = body.replace('# S2.', open(f'{H}/si_periodo.md').read() + '\n\n# S2.', 1)
 tb = tables(); new = open(f'{H}/si_new_sections.md').read()
 add = open(f'{P}/article/draft_guides/si_18dec.md').read()
 def addpart(tag):
@@ -119,6 +122,7 @@ new = new.replace('and 300 permutations per year', 'and 10,000 permutations per 
 new = re.sub(r'\{\{TABLE:(\w+)\}\}', lambda m: tb.get(m.group(1), f'*[table {m.group(1)} not available]*'), new)
 cb = ''.join(open(f'{P}/centralization/{f}').read() + '\n\n' for f in ['si_codebook_0_intro.md', 'si_codebook_1_A.md', 'si_codebook_2_B.md', 'si_codebook_3_C.md', 'si_codebook_4_limits.md'])
 cb = re.sub(r'^(#+) ', lambda m: '#' + m.group(1) + ' ', cb, flags=re.M)   # codebook headings one level down
+body = re.sub(r'\{\{TABLE:(\w+)\}\}', lambda m: tb.get(m.group(1), m.group(0)), body)
 si = open(f'{H}/si_header.md').read() + body + new + '\n\n# Appendix: Codebook for the polity scores\n\n' + cb + '\n\n# References\n\n::: {#refs}\n:::\n'
 open(f'{H}/_si.md', 'w').write(paths(si)); pandoc(f'{H}/_si.md', f'{OUT}/ShapingHistory_SI_long_18dec.docx', ref)
 

@@ -71,12 +71,25 @@ import glob  # 10,000-permutation runs (18 Dec 2026) when present, one file per 
 def _cat(pat, fb):
     fs = sorted(glob.glob(f'{T}/{pat}')); return pd.concat([pd.read_csv(f) for f in fs]) if fs else pd.read_csv(f'{T}/{fb}')
 Y = _cat('cp_scan_years_10kg_*.csv', 'cp_scan_years.csv'); Pp = _cat('cp_scan_points_10kg_*.csv', 'cp_scan_points.csv')
+Pp['group'] = Pp['group'].fillna('all sites and types') if 'group' in Pp else 'all sites and types'
 ORDER = ['Ur III', 'Old Babylonian', 'Neo-Assyrian', 'Neo-Babylonian and Achaemenid']
 Y['_o'] = Y.stretch.map({k: i for i, k in enumerate(ORDER)}); Y = Y.sort_values(['_o', 'year'])
 EVENTS = {2072: 'Š21', 2054: 'Š39', 2044: 'AS', 2035: 'ŠS', 2024: 'IS3', 1822: 'RS', 1792: 'Ha', 1763: 'Larsa', 1749: 'Si',
           1739: 'S lost', 745: 'TP III', 722: 'Sar II', 705: 'Senn', 681: 'Esarh', 669: 'Asb', 652: 'revolt', 626: 'Nabop',
           605: 'Nbk', 556: 'Nbn', 539: 'Cyrus', 530: 'Camb', 521: 'Dar I', 484: 'Xerxes'}
 st = list(Y.stretch.unique())
+# period boundaries of the four PeriodO authorities (script 110) for the corpus periods of each stretch
+XW = pd.read_csv(f'{REPO}/data/derived/periodo/period_periodo_crosswalk.csv')
+XW = XW[XW.match.isin(['exactMatch', 'closeMatch', 'narrowMatch'])]
+SPER = {'Ur III': ['Ur III'], 'Old Babylonian': ['Old Babylonian', 'Early Old Babylonian'], 'Neo-Assyrian': ['Neo-Assyrian'],
+        'Neo-Babylonian and Achaemenid': ['Neo-Babylonian', 'Achaemenid']}
+ABBR = {'CDLI': 'CDLI', 'British Museum': 'BM', 'EAMENA': 'EAMENA', 'Pleiades': 'Pleiades'}
+def bounds(s, lo, hi):
+    x = XW[XW.corpus_period.isin(SPER[s])]; b = {}
+    for _, r in x.iterrows():
+        for v in (r.periodo_start, r.periodo_stop):
+            if pd.notna(v) and lo <= -int(v) <= hi: b.setdefault(-int(v), set()).add(ABBR[r.authority])
+    return b
 fig, axs = plt.subplots(2, 2, figsize=(7.0, 3.6), gridspec_kw=dict(hspace=0.65, wspace=0.18))
 ymax = np.ceil(Y.excess.max() * 2) / 2
 for ax, s in zip(axs.flat, st):
@@ -91,6 +104,16 @@ for ax, s in zip(axs.flat, st):
             ax.text(yr, ymax * 1.02, lab, fontsize=6.5, color='#1b76d2', ha='center', va='bottom')
     ax.set_xlim(g.year.max() + 2, g.year.min() - 2); ax.set_ylim(min(-0.5, np.floor(g.excess.min() * 2) / 2), ymax)
     ax.axhline(0, color='black', lw=0.5)
+    y0 = ax.get_ylim()[0] - 0.35; ax.set_ylim(y0, ax.get_ylim()[1]); ax.set_yticks([t for t in ax.get_yticks() if t >= y0 + 0.35 and t <= ymax]); bb = bounds(s, g.year.min() - 2, g.year.max() + 2)
+    ax.axhspan(y0, y0 + 0.12, color='#9c5b3e', alpha=0.12, lw=0)
+    for yr, au in sorted(bb.items()):
+        ax.plot([yr, yr], [y0, y0 + 0.12], color='#9c5b3e', lw=1.2, solid_capstyle='butt')
+    if bb:
+        au = sorted(set().union(*bb.values()), key=['CDLI', 'BM', 'EAMENA', 'Pleiades'].index)
+        lab = f'period boundaries, {max(bb)}' + (f' to {min(bb)}' if len(bb) > 1 else '') + f' BCE ({", ".join(au)})'
+    else:
+        lab = 'one period in all four authorities'
+    ax.text(g.year.max() + 1, y0 + 0.23, lab, fontsize=5.5, color='#9c5b3e', ha='left', va='center', bbox=dict(fc='white', ec='none', pad=0.6))
     ax.set_title(f'{s}: {len(cp)} change point{"s" if len(cp) != 1 else ""}', loc='left', pad=12)
     ax.grid(axis='y', **GRID); ax.set_axisbelow(True)
 for ax in axs[:, 0]: ax.set_ylabel('excess change (SD)')
