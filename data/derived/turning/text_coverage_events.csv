@@ -1,0 +1,137 @@
+event,year,site,side,tablets,cdli_atf,bdtns,oracc,archibab,ebl,nabucco_prosobab_meta,any_text,any_text_or_ebl
+Urukagina,2351,Girsu,after,349,349,0,0,0,0,0,349,349
+Urukagina,2351,Girsu,before,440,440,0,0,0,1,0,440,440
+Urukagina,2351,unknown,after,13,13,0,0,0,0,0,13,13
+Urukagina,2351,unknown,before,3,3,0,0,0,0,0,3,3
+Sulgi 21,2072,Girsu,after,204,164,201,0,0,4,0,202,202
+Sulgi 21,2072,Girsu,before,16,15,16,0,0,0,0,16,16
+Sulgi 21,2072,uncertain,after,32,25,31,0,0,0,0,32,32
+Sulgi 21,2072,uncertain,before,3,2,3,0,0,0,0,3,3
+Sulgi 39,2054,Adab,after,19,19,19,0,0,0,0,19,19
+Sulgi 39,2054,Adab,before,1,1,1,0,0,0,0,1,1
+Sulgi 39,2054,Girsu,after,1386,1015,1362,0,0,16,0,1379,1379
+Sulgi 39,2054,Girsu,before,163,131,160,0,0,3,0,161,161
+Sulgi 39,2054,Nippur,after,311,286,306,0,0,220,0,311,311
+Sulgi 39,2054,Nippur,before,29,27,28,0,0,22,0,29,29
+Sulgi 39,2054,Puzriš-Dagan,after,6239,6193,6161,0,0,66,0,6237,6237
+Sulgi 39,2054,Puzriš-Dagan,before,203,200,200,0,0,2,0,203,203
+Sulgi 39,2054,Umma,after,4563,4421,4495,0,0,14,0,4558,4558
+Sulgi 39,2054,Umma,before,844,837,830,0,0,22,0,842,842
+Sulgi 39,2054,Ur,after,72,66,71,0,0,51,0,72,72
+Sulgi 39,2054,Ur,before,22,15,21,0,0,12,0,22,22
+Sulgi 39,2054,uncertain,after,122,92,114,0,0,0,0,122,122
+Sulgi 39,2054,uncertain,before,27,21,27,0,0,0,0,27,27
+Sulgi 39,2054,unknown,after,162,7,133,0,0,0,0,134,134
+Sulgi 39,2054,unknown,before,22,1,18,0,0,0,0,18,18
+Ibbi-Suen 3,2024,Garšana,after,60,60,59,0,0,0,0,60,60
+Ibbi-Suen 3,2024,Garšana,before,819,819,808,0,0,0,0,819,819
+Ibbi-Suen 3,2024,Girsu,after,49,41,48,0,0,1,0,48,48
+Ibbi-Suen 3,2024,Girsu,before,1117,862,1096,0,0,16,0,1110,1110
+Ibbi-Suen 3,2024,Irisagrig,after,3,3,2,0,0,0,0,3,3
+Ibbi-Suen 3,2024,Irisagrig,before,50,48,47,0,0,0,0,49,49
+Ibbi-Suen 3,2024,Nippur,after,184,130,182,0,0,111,0,184,184
+Ibbi-Suen 3,2024,Nippur,before,874,749,848,0,0,577,0,871,874
+Ibbi-Suen 3,2024,Puzriš-Dagan,after,11,11,11,0,0,0,0,11,11
+Ibbi-Suen 3,2024,Puzriš-Dagan,before,5447,5405,5382,0,0,45,0,5444,5444
+Ibbi-Suen 3,2024,Sippar-Yahrurum,after,1,1,1,0,0,0,0,1,1
+Ibbi-Suen 3,2024,Sippar-Yahrurum,before,2,2,1,0,0,0,0,2,2
+Ibbi-Suen 3,2024,Umma,after,82,80,82,0,0,0,0,82,82
+Ibbi-Suen 3,2024,Umma,before,5418,5164,5341,0,0,18,0,5415,5415
+Ibbi-Suen 3,2024,Ur,after,291,285,288,0,0,244,0,291,291
+Ibbi-Suen 3,2024,Ur,before,87,78,85,0,0,63,0,86,86
+Ibbi-Suen 3,2024,uncertain,after,5,5,4,0,0,0,0,5,5
+Ibbi-Suen 3,2024,uncertain,before,119,104,112,0,0,0,0,118,118
+Ibbi-Suen 3,2024,unknown,after,9,0,7,0,0,3,0,7,7
+Ibbi-Suen 3,2024,unknown,before,169,4,139,0,0,1,0,139,140
+Hammurabi 1763,1763,Babylon,after,2,0,0,0,2,0,0,2,2
+Hammurabi 1763,1763,Babylon,before,1,1,0,0,1,0,0,1,1
+Hammurabi 1763,1763,Kish,after,10,0,0,0,10,8,0,10,10
+Hammurabi 1763,1763,Kish,before,5,0,0,0,4,4,0,4,4
+Hammurabi 1763,1763,Larsa,after,160,43,0,0,139,34,0,160,160
+Hammurabi 1763,1763,Larsa,before,18,1,0,0,9,4,0,10,10
+Hammurabi 1763,1763,Nippur,after,43,25,0,0,11,40,0,33,43
+Hammurabi 1763,1763,Nippur,before,16,11,0,0,1,16,0,12,16
+Hammurabi 1763,1763,Sippar-Yahrurum,after,56,43,0,0,20,42,0,46,56
+Hammurabi 1763,1763,Sippar-Yahrurum,before,22,13,0,0,7,16,0,15,22
+Hammurabi 1763,1763,Ur,after,7,4,0,0,0,5,0,4,7
+Hammurabi 1763,1763,Ur,before,1,0,0,0,0,1,0,0,1
+Hammurabi 1763,1763,uncertain,after,49,9,0,0,45,28,0,46,47
+Hammurabi 1763,1763,uncertain,before,6,4,0,0,4,1,0,5,5
+Hammurabi 1763,1763,unknown,after,116,31,0,0,73,2,0,83,84
+Hammurabi 1763,1763,unknown,before,15,2,0,0,12,2,0,13,13
+Samsu-iluna 1739,1739,Babylon,after,1,0,0,0,1,0,0,1,1
+Samsu-iluna 1739,1739,Babylon,before,2,0,0,0,2,0,0,2,2
+Samsu-iluna 1739,1739,Dilbat,after,5,2,0,0,5,0,0,5,5
+Samsu-iluna 1739,1739,Dilbat,before,1,0,0,0,1,0,0,1,1
+Samsu-iluna 1739,1739,Isin,after,2,2,0,0,1,0,0,2,2
+Samsu-iluna 1739,1739,Isin,before,4,4,0,0,0,0,0,4,4
+Samsu-iluna 1739,1739,Kish,after,5,5,0,0,0,0,0,5,5
+Samsu-iluna 1739,1739,Kish,before,15,4,0,0,11,9,0,15,15
+Samsu-iluna 1739,1739,Larsa,after,2,2,0,0,0,0,0,2,2
+Samsu-iluna 1739,1739,Larsa,before,100,31,0,0,78,27,0,100,100
+Samsu-iluna 1739,1739,Nippur,after,65,45,0,0,23,59,0,52,65
+Samsu-iluna 1739,1739,Nippur,before,47,31,0,0,15,41,0,39,47
+Samsu-iluna 1739,1739,Pī-Kasî,after,34,21,0,0,24,0,0,34,34
+Samsu-iluna 1739,1739,Pī-Kasî,before,23,19,0,0,20,0,0,23,23
+Samsu-iluna 1739,1739,Sippar-Yahrurum,after,31,22,0,0,19,19,0,24,31
+Samsu-iluna 1739,1739,Sippar-Yahrurum,before,78,60,0,0,33,60,0,64,78
+Samsu-iluna 1739,1739,Ur,after,1,1,0,0,0,0,0,1,1
+Samsu-iluna 1739,1739,Ur,before,17,12,0,0,0,5,0,12,16
+Samsu-iluna 1739,1739,uncertain,after,28,16,0,0,28,6,0,28,28
+Samsu-iluna 1739,1739,uncertain,before,50,10,0,0,46,23,0,47,48
+Samsu-iluna 1739,1739,unknown,after,84,41,0,0,48,3,0,83,83
+Samsu-iluna 1739,1739,unknown,before,131,42,0,0,78,2,0,95,96
+Sargon II > Sennacherib,705,Nineveh,after,194,0,0,194,0,193,0,194,194
+Sargon II > Sennacherib,705,Nineveh,before,1094,0,0,1092,0,1091,0,1092,1094
+Esarhaddon 681,681,Nineveh,after,741,0,0,726,0,719,0,726,741
+Esarhaddon 681,681,Nineveh,before,96,0,0,96,0,95,0,96,96
+Esarhaddon 681,681,Sippar-Yahrurum,after,10,0,0,10,0,0,0,10,10
+Esarhaddon 681,681,Sippar-Yahrurum,before,3,0,0,3,0,0,0,3,3
+Cyrus 539,539,Babylon,after,7,0,0,1,0,0,3,1,1
+Cyrus 539,539,Babylon,before,7,0,0,0,0,0,6,0,0
+Cyrus 539,539,Borsippa,after,6,0,0,0,0,2,3,0,2
+Cyrus 539,539,Borsippa,before,3,0,0,0,0,0,0,0,0
+Cyrus 539,539,Nippur,after,21,0,0,0,0,21,10,0,21
+Cyrus 539,539,Nippur,before,11,0,0,0,0,11,4,0,11
+Cyrus 539,539,Ur,after,5,0,0,0,0,5,3,0,5
+Cyrus 539,539,Ur,before,3,0,0,0,0,3,3,0,3
+Cyrus 539,539,Uruk,after,44,0,0,3,0,5,36,3,5
+Cyrus 539,539,Uruk,before,61,3,0,13,0,15,37,16,16
+Cyrus 539,539,unknown,after,41,0,0,0,0,8,11,0,8
+Cyrus 539,539,unknown,before,31,1,0,0,0,0,7,1,1
+Darius I 521,521,Babylon,after,9,0,0,3,0,1,3,3,4
+Darius I 521,521,Babylon,before,6,0,0,0,0,0,3,0,0
+Darius I 521,521,Borsippa,after,1,0,0,0,0,0,0,0,0
+Darius I 521,521,Borsippa,before,6,0,0,0,0,2,3,0,2
+Darius I 521,521,Nippur,after,13,0,0,0,0,13,9,0,13
+Darius I 521,521,Nippur,before,21,0,0,0,0,21,11,0,21
+Darius I 521,521,Ur,after,13,0,0,0,0,13,11,0,13
+Darius I 521,521,Ur,before,5,0,0,0,0,5,3,0,5
+Darius I 521,521,Uruk,after,1,0,0,0,0,0,1,0,0
+Darius I 521,521,Uruk,before,45,0,0,3,0,5,35,3,5
+Darius I 521,521,uncertain,after,2,1,0,0,0,0,2,1,1
+Darius I 521,521,uncertain,before,2,1,0,0,0,0,0,1,1
+Darius I 521,521,unknown,after,19,0,0,0,0,6,4,0,6
+Darius I 521,521,unknown,before,42,0,0,0,0,8,12,0,8
+Larsa 1756 (scan),1756,Babylon,after,2,0,0,0,2,0,0,2,2
+Larsa 1756 (scan),1756,Babylon,before,1,1,0,0,1,0,0,1,1
+Larsa 1756 (scan),1756,Dilbat,after,1,1,0,0,1,0,0,1,1
+Larsa 1756 (scan),1756,Dilbat,before,1,0,0,0,1,0,0,1,1
+Larsa 1756 (scan),1756,Isin,after,2,2,0,0,0,0,0,2,2
+Larsa 1756 (scan),1756,Isin,before,3,3,0,0,0,0,0,3,3
+Larsa 1756 (scan),1756,Kish,after,13,4,0,0,9,7,0,13,13
+Larsa 1756 (scan),1756,Kish,before,6,0,0,0,5,5,0,5,5
+Larsa 1756 (scan),1756,Larsa,after,77,28,0,0,56,19,0,77,77
+Larsa 1756 (scan),1756,Larsa,before,114,23,0,0,103,20,0,109,109
+Larsa 1756 (scan),1756,Nippur,after,86,58,0,0,30,78,0,69,86
+Larsa 1756 (scan),1756,Nippur,before,29,18,0,0,6,28,0,23,29
+Larsa 1756 (scan),1756,Sippar-Yahrurum,after,79,63,0,0,35,60,0,67,79
+Larsa 1756 (scan),1756,Sippar-Yahrurum,before,18,12,0,0,7,13,0,14,18
+Larsa 1756 (scan),1756,Umma,after,1,0,0,0,0,1,0,0,1
+Larsa 1756 (scan),1756,Umma,before,1,0,0,0,0,1,0,0,1
+Larsa 1756 (scan),1756,Ur,after,18,13,0,0,0,5,0,13,17
+Larsa 1756 (scan),1756,Ur,before,3,1,0,0,0,3,0,1,3
+Larsa 1756 (scan),1756,uncertain,after,51,14,0,0,48,19,0,48,49
+Larsa 1756 (scan),1756,uncertain,before,17,4,0,0,14,12,0,16,16
+Larsa 1756 (scan),1756,unknown,after,125,45,0,0,74,3,0,94,95
+Larsa 1756 (scan),1756,unknown,before,36,6,0,0,27,2,0,28,28
