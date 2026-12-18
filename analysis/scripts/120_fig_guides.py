@@ -67,7 +67,12 @@ tab = pd.DataFrame(rows.values()).sort_values('year', ascending=False)
 tab.to_csv(f'{FIG}/Table1_events.csv', index=False)
 
 # ---------- Fig 3: blind scan ----------
-Y = pd.read_csv(f'{T}/cp_scan_years.csv'); Pp = pd.read_csv(f'{T}/cp_scan_points.csv')
+import glob  # 10,000-permutation runs (18 Dec 2026) when present, one file per stretch; else the 300-permutation run
+def _cat(pat, fb):
+    fs = sorted(glob.glob(f'{T}/{pat}')); return pd.concat([pd.read_csv(f) for f in fs]) if fs else pd.read_csv(f'{T}/{fb}')
+Y = _cat('cp_scan_years_10kg_*.csv', 'cp_scan_years.csv'); Pp = _cat('cp_scan_points_10kg_*.csv', 'cp_scan_points.csv')
+ORDER = ['Ur III', 'Old Babylonian', 'Neo-Assyrian', 'Neo-Babylonian and Achaemenid']
+Y['_o'] = Y.stretch.map({k: i for i, k in enumerate(ORDER)}); Y = Y.sort_values(['_o', 'year'])
 EVENTS = {2072: 'Š21', 2054: 'Š39', 2044: 'AS', 2035: 'ŠS', 2024: 'IS3', 1822: 'RS', 1792: 'Ha', 1763: 'Larsa', 1749: 'Si',
           1739: 'S lost', 745: 'TP III', 722: 'Sar II', 705: 'Senn', 681: 'Esarh', 669: 'Asb', 652: 'revolt', 626: 'Nabop',
           605: 'Nbk', 556: 'Nbn', 539: 'Cyrus', 530: 'Camb', 521: 'Dar I', 484: 'Xerxes'}
