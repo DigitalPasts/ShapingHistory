@@ -16,6 +16,8 @@ from _reigns import in_window   # a tablet dated only by reign enters a window o
 import os, numpy as np, pandas as pd, warnings; warnings.filterwarnings('ignore')
 R = WORK; O = f'{R}/turning'; rng = np.random.default_rng(101)
 NPERM = int(os.environ.get('SH_NPERM', 300)); W = 10
+SUF = os.environ.get('SH_SCAN_SUFFIX', '')          # e.g. '_10k' for the high-resolution rerun (script 122)
+GROUPS = os.environ.get('SH_SCAN_GROUPS', '1') == '1'  # 0 = skip the per-group scans
 d = pd.read_parquet(f'{R}/master_tablets.parquet').merge(
     pd.read_csv(f'{O}/tablet_dates_consolidated.csv')[['id', 'bce', 'king_final', 'year_known']], on='id', how='left')
 ARCH = ['Administrative', 'Letter', 'Legal', 'Business / Contracts']
@@ -24,6 +26,7 @@ d = d[d.year_known.fillna(False).astype(bool) | d.king_final.isin(__import__('_r
 VAE = [f'X{i}' for i in range(1, 13)]
 STRETCH = {'Ur III': (['Ur III'], 2105, 2010), 'Old Babylonian': (['Old Babylonian', 'Early Old Babylonian'], 1825, 1705),
            'Neo-Assyrian': (['Neo-Assyrian'], 720, 625), 'Neo-Babylonian and Achaemenid': (['Neo-Babylonian', 'Achaemenid'], 620, 485)}
+if os.environ.get('SH_SCAN_ONLY'): STRETCH = {k: v for k, v in STRETCH.items() if k in os.environ['SH_SCAN_ONLY'].split(',')}  # run stretches in parallel
 EVENTS = {2072: 'Sulgi 21 reforms', 2054: 'Sulgi 39, Puzris-Dagan', 2024: 'Ibbi-Suen 3, provinces lost', 2044: 'Amar-Suen accession',
           2035: 'Su-Suen accession', 1763: 'Hammurabi takes Larsa', 1739: 'Samsu-iluna loses the south', 1792: 'Hammurabi accession',
           1749: 'Samsu-iluna accession', 1822: 'Rim-Sin accession', 745: 'Tiglath-pileser III reform', 722: 'Sargon II accession',
@@ -84,16 +87,16 @@ for name, (pers, y0, y1) in STRETCH.items():
     g = d[d.period.isin(pers)]
     S = points(scan(g, y0, y1, ['site', 'genre'])); S.insert(0, 'stretch', name); Y.append(S)
     cp = S[S.change_point]; print(name, 'years scanned', len(S), '| change points', cp.year.tolist(), '| near events', cp.near_event.tolist())
-    for (site, gen), gg in g.groupby(['site', 'genre']):
+    for (site, gen), gg in (g.groupby(['site', 'genre']) if GROUPS else []):
         if len(gg) < 200: continue
         S2 = points(scan(gg, y0, y1, ['site']));
         if S2.empty: continue
         S2.insert(0, 'group', f'{site} {gen}'); S2.insert(0, 'stretch', name); G.append(S2)
         print('   ', site, gen, 'change points', S2[S2.change_point].year.tolist())
-Y = pd.concat(Y); Y.to_csv(f'{O}/cp_scan_years.csv', index=False)
-G = pd.concat(G) if G else pd.DataFrame(); G.to_csv(f'{O}/cp_scan_groups.csv', index=False)
+Y = pd.concat(Y); Y.to_csv(f'{O}/cp_scan_years{SUF}.csv', index=False)
+G = pd.concat(G) if G else pd.DataFrame(); G.to_csv(f'{O}/cp_scan_groups{SUF}.csv', index=False)
 P = pd.concat([Y[Y.change_point].assign(group='all sites and types'), G[G.change_point]] if len(G) else [Y[Y.change_point]])
-P.to_csv(f'{O}/cp_scan_points.csv', index=False)
+P.to_csv(f'{O}/cp_scan_points{SUF}.csv', index=False)
 # how often would a change point fall within 3 years of a listed event by chance? share of scanned years near an event
 for name in STRETCH:
     yrs = Y[Y.stretch == name].year; near = yrs.map(lambda y: any(abs(k - y) <= 3 for k in EVENTS)).mean()

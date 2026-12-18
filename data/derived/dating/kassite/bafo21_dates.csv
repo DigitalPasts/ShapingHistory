@@ -1,0 +1,418 @@
+nr,museum_no,year,king,n_found,kings_found
+1,CBS 7247,25.0,Burna-Buriaš II,2,Burna-Buriaš II
+2,UM 29-15-723,19.0,Kurigalzu,2,Kurigalzu
+3,CBS 3679,3.0,Kadašman-Turgu,2,Kadašman-Turgu
+4,UM 55-21-267,6.0,Kadašman-Enlil,1,Kadašman-Enlil
+5,UM 55-21-266,1.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+6,N 2255,8.0,Burna-Buriaš II,2,Burna-Buriaš II
+7,CBS 9939,9.0,,2,
+8,N 2265,,,0,
+9,UM 29-16-296,,,0,
+10,UM 55-21-265,0.0,Kudur-Enlil,2,Kudur-Enlil
+11,UM 55-21-153,7.0,Kadašman-Turgu,2,Kadašman-Turgu
+12,CBS 12915,1.0,Kudur-Enlil,1,Kudur-Enlil
+13,N 1035,2.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+14,CBS 7248,,Kadašman-Enlil,1,Kadašman-Enlil
+15,CBS 13374,,,0,
+16,UM 55-21-263,,,0,
+17,CBS 7209,12.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+18,UM 55-21-264,2.0,Kudur-Enlil,2,Kudur-Enlil
+19,N 2257,10.0,Kadašman-Enlil,2,Kadašman-Enlil
+20,CBS 7151,26.0,Burna-Buriaš II,1,Burna-Buriaš II
+21,CBS 11811,7.0,Kudur-Enlil,2,Kudur-Enlil
+22,N 1043,5.0,Kurigalzu,1,Kurigalzu
+23,UM 29-16-475,,,0,
+24,N 3441,,,0,
+25,UM 29-13-836,2.0,Kudur-Enlil,2,Kudur-Enlil
+26,CBS,7.0,,2,
+27,N 2594,6.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+28,N 1275,,,0,
+29,UM 29-13-564,,,0,
+30,CBS 4911,,,0,
+31,CBS 7750,6.0,,2,
+32,UM 29-13-429,6.0,Kurigalzu,1,Kurigalzu
+33,UM 29-13-791,6.0,Kurigalzu,1,Kurigalzu
+34,UM 29-13-823,,,0,
+35,UM 29-13-436,8.0,Kurigalzu,1,Kurigalzu
+36,CBS,,,0,
+37,UM 29-15-688,,,0,
+38,UM 29-15-701,11.0,Kurigalzu,1,Kurigalzu
+39,CBS 10978,13.0,Kurigalzu,1,Kurigalzu
+40,N 2504,14.0,Kurigalzu,1,Kurigalzu
+41,CBS 8867,15.0,Kurigalzu,1,Kurigalzu
+42,CBS 8865,1.0,Kurigalzu,1,Kurigalzu
+43,CBS 11138,16.0,Kurigalzu,1,Kurigalzu
+44,CBS 9821,17.0,Kurigalzu,1,Kurigalzu
+45,CBS 10960,17.0,Kurigalzu,1,Kurigalzu
+46,CBS 10961,,,0,
+47,CBS 11807,18.0,Kurigalzu,1,Kurigalzu
+48,CBS 7815,,,0,
+49,CBS 11829,19.0,Kurigalzu,1,Kurigalzu
+50,CBS 9254,20.0,Kurigalzu,1,Kurigalzu
+51,CBS 9950,20.0,Kurigalzu,1,Kurigalzu
+52,CBS 10963,20.0,Kurigalzu,1,Kurigalzu
+53,CBS 11863,21.0,Kurigalzu,1,Kurigalzu
+54,UM 29-13-370,21.0,Kurigalzu,1,Kurigalzu
+55,UM 29-13-875,21.0,Kurigalzu,1,Kurigalzu
+56,UM 29-15-690,,,0,
+57,CBS 11912,,,0,
+58,CBS,,,0,
+59,CBS 11436,,Kurigalzu,1,Kurigalzu
+60,UM 29-13-815,,Kurigalzu,1,Kurigalzu
+61,UM 29-15-245,,Kurigalzu,1,Kurigalzu
+62,UM 29-15-796,,,0,
+63,N 2268,,,0,
+64,CBS 7710,1.0,,1,
+65,N 2183,11.0,,1,
+66,UM 29-13-629 +,6.0,Kadašman-Enlil,2,Kadašman-Enlil
+67,UM 29-16-314,2.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+68,N 2056 + 2062,10.0,,1,
+69,UM 29-13-676,1.0,,2,
+70,UM 29-15-363,11.0,,1,
+71,CBS 7251,12.0,Šagarakti-šuriaš,3,Šagarakti-šuriaš
+72,CBS 11673,16.0,Kurigalzu,1,Kurigalzu
+73,UM 29-15-797,,,0,
+74,UM 29-15-127,,,0,
+75,N 2156,18.0,,2,
+76,CBS 1149,7.0,Kurigalzu,2,Kurigalzu
+77,UM 29-13-965,10.0,Kurigalzu,2,Kurigalzu
+78,UM 29-13-902,4.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+79,UM 29-15-641,4.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+80,UM 29-13-427b,4.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+81,CBS 3728,5.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+82,CBS 7758,8.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+83,N 2360,,Nazi-Maruttaš,1,Nazi-Maruttaš
+84,UM 29-13-340,,,0,
+85,UM 29-13-634,12.0,Kurigalzu,1,Kurigalzu
+86,CBS 6881,14.0,,1,
+87,CBS 12599,,,0,
+88,UM 29-13-346,14.0,Kurigalzu,1,Kurigalzu
+89,CBS 3492,,,0,
+90,UM 29-13-523,16.0,Kurigalzu,1,Kurigalzu
+91,UM 29-15-700,17.0,Kurigalzu,1,Kurigalzu
+92,UM 29-15-318,18.0,Kurigalzu,1,Kurigalzu
+93,UM 29-15-378,,,0,
+94,CBS 10428,,,0,
+95,CBS,,Kurigalzu,1,Kurigalzu
+96,CBS 11930,4.0,Nazi-Maruttaš,3,Nazi-Maruttaš
+97,CBS 6603,,,0,
+98,CBS 11474,19.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+99,UM 29-15-784,22.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+100,UM 29-16-757,24.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+101,CBS 6642,,,1,
+102,UM 29-15-506,6.0,Kadašman-Turgu,2,Kadašman-Turgu
+103,UM 29-16-120,,,0,
+104,N 4406,4.0,Kudur-Enlil,1,Kudur-Enlil
+105,CBS 11103,8.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+106,CBS 2130,,,0,
+107,CBS 4592,,,0,
+108,UM 29-13-657,11.0,,2,
+109,CBS 11108,,,0,
+110,UM 29-13-667,,,0,
+113,UM 29-13-628,,,0,
+114,CBS 7234,1.0,Kaštiliaš IV,1,Kaštiliaš IV
+115,UM 29-15-156,1.0,Kaštiliaš IV,1,Kaštiliaš IV
+116,UM 29-15-184,1.0,,1,
+117,CBS 87,1.0,Kaštiliaš IV,1,Kaštiliaš IV
+118,CBS 6886,3.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+119,UM 29-15-533,,,0,
+120,CBS 10744,6.0,Šagarakti-šuriaš,13,Šagarakti-šuriaš
+121,CBS 11144,2.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+122,CBS 3167,20.0,,3,
+123,CBS 13352,5.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+124,CBS 8864,2.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+125,UM 29-13-205,4.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+126,UM 29-,,,0,
+127,UM 29-15-703,5.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+128,UM 29-13-855,5.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+129,UM 29-15-981,9.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+130,UM 29-16-617,,,0,
+131,CBS 11728,4.0,Burna-Buriaš II,2,Burna-Buriaš II
+132,UM 29-13-775,5.0,Kurigalzu,1,Kurigalzu
+133,UM 29-13-950,6.0,,1,
+134,CBS 3043,14.0,Kurigalzu,1,Kurigalzu
+135,UM 29-13-245,20.0,Kurigalzu,1,Kurigalzu
+136,UM 29-15-719,21.0,Kurigalzu,1,Kurigalzu
+137,UM 29-13-430,4.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+138,CBS 11680,4.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+139,UM 29-13-888,17.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+140,UM 29-13-963,18.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+141,CBS 6637,19.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+142,UM 29-15-53,,,0,
+143,N 1032,22.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+144,CBS 7762,22.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+145,CBS 12600,,,0,
+146,N 772 + N 866,22.0,,1,
+147,CBS 3717,,,1,
+148,CBS 3076,1.0,,1,
+149,UM 29-13-941,,,0,
+150,N 2135,,,0,
+151,N 1684,5.0,Kadašman-Enlil,1,Kadašman-Enlil
+152,UM 29-13-478,4.0,Kudur-Enlil,1,Kudur-Enlil
+153,UM 29-13-668,5.0,,7,
+154,UM 29-16-710,11.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+155,CBS 10238,8.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+156,CBS 11542,14.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+157,CBS 11467,16.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+159,N 2683,24.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+161,CBS 3051,14.0,Kadašman-Turgu,1,Kadašman-Turgu
+162,N 4403,12.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+164,UM 29-15-968,3.0,Kudur-Enlil,3,Kudur-Enlil
+165,N 1520,8.0,Kadašman-Enlil,2,Kadašman-Enlil;Kudur-Enlil
+167,CBS 8719,,,0,
+169,CBS 15027,1.0,Kudur-Enlil,2,Kudur-Enlil
+171,CBS 13360,2.0,Kudur-Enlil,1,Kudur-Enlil
+173,UM 29-16-110,2.0,Kudur-Enlil,1,Kudur-Enlil
+174,CBS 8721,2.0,Kudur-Enlil,2,Kudur-Enlil
+176,CBS 7707,3.0,Kudur-Enlil,2,Kudur-Enlil
+178,CBS 13364,3.0,Kudur-Enlil,2,Kudur-Enlil
+180,UM 29-15-726,3.0,Kudur-Enlil,2,Kudur-Enlil
+182,UM 29-13-490,3.0,Kudur-Enlil,2,Kudur-Enlil
+184,CBS 13365,3.0,Kudur-Enlil,2,Kudur-Enlil
+186,CBS 7700,4.0,Kudur-Enlil,1,Kudur-Enlil
+187,N 2029,8.0,Šagarakti-šuriaš,4,Šagarakti-šuriaš
+188,N 1967,3.0,Kaštiliaš IV,2,Kaštiliaš IV
+189,CBS 7774,10.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+190,CBS 7395,10.0,Šagarakti-šuriaš,3,Šagarakti-šuriaš
+191,UM 29-16-298,,,0,
+192,CBS 8708,3.0,,1,
+193,UM 29-16-125,,,0,
+194,N 2033,,,0,
+195,UM 29-16-133,10.0,Burna-Buriaš II,2,Burna-Buriaš II
+196,UM 29-13-985,13.0,Kurigalzu,2,Kurigalzu
+197,CBS 11773,14.0,Kurigalzu,2,Kurigalzu;Nazi-Maruttaš
+199,CBS 9896,25.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+201,CBS 7261,6.0,Kadašman-Turgu,1,Kadašman-Turgu
+202,N 2911,,,0,
+203,UM29-13-301,16.0,Kadašman-Turgu,1,Kadašman-Turgu
+204,CBS 8688,6.0,Kadašman-Enlil,1,Kadašman-Enlil
+205,CBS 13354,1.0,Kadašman-Enlil,1,Kadašman-Enlil
+207,UM 29-15-780,1.0,Kudur-Enlil,1,Kudur-Enlil
+209,N 2240,1.0,Kudur-Enlil,1,Kudur-Enlil
+211,CBS 13373,1.0,Kudur-Enlil,2,Kudur-Enlil
+213,CBS 7255,2.0,Kudur-Enlil,1,Kudur-Enlil
+215,CBS 8682,2.0,Kudur-Enlil,2,Kudur-Enlil
+217,CBS 8689,3.0,Kudur-Enlil,2,Kudur-Enlil
+219,CBS 13367,3.0,Kudur-Enlil,2,Kudur-Enlil
+220,N 2889,9.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+222,CBS 10964,,,0,
+223,UM 29-13-251,24.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+225,CBS 8657,15.0,Kadašman-Turgu,1,Kadašman-Turgu
+226,CBS 7705,6.0,,1,
+227,CBS 8683,1.0,Kudur-Enlil,1,Kudur-Enlil
+229,CBS 15038,1.0,Kudur-Enlil,2,Kudur-Enlil
+231,UM 29-16-127,2.0,,2,
+233,CBS 15018,,,0,
+234,CBS 7712,2.0,,1,
+235,CBS 15026,2.0,,1,
+237,CBS 15019,2.0,Kudur-Enlil,2,Kudur-Enlil
+239,UM 29-16-305,2.0,Kudur-Enlil,1,Kudur-Enlil
+241,CBS 7243,3.0,Kudur-Enlil,2,Kudur-Enlil
+242,UM 29-13-276,3.0,,1,
+243,CBS 7260,3.0,Kudur-Enlil,2,Kudur-Enlil
+245,UM 29-15-984,3.0,,1,
+246,CBS 8112,,,0,
+247,CBS 8706b,5.0,,1,
+248,CBS 7731,,,0,
+249,CBS 7736,6.0,,2,
+251,CBS 7257,2.0,Kudur-Enlil,2,Kudur-Enlil
+253,CBS 15017,3.0,Kudur-Enlil,2,Kudur-Enlil
+255,CBS 8810,7.0,Kadašman-Enlil,1,Kadašman-Enlil
+256,N 1305,10.0,Burna-Buriaš II,4,Burna-Buriaš II
+257,N 1295,10.0,Burna-Buriaš II,1,Burna-Buriaš II
+258,N 2233,10.0,Burna-Buriaš II,2,Burna-Buriaš II
+259,CBS 8806,3.0,Kudur-Enlil,1,Kudur-Enlil
+260,CBS 15039,3.0,Kudur-Enlil,2,Kudur-Enlil
+262,CBS 13371,3.0,Kudur-Enlil,2,Kudur-Enlil
+264,CBS 15029,1.0,,2,
+266,UM 29-16-83,1.0,Kudur-Enlil,1,Kudur-Enlil
+267,CBS 9960,1.0,Kudur-Enlil,1,Kudur-Enlil
+268,UM 29-16-718,1.0,Kudur-Enlil,1,Kudur-Enlil
+269,N 2263,10.0,Burna-Buriaš II,2,Burna-Buriaš II
+270,CBS 13515,12.0,Burna-Buriaš II,2,Burna-Buriaš II
+271,CBS 7211,7.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+272,UM 29-15-250,,,0,
+273,N 2510,,,0,
+274,CBS 10695,,,0,
+275,CBS 9836,14.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+276,UM 29-13-854,15.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+277,UM 29-16-735,22.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+278,CBS 8091,1.0,Kadašman-Enlil,3,Kadašman-Enlil
+279,CBS 7740,7.0,Kadašman-Enlil,2,Kadašman-Enlil
+280,UM 29-15-531,2.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+281,CBS 8513,2.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+282,UM 29-15-754,,,0,
+283,N 1799,4.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+284,CBS 10791,,,0,
+285,CBS 9838,0.0,Kaštiliaš IV,1,Kaštiliaš IV
+286,CBS,,,0,
+287,UM 29-13-166,,,1,
+288,UM 29-15-693,3.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+289,UM 29-13-587,11.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+290,CBS 10522+10523,15.0,,1,
+291,UM 29-13-437,2.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+292,CBS 11692,2.0,,1,
+293,UM 29-15-94,12.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+294,N 2888,,,0,
+295,UM 29-13-926,,,0,
+296,CBS 10548,,,0,
+297,CBS 9829,4.0,Burna-Buriaš II,1,Burna-Buriaš II
+298,UM 29-15-800,14.0,,2,
+299,UM 29-15-470,,,0,
+300,N 2014,19.0,Kurigalzu,1,Kurigalzu
+301,CBS 10973,9.0,Kurigalzu,1,Kurigalzu
+302,UM 29-16-231,,,0,
+303,N2011,,,0,
+304,N 6302,12.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+305,CBS 11487,14.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+306,CBS 11448,16.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+307,N 2371,,,0,
+308,N 2496,1.0,,1,
+309,CBS 8740,3.0,Kudur-Enlil,1,Kudur-Enlil
+310,CBS 3830,9.0,,1,
+311,N 2401,,,0,
+312,CBS 10909,,,0,
+313,CBS 13516,7.0,Kadašman-Enlil,2,Kadašman-Enlil
+314,UM 29-13-653,5.0,Šagarakti-šuriaš,3,Kurigalzu;Šagarakti-šuriaš
+315,CBS 7239,8.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+316,UM 29-15-312,,,0,
+317,CBS 6097 + N 1018,,,0,
+318,CBS 10772,3.0,,3,
+319,UM 29-15-112,11.0,,1,
+320,UM 29-15-4,,,0,
+321,CBS 6616,,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+322,UM 29-16-116,,,0,
+323,CBS 13514,24.0,Burna-Buriaš II,2,Burna-Buriaš II
+324,CBS 3015,4.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+325,N 2208,,,0,
+326,CBS 10740,6.0,Šagarakti-šuriaš,7,Šagarakti-šuriaš
+327,CBS 8710,7.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+328,CBS 9198,7.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+329,CBS 11104,11.0,Šagarakti-šuriaš,3,Šagarakti-šuriaš
+330,CBS 11105,11.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+331,CBS 10807,,,0,
+332,N 6303,14.0,,1,
+333,CBS 3290,,,0,
+334,UM 29-15-982,12.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+335,N 2592,,,0,
+336,N 2247,7.0,Kaštiliaš IV,2,Kaštiliaš IV
+337,UM 29-13-896,16.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+338,UM 29-13-867,16.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+339,UM 29-13-291,,,0,
+340,UM 29-13-270,22.0,,1,
+341,UM 29-13-277,23.0,,1,
+342,N 2629,,,0,
+343,UM 29-13-944,6.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+344,UM 29-13-971,,,0,
+345,UM 29-15-651,11.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+346,CBS 11473,17.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+347,N 6304,18.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+348,N 2615,,,0,
+349,UM 29-13-861,20.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+350,UM 29-13-835,20.0,Nazi-Maruttaš,3,Nazi-Maruttaš
+351,UM 29-13-916,21.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+352,UM 29-13-858,21.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+353,CBS 7232,,,0,
+354,CBS 13317,6.0,,1,
+355,UM 29-13-384,7.0,Kudur-Enlil,1,Kudur-Enlil
+356,UM 29-13-886,,,0,
+357,CBS 2,,,0,
+358,UM29-16-707,,,0,
+359,UM29-16-706,1.0,Kaštiliaš IV,1,Kaštiliaš IV
+360,UM 29-15-417,20.0,Burna-Buriaš II,2,Burna-Buriaš II
+361,CBS 8738,1.0,Kaštiliaš IV,1,Kaštiliaš IV
+362,CBS 3702,,,0,
+363,CBS 10243,26.0,Burna-Buriaš II,1,Burna-Buriaš II
+364,UM 29-15-722,2.0,Kurigalzu,2,Kurigalzu
+365,UM 29-16-550,5.0,Kurigalzu,1,Kurigalzu
+366,UM 29-13-280,6.0,Kurigalzu,1,Kurigalzu
+367,CBS 10357,8.0,Kurigalzu,1,Kurigalzu
+368,UM 29-15-303,12.0,Kurigalzu,1,Kurigalzu
+369,CBS 7722,23.0,Kurigalzu,1,Kurigalzu
+370,CBS 15050,24.0,Kurigalzu,1,Kurigalzu
+371,N 2644,4.0,,1,
+372,CBS 7759,3.0,,1,
+373,UM 29-15-765,4.0,Kaštiliaš IV,1,Kaštiliaš IV
+374,UM 29-13-845,15.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+375,UM 29-13-857,15.0,Nazi-Maruttaš,3,Nazi-Maruttaš
+376,UM 29-13-931,16.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+377,UM 29-13-898,16.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+378,CBS 11484,16.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+379,UM 29-13-933b,16.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+380,CBS 11465,16.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+381,UM 29-13-894,16.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+382,CBS 6634,17.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+383,CBS 8880,17.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+384,CBS 11493,18.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+385,UM 29-13-300,14.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+386,CBS 11476,15.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+387,UM 29-13-919,2.0,Kaštiliaš IV,2,Kaštiliaš IV
+388,UM 29-13-313,,,0,
+389,CBS 9256,19.0,Burna-Buriaš II,2,Burna-Buriaš II
+390,N 6300,,,0,
+391,CBS 10389,13.0,Kurigalzu,1,Kurigalzu
+392,UM 29-16-619,,,0,
+393,N 4525,9.0,,1,
+394,CBS 7270,,,0,
+395,N 2434 + N 4287,,,0,
+396,UM 29-15-708,1.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+397,CBS 6632,12.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+398,N 4320,,,0,
+399,CBS 8729,12.0,,1,
+400,CBS 2285,9.0,Kurigalzu,1,Kurigalzu
+401,CBS 10541,17.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+402,N 865,10.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+403,UM 29-13-635,,,0,
+404,UM 29-15-777,,,0,
+405,UM 29-15-305,19.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+406,CBS 8714,19.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+407,UM 29-13-915,8.0,Kudur-Enlil,1,Kudur-Enlil
+408,UM 29-16-363,,,0,
+409,N 2616,12.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+410,CBS 11021,12.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+411,UM 29-16-688,12.0,Šagarakti-šuriaš,2,Šagarakti-šuriaš
+412,N 2006,,,0,
+413,CBS 8570,0.0,Kaštiliaš IV,1,Kaštiliaš IV
+414,CBS 8512,1.0,Kaštiliaš IV,1,Kaštiliaš IV
+415,CBS 7238,7.0,,1,
+416,UM 29-15-205,10.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+417,CBS 11964,,,0,
+418,UM 29-15-307,3.0,Kudur-Enlil,1,Kudur-Enlil
+419,UM 29-13-906,4.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+420,N 863,,Kaštiliaš IV,1,Kaštiliaš IV
+421,N 2311,3.0,Burna-Buriaš II,2,Burna-Buriaš II
+422,CBS 7271,3.0,Burna-Buriaš II,2,Burna-Buriaš II
+423,UM 29-13-286,6.0,Burna-Buriaš II,2,Burna-Buriaš II
+424,CBS 13712,21.0,,1,
+425,CBS 11997,18.0,Kurigalzu,1,Kurigalzu
+426,UM 29-15-669,22.0,Kurigalzu,1,Kurigalzu
+427,N 3407,,Kurigalzu,1,Kurigalzu
+429,N 2607,2.0,,1,
+431,N 2552,,,0,
+433,N 2545,5.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+434,UM 29-15-653,,,0,
+435,N 2531,11.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+437,CBS 10754,11.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+439,N 6301,13.0,,2,
+441,CBS 6639,18.0,Nazi-Maruttaš,1,Nazi-Maruttaš
+442,UM 29-15-38a,19.0,Nazi-Maruttaš,2,Nazi-Maruttaš
+443,N 2997,,,0,
+445,N 2472,,,0,
+446,CBS 11460,16.0,,1,
+448,N 2489,8.0,Kadašman-Enlil,1,Kadašman-Enlil
+450,N 6308,1.0,,1,
+451,N 4424,,,0,
+452,UM 29-15-544,,,0,
+453,N 2985,,,0,
+454,CBS 10588,,,1,
+456,N 6309,4.0,Kaštiliaš IV,1,Kaštiliaš IV
+458,CBS 10614,,,0,
+459,N 5252,2.0,,1,
+460,FLP 639,2.0,Šagarakti-šuriaš,1,Šagarakti-šuriaš
+461,FLP 1039,,,0,
+462,FLP 1309,,,0,
+463,FLP 1338,3.0,,1,
+464,FLP 1416,8.0,Kudur-Enlil,2,Kudur-Enlil
+465,FLP 1448,2.0,Kudur-Enlil,4,Kudur-Enlil
+466,FLP 1500,7.0,Kadašman-Enlil,1,Kadašman-Enlil
+467,MLC 2217,3.0,,1,

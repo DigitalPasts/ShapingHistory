@@ -1,0 +1,73 @@
+stretch,year,feature,shift_rsd
+Old Babylonian,1756,X1,-0.1662802748303384
+Old Babylonian,1756,X2,0.5149329978872594
+Old Babylonian,1756,X3,-0.48505523225766395
+Old Babylonian,1756,X4,-0.6228762252796047
+Old Babylonian,1756,X5,0.6272069996224644
+Old Babylonian,1756,X6,0.16593657869885836
+Old Babylonian,1756,X7,-0.49218931113279146
+Old Babylonian,1756,X8,-0.5143717822262075
+Old Babylonian,1756,X9,0.3846007214209114
+Old Babylonian,1756,X10,-0.037702874269853304
+Old Babylonian,1756,X11,0.3631351356468324
+Old Babylonian,1756,X12,0.16191293530601877
+Old Babylonian,1756,loghw,-0.5530033247228601
+Old Babylonian,1756,corner_fill,
+Old Babylonian,1756,rect,
+Old Babylonian,1756,taper,
+Old Babylonian,1756,thick_side,
+Old Babylonian,1756,thick_end,
+Old Babylonian,1757,X1,-0.0995947991087607
+Old Babylonian,1757,X2,0.41555356581961445
+Old Babylonian,1757,X3,-0.40468633344391786
+Old Babylonian,1757,X4,-0.5445761310355817
+Old Babylonian,1757,X5,0.5803391295910388
+Old Babylonian,1757,X6,0.1792906586554921
+Old Babylonian,1757,X7,-0.38247232071734993
+Old Babylonian,1757,X8,-0.595589518250676
+Old Babylonian,1757,X9,0.1238791110514355
+Old Babylonian,1757,X10,-0.1502933361628229
+Old Babylonian,1757,X11,0.4627943258178739
+Old Babylonian,1757,X12,0.18104258974954257
+Old Babylonian,1757,loghw,-0.5318179539157825
+Old Babylonian,1757,corner_fill,
+Old Babylonian,1757,rect,
+Old Babylonian,1757,taper,
+Old Babylonian,1757,thick_side,
+Old Babylonian,1757,thick_end,
+Old Babylonian,1792,X1,0.9260305569957666
+Old Babylonian,1792,X2,-0.2298220461287253
+Old Babylonian,1792,X3,0.18553118965087137
+Old Babylonian,1792,X4,0.020571594092627113
+Old Babylonian,1792,X5,-0.17305801121860284
+Old Babylonian,1792,X6,0.3321678696190573
+Old Babylonian,1792,X7,0.0019086263298340933
+Old Babylonian,1792,X8,0.00011106972296131252
+Old Babylonian,1792,X9,-0.5902452118284214
+Old Babylonian,1792,X10,0.13107756495997602
+Old Babylonian,1792,X11,-0.07904393655557133
+Old Babylonian,1792,X12,0.10343209705354485
+Old Babylonian,1792,loghw,0.2906705127904592
+Old Babylonian,1792,corner_fill,
+Old Babylonian,1792,rect,
+Old Babylonian,1792,taper,
+Old Babylonian,1792,thick_side,
+Old Babylonian,1792,thick_end,
+Neo-Babylonian and Achaemenid,529,X1,0.043746177709258774
+Neo-Babylonian and Achaemenid,529,X2,-1.4337137247568785
+Neo-Babylonian and Achaemenid,529,X3,-0.41788674760224126
+Neo-Babylonian and Achaemenid,529,X4,-0.18082696811524807
+Neo-Babylonian and Achaemenid,529,X5,0.14103814631298733
+Neo-Babylonian and Achaemenid,529,X6,-0.42675607776708513
+Neo-Babylonian and Achaemenid,529,X7,1.0960123347859383
+Neo-Babylonian and Achaemenid,529,X8,0.7327545862086743
+Neo-Babylonian and Achaemenid,529,X9,-0.4497624951257961
+Neo-Babylonian and Achaemenid,529,X10,0.5520640486895478
+Neo-Babylonian and Achaemenid,529,X11,0.053397512532386
+Neo-Babylonian and Achaemenid,529,X12,-0.0074062885984024955
+Neo-Babylonian and Achaemenid,529,loghw,2.0946388393241526
+Neo-Babylonian and Achaemenid,529,corner_fill,
+Neo-Babylonian and Achaemenid,529,rect,
+Neo-Babylonian and Achaemenid,529,taper,
+Neo-Babylonian and Achaemenid,529,thick_side,
+Neo-Babylonian and Achaemenid,529,thick_end,
