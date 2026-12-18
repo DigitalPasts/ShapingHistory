@@ -72,9 +72,20 @@ def tables():
     t['si_signs_profile'] = md(e.round(3).fillna(''), '**Table S13.1. Sign-use profile before and after each event.** Same windows, strata and permutations as the shape protocol (S8), with the 12 principal components of the reading profile in place of the VAE numbers; Larsa 1756 is the scan change point, not an event. Cyrus and Darius I: too few transliterated tablets. Scripts 134, 100.')
     i = pd.read_csv(f'{T}/sign_indices_events.csv')
     i = i[i['index'].notna()][['event', 'index', 'n_before', 'n_after', 'median_before', 'median_after', 'shift_sd', 'q']]
-    t['si_signs_idx'] = md(i.round(3).fillna(''), '**Table S13.2. Indices of the syllabary.** inventory40, distinct readings in 40 signs; logo_share, logograms (meaningful for Akkadian only); nondefault_share, syllabic values with homophone index 2 or more; cvc_share, CVC syllabograms. Shift in robust SD, stratified permutation (2,000), BH q over events. Script 135.')
+    t['si_signs_idx'] = md(i.round(3).fillna(''), '**Table S13.2. Indices of the syllabary.** inventory40, distinct readings in 40 signs; logo_share, logograms (meaningful for Akkadian only); usual_homophone, share of the usual sign in homophone sets (Akkadian only); nondefault_share, syllabic values with homophone index 2 or more; cvc_share, CVC syllabograms. Shift in robust SD, stratified permutation (2,000), BH q over events. Script 135.')
     c = pd.read_csv(f'{T}/text_coverage_events.csv').groupby(['event', 'side'], sort=False)[['tablets', 'cdli_atf', 'bdtns', 'oracc', 'archibab', 'ebl', 'any_text']].sum().reset_index()
     t['si_signs_cov'] = md(c, '**Table S13.3. Transliterated tablets in each window.** Archival tablets at sites present on both sides; any_text counts CDLI, BDTNS, Oracc and Archibab (eBL records mostly lack transliterations). Script 133.')
+    hs = pd.read_csv(f'{T}/homophone_sets.csv')
+    t['si_signs_homoph'] = md(hs, '**Table S13.4. Homophone sets.** For each Akkadian period, the twelve syllables most often written with more than one sign; usual, the most frequent sign; variants with counts; share of the usual sign. Script 134.')
+    sc = []
+    for st in ['UrIII', 'OldBabylonian', 'Neo-Assyrian']:
+        y = pd.read_csv(f'{T}/cp_scan_years_signs_{st}.csv')
+        sc.append(dict(stretch=st, years_scanned=len(y), years_q_below_005=int((y.q < 0.05).sum()), change_points=', '.join(str(int(v)) for v in y[y.change_point.astype(bool)].year)))
+    t['si_signs_scan'] = md(pd.DataFrame(sc), '**Table S13.5. Blind scan of the sign profile.** Years scanned (at least 30 transliterated tablets on each side), years passing the correction (q < 0.05), and change points. 2,000 permutations a year. Script 101 with SH_REP=signs.')
+    a = pd.read_csv(f'{T}/scan_1756_archibab_types.csv')
+    t['si_1756_types'] = md(a.sort_values('before', ascending=False).head(15), '**Table S9.3. Archibab document types at Larsa and of unknown origin, Hammurabi 27-36 (before) and Hammurabi 37 - Samsu-iluna 3 (after).** All dated Archibab texts except letters, photographed or not. Script 138.')
+    u = pd.read_csv(f'{T}/scan_1756_subsets.csv')[['subset', 'strata_by', 'n_before', 'n_after', 'excess', 'p']].round(4)
+    t['si_1756_subsets'] = md(u.fillna(''), '**Table S9.4. The 1756 BCE change without particular blocks of tablets.** Script 137.')
     return t
 
 def table1():
@@ -126,9 +137,10 @@ def addpart(tag):
     i = add.index(f'<!-- {tag} -->') + len(f'<!-- {tag} -->'); j = add.find('<!--', i); return add[i:j if j > 0 else None]
 new = new.replace('# S8. The turning-point protocol', addpart('S6') + '\n# S8. The turning-point protocol')
 new = new.replace('# S9. The blind change-point scan', addpart('S7') + '\n# S9. The blind change-point scan')
-new = new.replace('# S10. Polity scores', addpart('S8') + open(f'{H}/si_bdtns.md').read() + '\n# S10. Polity scores')
+new = new.replace('# S10. Polity scores', addpart('S8') + open(f'{H}/si_bdtns.md').read() + open(f'{H}/si_1756_archibab.md').read() + '\n# S10. Polity scores')
 new = new.replace('# S13. Code, data and datasets', open(f'{H}/si_signs.md').read() + '\n# S14. Code, data and datasets')
 new = new.replace('and 300 permutations per year', 'and 10,000 permutations per year')
+new = re.sub(r'\*\*Is this known\?\*\*[^\n]*', '**Is this known?** No study we found describes a change in the format of Larsa administrative tablets in these years. Read against the document types of Archibab, the change is one in the kinds of record kept, from accounts to receipts and loans, and not in the form of any one kind (see the end of this section).', new)
 new = re.sub(r'\{\{TABLE:(\w+)\}\}', lambda m: tb.get(m.group(1), f'*[table {m.group(1)} not available]*'), new)
 cb = ''.join(open(f'{P}/centralization/{f}').read() + '\n\n' for f in ['si_codebook_0_intro.md', 'si_codebook_1_A.md', 'si_codebook_2_B.md', 'si_codebook_3_C.md', 'si_codebook_4_limits.md'])
 cb = re.sub(r'^(#+) ', lambda m: '#' + m.group(1) + ' ', cb, flags=re.M)   # codebook headings one level down

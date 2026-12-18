@@ -1,0 +1,37 @@
+family,col,syllable,usual,variants,share_usual
+MB,H1,sza,sza,"sza 1903, sza2 40, sza10 9",0.975
+MB,H2,szu,szu,"szu 1480, szu2 98, szu14 9, szu3 1",0.932
+MB,H3,ti,ti,"ti 1263, ti7 40, ti4 15, ti3 5",0.955
+MB,H4,ta,ta,"ta 1141, ta5 37, ta2 25",0.948
+MB,H5,li,li,"li 745, li2 189, li3 46",0.76
+MB,H6,mi,mi,"mi 897, mi3 31",0.967
+MB,H7,ka,ka,"ka 732, ka4 149, ka3 46",0.79
+MB,H8,tu,tu,"tu 517, tu4 172, tu3 133, tu2 40",0.6
+MB,H9,te,te,"te 643, te9 23",0.965
+MB,H10,bi,bi,"bi 563, bi2 80, bi4 4",0.87
+MB,H11,ru,ru,"ru 587, ru3 39",0.938
+MB,H12,pa,pa,"pa 544, pa2 32",0.944
+NA,H1,sza,sza2,"sza2 8198, sza 8154, sza3 12",0.501
+NA,H2,szu,szu2,"szu2 9853, szu 2984",0.768
+NA,H3,li,li2,"li2 3834, li 3089, li8 4, li3 1",0.553
+NA,H4,tu,tu,"tu 2810, tu2 2181, tu4 1",0.563
+NA,H5,be,be,"be 4165, be2 201",0.954
+NA,H6,asz,asz,"asz 2288, asz2 1840",0.554
+NA,H7,da,da,"da 2503, da3 69",0.973
+NA,H8,sa,sa,"sa 2183, sa3 62, sa16 2, sa2 1",0.971
+NA,H9,il,il,"il 1356, il3 308, il2 3, il5 1",0.813
+NA,H10,qi,qi,"qi 1008, qi2 591",0.63
+NA,H11,mi,mi,"mi 893, mi3 319",0.737
+NA,H12,ar,ar,"ar 498, ar2 374",0.571
+OB,H1,li,li,"li 1516, li2 872, li9 4, li3 1",0.634
+OB,H2,bi,bi,"bi 1275, bi2 229, bi3 4",0.845
+OB,H3,ba,ba,"ba 1334, ba4 143, ba6 7, ba8 1",0.898
+OB,H4,ri,ri,"ri 1376, ri2 58",0.96
+OB,H5,la,la,"la 1136, la2 26",0.978
+OB,H6,ka,ka,"ka 1050, ka3 33, ka2 6",0.964
+OB,H7,lu,lu,"lu 822, lu2 123, lu5 1",0.869
+OB,H8,isz,isz,"isz 749, isz8 124, isz11 21, isz7 1",0.837
+OB,H9,ku,ku,"ku 795, ku3 41, ku5 15, ku8 4",0.925
+OB,H10,di,di,"di 809, di3 35, di2 2",0.956
+OB,H11,su,su,"su 478, su2 206, su4 28, su3 2",0.667
+OB,H12,asz,asz,"asz 646, asz2 18",0.973

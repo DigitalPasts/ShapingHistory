@@ -1,0 +1,123 @@
+id,side,site,designation,series,genres,archive,museum,bce,king_final,archibab,record_kind,height,width,photo_hw
+249587,before,Larsa,"AUCT 4, 080",AUCT 4,Administrative,,Siegfried H. Horn Museum,1761.0,Hammurapi,False,other,,,1.01
+249618,before,Larsa,"AUCT 4, 045",AUCT 4,Administrative,,Siegfried H. Horn Museum,1763.0,Rim-Sin,False,other,,,0.93
+270780,before,uncertain,"CUSAS 15, 163",CUSAS 15,Administrative,,Rare Manuscript Collections,1764.0,Rim-Sin,True,rations / wages,,,0.9
+272543,before,uncertain,LoC 018,LoC 018,Administrative,,Library of Congress,1759.0,Hammurapi,False,other,50.0,40.0,0.99
+273698,before,unknown,TCVC 766,TCVC 766,Administrative,,Museo di Antichità di Torino,1764.0,Rim-Sin,True,no transliteration,,,2.0
+347360,before,uncertain,"OECT 15, 017",OECT 15,Administrative,,Ashmolean Museum,1762.0,Hammurapi,True,no transliteration,55.0,67.0,0.96
+347363,before,uncertain,"OECT 15, 020",OECT 15,Administrative,,Ashmolean Museum,1762.0,Hammurapi,True,no transliteration,,,1.64
+347364,before,uncertain,"OECT 15, 021",OECT 15,Administrative,,Ashmolean Museum,1762.0,Hammurapi,True,no transliteration,,,1.9
+347365,before,uncertain,"OECT 15, 022",OECT 15,Administrative,,Ashmolean Museum,1760.0,Hammurapi,True,no transliteration,,,1.62
+347370,before,Larsa,"OECT 15, 027",OECT 15,Administrative,,Ashmolean Museum,1759.0,Hammurapi,True,no transliteration,,,1.58
+347435,before,Larsa,"OECT 15, 092",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1757.0,Hammurapi,True,no transliteration,,,1.44
+347439,before,uncertain,"OECT 15, 096",OECT 15,Administrative,,Ashmolean Museum,1762.0,Hammurapi,True,no transliteration,,,1.58
+347449,before,Larsa,"OECT 15, 106",OECT 15,Administrative,,Ashmolean Museum,1761.0,Hammurapi,True,no transliteration,,,1.6
+347455,before,Larsa,"OECT 15, 112",OECT 15,Administrative,,Ashmolean Museum,1757.0,Hammurapi,True,no transliteration,,,1.47
+347460,before,Larsa,"OECT 15, 117",OECT 15,Administrative,,Ashmolean Museum,1761.0,Hammurapi,True,no transliteration,,,0.87
+347469,before,Larsa,"OECT 15, 126",OECT 15,Administrative,,Ashmolean Museum,1757.0,Hammurapi,True,no transliteration,,,1.48
+347471,before,Larsa,"OECT 15, 128",OECT 15,Administrative,,Ashmolean Museum,1758.0,Hammurapi,True,no transliteration,,,0.81
+347476,before,Larsa,"OECT 15, 133",OECT 15,Administrative,,Ashmolean Museum,1761.0,Hammurapi,True,no transliteration,,,1.66
+347484,before,Larsa,"OECT 15, 141",OECT 15,Administrative,,Ashmolean Museum,1765.0,Rim-Sin,True,no transliteration,,,1.01
+347588,before,uncertain,"OECT 15, 246",OECT 15,Administrative,,Ashmolean Museum,1758.0,Hammurapi,True,no transliteration,,,1.59
+347597,before,Larsa,"OECT 15, 255",OECT 15,Administrative,,Ashmolean Museum,1765.0,Rim-Sin,True,no transliteration,,,1.09
+347608,before,Larsa,"OECT 15, 266",OECT 15,Administrative,,Ashmolean Museum,1766.0,Rim-Sin,True,no transliteration,,,1.58
+373139,before,unknown,"VS 18, 076",VS 18,Administrative,,Vorderasiatisches Museum,1757.0,Hammurapi,True,field / harvest,,,1.46
+382171,before,unknown,"TCBI 2/3, 37",TCBI 2,Administrative,,Banca d'Italia,1757.0,Hammurapi,True,no transliteration,49.0,40.0,1.27
+389202,before,unknown,"TLB 01, 297",TLB 01,Administrative,,de Liagre Böhl Collection,1758.0,Hammurapi,True,no transliteration,,,0.93
+416905,before,unknown,ROM 910x209.009,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,False,no transliteration,,,0.83
+416908,before,unknown,ROM 910x209.012 & ROM 910x209.013,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1758.0,Hammurapi,False,no transliteration,,,0.97
+416930,before,unknown,ROM 910x209.035,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,False,no transliteration,,,1.37
+417014,before,unknown,ROM 910x209.157,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1763.0,Hammurapi,False,no transliteration,,,1.15
+417145,before,Larsa,ROM 910x209.339,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1766.0,Rim-Sin,False,no transliteration,,,0.76
+417205,before,Larsa,"Archibab 3, 004",Archibab 3,Administrative,,Royal Ontario Museum of Archaeology,1762.0,Hammurapi,True,no transliteration,,,1.27
+417217,before,Larsa,ROM 910x209.459,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1766.0,Rim-Sin,False,no transliteration,,,0.68
+417271,before,Larsa,"Archibab 3, 006",Archibab 3,Administrative,,Royal Ontario Museum of Archaeology,1760.0,Hammurapi,True,no transliteration,,,0.59
+417296,before,Larsa,ROM 910x209.553,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1766.0,Rim-Sin,False,no transliteration,,,1.54
+417325,before,unknown,ROM 910x209.598,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1758.0,Hammurapi,False,no transliteration,,,1.67
+417394,before,unknown,ROM 925.062.505,ROM 925,Administrative,,Royal Ontario Museum of Archaeology,1758.0,Hammurapi,False,no transliteration,,,2.02
+417432,before,Larsa,ROM 967.287.062,ROM 967,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,True,no transliteration,,,1.63
+417438,before,unknown,ROM 967.287.077 & ROM 967.287.080,ROM 967,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,True,no transliteration,,,1.63
+417440,before,Larsa,"Archibab 3, 005",Archibab 3,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,True,no transliteration,,,1.03
+417443,before,unknown,ROM 967.287.083,ROM 967,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,True,no transliteration,,,1.67
+423877,before,Larsa,MAH 15894,MAH 15894,Administrative,,Musée d'Art et d'Histoire,1764.0,Rim-Sin,False,no transliteration,,,2.02
+423882,before,Larsa,TEBA 09,TEBA 09,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,90.0,52.0,1.72
+423894,before,Larsa,TEBA 08,TEBA 08,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,90.0,55.0,1.71
+423896,before,Larsa,TEBA 07,TEBA 07,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,92.0,52.0,1.79
+423897,before,Larsa,TEBA 05,TEBA 05,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,85.0,50.0,1.73
+423900,before,Larsa,TEBA 01,TEBA 01,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,87.0,57.0,1.69
+423924,before,Larsa,TEBA 04,TEBA 04,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,85.0,55.0,1.8
+423956,before,Larsa,TEBA 10,TEBA 10,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,80.0,55.0,1.63
+423968,before,Larsa,TEBA 06,TEBA 06,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,90.0,50.0,1.75
+424366,before,Larsa,TEBA 03,TEBA 03,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,85.0,55.0,1.75
+460155,before,unknown,Fs Finkelstein 061-066 02,Fs Finkelstein 061,Administrative,,Free Library of Philadelphia,1758.0,Hammurapi,True,no transliteration,,,1.53
+460232,before,unknown,Fs Finkelstein 061-066 01,Fs Finkelstein 061,Administrative,,Free Library of Philadelphia,1758.0,Hammurapi,True,no transliteration,,,1.68
+492360,before,unknown,"BBVOT 01, 032",BBVOT 01,Administrative,,Louvre Museum,1757.0,Hammurapi,True,no transliteration,83.0,50.0,1.71
+347442,before,uncertain,"OECT 15, 099",OECT 15,Administrative,,Ashmolean Museum,1757.0,Hammurapi,True,no transliteration,,,1.26
+347466,before,uncertain,"OECT 15, 123",OECT 15,Administrative,,Ashmolean Museum,1758.0,Hammurapi,True,no transliteration,,,1.59
+389205,before,unknown,"TLB 01, 273",TLB 01,Administrative,,de Liagre Böhl Collection,1760.0,Hammurapi,True,no transliteration,,,0.98
+417434,before,unknown,ROM 967.287.066,ROM 967,Administrative,,Royal Ontario Museum of Archaeology,1757.0,Hammurapi,True,no transliteration,,,1.91
+423898,before,Larsa,TEBA 11,TEBA 11,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,,,2.27
+423902,before,Larsa,TEBA 02,TEBA 02,Administrative,,Musée d'Art et d'Histoire,1761.0,Hammurapi,True,no transliteration,87.0,57.0,1.67
+249619,before,Larsa,"AUCT 4, 044",AUCT 4,Administrative,,Siegfried H. Horn Museum,1764.0,Rim-Sin,False,loan / debt,,,1.1
+249576,after,unknown,"AUCT 4, 091",AUCT 4,Administrative,,Siegfried H. Horn Museum,1749.0,Samsu-iluna,False,other,,,1.55
+249592,after,Larsa,"AUCT 4, 072 & 073",AUCT 4,Administrative,,Siegfried H. Horn Museum,1749.0,Samsu-iluna,False,other,,,1.17
+249597,after,Larsa,"AUCT 4, 067",AUCT 4,Administrative,,Siegfried H. Horn Museum,1751.0,Hammurapi,False,receipt,,,1.11
+249617,after,unknown,"AUCT 4, 046",AUCT 4,Administrative,,Siegfried H. Horn Museum,1749.0,Samsu-iluna,False,livestock,,,1.08
+249620,after,Larsa,"AUCT 4, 043",AUCT 4,Administrative,,Siegfried H. Horn Museum,1754.0,Hammurapi,False,other,,,1.09
+249621,after,Larsa,"AUCT 4, 042",AUCT 4,Administrative,,Siegfried H. Horn Museum,1754.0,Hammurapi,False,other,,,1.1
+258632,after,unknown,CBS 01299 & CBS 01299a,CBS 01299,Administrative,,Penn Museum,1751.0,Hammurapi,False,no transliteration,,,1.39
+270738,after,unknown,"CUSAS 15, 119",CUSAS 15,Administrative,,Rare Manuscript Collections,1749.0,Samsu-iluna,True,rations / wages,,,1.43
+270746,after,uncertain,"CUSAS 15, 127",CUSAS 15,Administrative,,Rare Manuscript Collections,1749.0,Samsu-iluna,True,loan / debt,,,1.31
+273699,after,unknown,TCVC 767,TCVC 767,Administrative,,Museo di Antichità di Torino,1749.0,Samsu-iluna,True,no transliteration,,,1.53
+333863,after,Larsa,CDLB 2014/004 §2.1 ,CDLB 2014,Administrative,,Johns Hopkins University,1747.0,Samsu-iluna,False,other,66.0,45.0,1.34
+347357,after,uncertain,"OECT 15, 014",OECT 15,Administrative,,Ashmolean Museum,1751.0,Hammurapi,True,no transliteration,,,1.73
+347398,after,Larsa,"OECT 15, 055",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1754.0,Hammurapi,True,no transliteration,,,1.11
+347406,after,Larsa,"OECT 15, 063",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1751.0,Hammurapi,True,no transliteration,,,0.97
+347430,after,Larsa,"OECT 15, 087",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1755.0,Hammurapi,True,no transliteration,33.0,35.0,0.93
+347444,after,uncertain,"OECT 15, 101",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1754.0,Hammurapi,True,no transliteration,,,0.95
+347456,after,Larsa,"OECT 15, 113",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1756.0,Hammurapi,True,no transliteration,,,1.42
+347470,after,Larsa,"OECT 15, 127",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1748.0,Samsu-iluna,True,no transliteration,,,1.13
+347567,after,uncertain,"OECT 15, 225",OECT 15,Administrative,,Ashmolean Museum,1747.0,Samsu-iluna,True,no transliteration,,,1.1
+347576,after,uncertain,"OECT 15, 234",OECT 15,Administrative,,Ashmolean Museum,1750.0,Hammurapi,True,no transliteration,,,1.44
+347722,after,uncertain,"OECT 15, 380",OECT 15,Administrative,,Ashmolean Museum,1747.0,Samsu-iluna,True,no transliteration,,,1.0
+373135,after,unknown,"VS 18, 072",VS 18,Administrative,,Vorderasiatisches Museum,1752.0,Hammurapi,True,no transliteration,,,1.42
+373156,after,unknown,"VS 18, 093",VS 18,Administrative,,Vorderasiatisches Museum,1754.0,Hammurapi,True,no transliteration,,,1.11
+373159,after,unknown,"VS 18, 096",VS 18,Administrative,,Vorderasiatisches Museum,1751.0,Hammurapi,True,no transliteration,,,1.47
+373163,after,unknown,"VS 18, 100",VS 18,Administrative,,Vorderasiatisches Museum,1749.0,Samsu-iluna,True,no transliteration,,,1.84
+373167,after,unknown,"VS 18, 104",VS 18,Administrative,,Vorderasiatisches Museum,1753.0,Hammurapi,True,no transliteration,,,1.13
+373171,after,unknown,"VS 18, 108",VS 18,Administrative,,Vorderasiatisches Museum,1749.0,Samsu-iluna,True,no transliteration,,,1.02
+373175,after,unknown,"VS 18, 112",VS 18,Administrative,,Vorderasiatisches Museum,1749.0,Samsu-iluna,True,no transliteration,,,1.04
+387773,after,unknown,RIAA 228,RIAA 228,Administrative,,Musées royaux d’Art et d’Histoire,1752.0,Hammurapi,True,no transliteration,,,1.12
+387776,after,unknown,RIAA 235,RIAA 235,Administrative,,Musées royaux d’Art et d’Histoire,1748.0,Samsu-iluna,True,no transliteration,,,1.37
+389172,after,unknown,"TLB 01, 274",TLB 01,Administrative,,de Liagre Böhl Collection,1747.0,Samsu-iluna,True,no transliteration,,,1.12
+414617,after,unknown,DCS 105,DCS 105,Administrative,,Bibliothèque Nationale et Universitaire de Strasbourg,1749.0,Samsu-iluna,True,expenditure,,,0.63
+414620,after,unknown,DCS 109,DCS 109,Administrative,,Bibliothèque Nationale et Universitaire de Strasbourg,1749.0,Samsu-iluna,True,expenditure,,,1.46
+416548,after,unknown,StLouis 221,StLouis 221,Administrative,,Saint Louis Art Museum,1756.0,Hammurapi,False,expenditure,,,1.08
+416906,after,unknown,ROM 910x209.010,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1756.0,Hammurapi,False,no transliteration,,,0.84
+416914,after,unknown,ROM 910x209.019,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1755.0,Hammurapi,False,no transliteration,,,0.97
+416918,after,unknown,ROM 910x209.023,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1755.0,Hammurapi,False,no transliteration,,,0.94
+416919,after,unknown,ROM 910x209.024,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1756.0,Hammurapi,False,no transliteration,,,1.24
+416922,after,unknown,ROM 910x209.027,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1756.0,Hammurapi,False,no transliteration,,,0.94
+416928,after,unknown,ROM 910x209.033,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1756.0,Hammurapi,False,no transliteration,,,0.88
+416932,after,unknown,ROM 910x209.037,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1755.0,Hammurapi,False,no transliteration,,,1.11
+416935,after,unknown,ROM 910x209.040,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1753.0,Hammurapi,False,no transliteration,,,0.82
+417178,after,unknown,ROM 910x209.404,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1752.0,Hammurapi,False,no transliteration,,,1.59
+417274,after,unknown,ROM 910x209.520,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1752.0,Hammurapi,False,no transliteration,,,1.22
+417359,after,unknown,ROM 925.062.174,ROM 925,Administrative,,Royal Ontario Museum of Archaeology,1756.0,Hammurapi,False,no transliteration,,,0.91
+423937,after,Larsa,TEBA 13,TEBA 13,Administrative,,Musée d'Art et d'Histoire,1755.0,Hammurapi,True,no transliteration,,,1.5
+424109,after,uncertain,TEBA 12,TEBA 12,Administrative,,Musée d'Art et d'Histoire,1755.0,Hammurapi,True,no transliteration,,,0.96
+492479,after,unknown,"BBVOT 01, 069",BBVOT 01,Administrative,,Louvre Museum,1754.0,Hammurapi,True,no transliteration,84.0,54.0,1.38
+347352,after,Larsa,"OECT 15, 009",OECT 15,Administrative,,Ashmolean Museum,1751.0,Hammurapi,True,no transliteration,,,1.59
+347463,after,Larsa,"OECT 15, 120",OECT 15,Administrative,Shamash-hazir,Ashmolean Museum,1751.0,Hammurapi,True,no transliteration,,,1.19
+347573,after,uncertain,"OECT 15, 231",OECT 15,Administrative,,Ashmolean Museum,1750.0,Hammurapi,True,no transliteration,,,1.33
+347579,after,uncertain,"OECT 15, 237",OECT 15,Administrative,,Ashmolean Museum,1749.0,Samsu-iluna,True,no transliteration,,,1.47
+373152,after,unknown,"VS 18, 089",VS 18,Administrative,,Vorderasiatisches Museum,1755.0,Hammurapi,True,no transliteration,,,1.94
+416938,after,unknown,ROM 910x209.043,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1753.0,Hammurapi,False,no transliteration,,,1.09
+249563,after,unknown,"AUCT 5, 004",AUCT 5,Administrative,,Siegfried H. Horn Museum,1751.0,Hammurapi,False,no transliteration,,,0.59
+273696,after,unknown,TCVC 764,TCVC 764,Administrative,,Museo di Antichità di Torino,1749.0,Samsu-iluna,True,no transliteration,,,1.04
+347351,after,Larsa,"OECT 15, 008",OECT 15,Administrative,,Ashmolean Museum,1754.0,Hammurapi,True,no transliteration,,,1.55
+347555,after,uncertain,"OECT 15, 213",OECT 15,Administrative,,Ashmolean Museum,1749.0,Samsu-iluna,True,no transliteration,,,1.04
+373144,after,unknown,"VS 18, 081",VS 18,Administrative,,Vorderasiatisches Museum,1749.0,Samsu-iluna,True,no transliteration,,,1.77
+373170,after,unknown,"VS 18, 107",VS 18,Administrative,,Vorderasiatisches Museum,1753.0,Hammurapi,True,no transliteration,,,0.88
+416939,after,unknown,ROM 910x209.044,ROM 910,Administrative,,Royal Ontario Museum of Archaeology,1755.0,Hammurapi,False,no transliteration,,,1.31
+492476,after,unknown,"BBVOT 01, 066",BBVOT 01,Administrative,,Louvre Museum,1753.0,Hammurapi,True,no transliteration,52.0,47.0,1.15

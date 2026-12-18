@@ -104,6 +104,7 @@ def stats(X, post, idx):
         return np.where(den > 0, num / den, np.nan), np.where(den > 0, dnum / den, np.nan)
 
 def run(h, keys, label):
+    if len(h) == 0: return None, None
     h = h.copy(); h['stratum'] = h[keys].astype(str).agg(' | '.join, axis=1)
     ok = h.groupby('stratum').post.agg(lambda v: (v.sum() >= 3) and ((1 - v).sum() >= 3))
     h = h[h.stratum.isin(ok[ok].index)]

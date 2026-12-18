@@ -24,6 +24,9 @@ ARCH = ['Administrative', 'Letter', 'Legal', 'Business / Contracts']
 d = d[d.genre.isin(ARCH) & d.photo_hw.between(1/3, 3) & d.bce.notna()].copy()
 d = d[d.year_known.fillna(False).astype(bool) | d.king_final.isin(__import__('_reigns').REIGN)]
 VAE = [f'X{i}' for i in range(1, 13)]
+if os.environ.get('SH_REP') == 'signs':   # blind scan of the sign-use profile (script 134) instead of the silhouette
+    P_ = pd.read_parquet(f'{R}/signs/sign_profile_pca.parquet')[['id'] + [f'S{i}' for i in range(1, 13)]]
+    d = d.drop(columns=VAE).merge(P_.rename(columns={f'S{i}': f'X{i}' for i in range(1, 13)}), on='id', how='inner')
 STRETCH = {'Ur III': (['Ur III'], 2105, 2010), 'Old Babylonian': (['Old Babylonian', 'Early Old Babylonian'], 1825, 1705),
            'Neo-Assyrian': (['Neo-Assyrian'], 720, 625), 'Neo-Babylonian and Achaemenid': (['Neo-Babylonian', 'Achaemenid'], 620, 485)}
 if os.environ.get('SH_SCAN_ONLY'): STRETCH = {k: v for k, v in STRETCH.items() if k in os.environ['SH_SCAN_ONLY'].split(',')}  # run stretches in parallel

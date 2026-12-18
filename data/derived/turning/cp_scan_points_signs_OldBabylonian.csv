@@ -1,0 +1,3 @@
+stretch,year,n_before,n_after,strata,shift,excess,z,p,q,change_point,near_event,group
+Old Babylonian,1792,48,84,3,3.646194732259261,2.3083957626814233,3.273587243404808,0.0004997501249375312,0.007246376811594203,True,Hammurabi accession (1792),all sites and types
+Old Babylonian,1740,81,63,6,1.2105417196594264,0.5780658783821897,3.8143423128612786,0.0009995002498750624,0.00966183574879227,True,Samsu-iluna loses the south (1739),all sites and types

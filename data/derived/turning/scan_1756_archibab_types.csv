@@ -1,0 +1,40 @@
+type,after,before,share_before,share_after
+accord,1,0,0.0,0.004
+achat,3,6,0.042,0.012
+adoption,0,1,0.007,0.0
+affranchissement,2,0,0.0,0.008
+apport,8,2,0.014,0.033
+arriéré/non employé,2,0,0.0,0.008
+autres documents comptables,2,27,0.188,0.008
+compte récapitulatif,20,24,0.167,0.082
+créance,8,4,0.028,0.033
+don gratuit,0,1,0.007,0.0
+déclaration/attestation,2,4,0.028,0.008
+dépense,9,2,0.014,0.037
+dépôt,3,0,0.0,0.012
+embauche,2,0,0.0,0.008
+estimation forfaitaire,22,10,0.069,0.091
+fermage,3,11,0.076,0.012
+gestion de personnel,15,5,0.035,0.062
+héritage,1,2,0.014,0.004
+inventaire,1,0,0.0,0.004
+liste de personnes,3,2,0.014,0.012
+location,10,1,0.007,0.041
+mandement (letter order),1,0,0.0,0.004
+memorandum,1,1,0.007,0.004
+métayage,0,1,0.007,0.0
+pacage,2,0,0.0,0.008
+procès,3,4,0.028,0.012
+prêt autre,21,13,0.09,0.086
+prêt à intérêt,15,4,0.028,0.062
+quantités + noms propres,1,2,0.014,0.004
+quittance,4,0,0.0,0.016
+rachat,1,0,0.0,0.004
+remise,1,0,0.0,0.004
+reçu,70,13,0.09,0.288
+serment promissoire,2,2,0.014,0.008
+sûreté pour dette/gage,1,1,0.007,0.004
+texte indéterminé,1,0,0.0,0.004
+texte juridique indéterminé,1,0,0.0,0.004
+transmission,1,0,0.0,0.004
+tâche à effectuer,0,1,0.007,0.0

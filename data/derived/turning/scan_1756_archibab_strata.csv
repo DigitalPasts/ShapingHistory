@@ -1,0 +1,5 @@
+year,n_before,n_after,strata,shift,excess,z,p
+1756,87.0,87.0,site x CDLI genre (matched tablets),1.6449902755234411,1.0777513296650376,6.5848749841402805,9.999000099990002e-05
+1756,,,site x Archibab type,,,,
+1756,44.0,41.0,site x CDLI genre x museum (matched),1.240145916606273,0.5175499477905445,2.6478096972020575,0.013098690130986902
+1756,,,site x Archibab type x museum,,,,

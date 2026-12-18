@@ -1,0 +1,9 @@
+
+## The 1756 BCE change point read against Archibab
+
+The scan compares tablets within strata of site and CDLI genre, and CDLI classes every tablet on both sides of 1756 BCE as administrative. Archibab records the kind of each document. Of the 122 tablets in the two strata that carry the change (Larsa, and administrative tablets without findspot), 94 were matched to Archibab, by the project's links and then by museum number [script 138; Archibab export of 9 November 2026]. Before the date 34 of the 49 matched tablets are accounts (compte récapitulatif, autres documents comptables, lists), after it 5 of 45; receipts, expenditures and deliveries rise from 7 to 24, loans from 4 to 8. The median height-to-width ratio is 1.63 for the accounts before the date and 1.01 to 1.18 for receipts and loans; within each kind it does not fall. Stratified by site and Archibab type, the two sides share only one stratum with at least three tablets on each side (loans at Larsa, 3 and 3), so the scan cannot be run on Archibab types [script 139]. Across all Archibab texts from Larsa or of unknown origin dated Hammurabi 27 to Samsu-iluna 3, photographed or not, receipts rise from 9% to 29% of the dated documents and the other accounting records fall from 19% to 1% (Table S9.3). Other blocks of tablets matter less [script 137]: without the harvest reports TEBA 1-11 the change is 0.81 SD (p = 0.0002; within museum 0.62); without the ten Berlin tablets (VS 18) it is larger; without thirteen unpublished Toronto tablets of Hammurabi 37 to 41 (ROM 910x209 series), which Archibab does not list, it remains across sites and types (0.89) but falls within museum to 0.26 SD (p = 0.057). The change point is therefore a change in the mix of records, not in the form of a kind of record.
+
+{{TABLE:si_1756_types}}
+
+{{TABLE:si_1756_subsets}}
+

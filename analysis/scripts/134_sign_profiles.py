@@ -1,7 +1,8 @@
 """Sign use (the syllabary) per tablet, from the transliterations: CDLI ATF (dump Dec 2026) for all periods except
 Neo-Assyrian, Oracc (oracc-parser Zenodo 10.5281/zenodo.20625379, saao + atae) for Neo-Assyrian. One source per period,
 so that edition conventions do not change inside a test.
-Per tablet: number of signs; logogram share (Akkadian: signs inside _..._ in ATF, upper case in Oracc); share of
+Date formulae (year, month and day lines; Oracc lines with an eponym, month or day) are left out, since year names change
+every year and would make the profile change every year. Per tablet: number of signs; logogram share (Akkadian: signs inside _..._ in ATF, upper case in Oracc); share of
 syllabic values written with a non-default homophone (index >= 2, e.g. u2, t,a3); share of CVC syllabograms; share of
 determinatives; and counts of every reading. Profile: per period family, the top 300 readings as relative frequencies,
 square root (Hellinger), 12 principal components S1..S12, for tablets with >= 20 signs.
@@ -10,6 +11,7 @@ data/derived/turning/sign_tablet_indices.csv.gz (no readings)."""
 import os, re, glob, collections, numpy as np, pandas as pd
 from _paths import WORK
 ATF = os.environ.get('SH_ATF', '/home/user/dl/cdliatf/atf.atf'); OZ = os.environ.get('SH_ORACC_TXT', '/home/user/dl/oz')
+NODATE = os.environ.get('SH_SIGNS_KEEPDATES') != '1'   # default: leave out the date formulae (year, month and day lines; eponym lines in Oracc)
 OUT = f'{WORK}/signs'; os.makedirs(OUT, exist_ok=True)
 V = set('aeiu')
 UNI = str.maketrans({'š': 'sz', 'Š': 'SZ', 'ṣ': 's,', 'Ṣ': 'S,', 'ṭ': 't,', 'Ṭ': 'T,', 'ḫ': 'h', 'Ḫ': 'H', 'ŋ': 'j', 'ś': "s'",
@@ -59,6 +61,7 @@ for line in open(ATF, encoding='utf-8', errors='ignore'):
     m = re.match(r"^\d+[\'.]?[a-z]?\.\s+(.*)", line)
     if cur is None or not m: continue
     body = m.group(1); logo = False
+    if NODATE and re.match(r'^(\[?\.*\]?\s*)?(mu|iti|itu|u4|ud|mu-us2-sa|mu\.us2\.sa)[\s.\-]', body.lower()): continue   # date formulae
     for w in body.split():
         parts = w.split('_')
         for j, p in enumerate(parts):
@@ -67,9 +70,12 @@ for line in open(ATF, encoding='utf-8', errors='ignore'):
 flush()
 # Oracc (Neo-Assyrian corpora)
 for f in glob.glob(f'{OZ}/saao/*/*.csv') + glob.glob(f'{OZ}/atae/*/*.csv'):
-    try: t = pd.read_csv(f, usecols=['text_id', 'signs_reading', 'lang'], dtype=str)
+    try: t = pd.read_csv(f, usecols=['text_id', 'signs_reading', 'lang', 'line', 'lemma_form'], dtype=str)
     except Exception: continue
     if not len(t) or not str(t.text_id.iloc[0]).startswith('P'): continue
+    if NODATE:   # leave out every line that holds an eponym or month name (limmu, arhu) or a day (ūmu with a number)
+        dl = t[t.lemma_form.fillna('').str.match(r'^(limmu|līmu|arhu|warhu|ūmu|šattu)$')].line.unique()
+        t = t[~t.line.isin(dl)]
     tk = []
     for r in t.signs_reading.dropna(): tk += signs_of(r, False)
     if tk: add(int(t.text_id.iloc[0][1:]) + 0, 'oracc', str(t.lang.dropna().iloc[0]) if t.lang.notna().any() else '', tk)
@@ -99,4 +105,30 @@ for fam, g in T[T.n_signs >= 20].groupby('family'):
     P.append(pd.DataFrame(Z, columns=[f'S{j}' for j in range(1, 13)]).assign(id=g.id.values, family=fam))
     print(fam, len(g), 'tablets; variance in 12 PCs', round(float((S[:12] ** 2).sum() / (S ** 2).sum()), 2))
 pd.concat(P).to_parquet(f'{OUT}/sign_profile_pca.parquet')
+# homophone choice (Akkadian syllabic writing only: Old and Middle Babylonian, Neo-Assyrian): for the 12 most frequent
+# syllables written with more than one homophone in the period, the share of the period's usual sign on each tablet
+# (NaN where the syllable occurs fewer than twice). Texts tagged Akkadian; bare vowels left out. Index-free in Sumerian, where an index marks another word.
+HP, HS = [], []
+for fam, g in T[T.family.isin(['OB', 'MB', 'NA']) & T.lang.fillna('').str.startswith('akk')].groupby('family'):   # Akkadian texts only
+    tot = collections.Counter()
+    for i in g.id: tot.update({k[4:]: v for k, v in cnt[i].items() if k.startswith('syl:')})
+    base = collections.defaultdict(collections.Counter)
+    for r, v in tot.items():
+        b = re.sub(r'\d+$', '', r)
+        if re.fullmatch(r"[a-z,']+", b) and re.search(r"[^aeiu]", b): base[b][r] += v   # syllables with a consonant (bare vowels are mostly Sumerian words)
+    amb = [(b, c) for b, c in base.items() if len(c) > 1 and sorted(c.values())[-2] / sum(c.values()) >= 0.02]
+    amb = sorted(amb, key=lambda bc: -sum(bc[1].values()))[:12]
+    for j, (b, c) in enumerate(amb, 1):
+        dflt = c.most_common(1)[0][0]
+        HS.append(dict(family=fam, col=f'H{j}', syllable=b, usual=dflt, variants=', '.join(f'{k} {v}' for k, v in c.most_common(4)), share_usual=round(c[dflt] / sum(c.values()), 3)))
+    rows_h = []
+    for i in g.id:
+        r = {'id': i, 'family': fam}
+        for j, (b, c) in enumerate(amb, 1):
+            dflt = c.most_common(1)[0][0]; n = sum(cnt[i].get(f'syl:{k}', 0) for k in c); r[f'H{j}'] = cnt[i].get(f'syl:{dflt}', 0) / n if n >= 2 else np.nan
+        rows_h.append(r)
+    HP.append(pd.DataFrame(rows_h))
+pd.concat(HP).to_parquet(f'{OUT}/homophone_shares.parquet')
+pd.DataFrame(HS).to_csv(f'{os.path.dirname(os.path.abspath(__file__))}/../../data/derived/turning/homophone_sets.csv', index=False)
+print(pd.DataFrame(HS).to_string())
 print(T.groupby(['family', 'source']).agg(n=('id', 'size'), med_signs=('n_signs', 'median'), logo=('logo_share', 'median'), nondef=('nondefault_share', 'median'), inv40=('inventory40', 'median'), cvc=('cvc_share', 'median')).round(3))

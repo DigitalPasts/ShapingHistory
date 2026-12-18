@@ -1,0 +1,72 @@
+field,value,before,after
+site,Larsa,33,14
+site,uncertain,10,10
+site,unknown,17,38
+genres,Administrative,60,62
+archive,Shamash-hazir,1,7
+archive,—,59,55
+museum,Ashmolean Museum,19,16
+museum,Banca d'Italia,1,0
+museum,Bibliothèque Nationale et Universitaire de Strasbourg,0,2
+museum,Free Library of Philadelphia,2,0
+museum,Johns Hopkins University,0,1
+museum,Library of Congress,1,0
+museum,Louvre Museum,1,2
+museum,Museo di Antichità di Torino,1,2
+museum,Musée d'Art et d'Histoire,12,2
+museum,Musées royaux d’Art et d’Histoire,0,2
+museum,Penn Museum,0,1
+museum,Rare Manuscript Collections,1,2
+museum,Royal Ontario Museum of Archaeology,16,13
+museum,Saint Louis Art Museum,0,1
+museum,Siegfried H. Horn Museum,3,7
+museum,Vorderasiatisches Museum,1,10
+museum,de Liagre Böhl Collection,2,1
+series,AUCT 4,3,6
+series,AUCT 5,0,1
+series,Archibab 3,3,0
+series,BBVOT 01,1,2
+series,CBS 01299,0,1
+series,CDLB 2014,0,1
+series,CUSAS 15,1,2
+series,DCS 105,0,1
+series,DCS 109,0,1
+series,Fs Finkelstein 061,2,0
+series,LoC 018,1,0
+series,MAH 15894,1,0
+series,OECT 15,19,16
+series,RIAA 228,0,1
+series,RIAA 235,0,1
+series,ROM 910,8,12
+series,ROM 925,1,1
+series,ROM 967,4,0
+series,StLouis 221,0,1
+series,TCBI 2,1,0
+series,TCVC 764,0,1
+series,TCVC 766,1,0
+series,TCVC 767,0,1
+series,TEBA 01,1,0
+series,TEBA 02,1,0
+series,TEBA 03,1,0
+series,TEBA 04,1,0
+series,TEBA 05,1,0
+series,TEBA 06,1,0
+series,TEBA 07,1,0
+series,TEBA 08,1,0
+series,TEBA 09,1,0
+series,TEBA 10,1,0
+series,TEBA 11,1,0
+series,TEBA 12,0,1
+series,TEBA 13,0,1
+series,TLB 01,2,1
+series,VS 18,1,10
+record_kind,expenditure,0,3
+record_kind,field / harvest,1,0
+record_kind,livestock,0,1
+record_kind,loan / debt,1,1
+record_kind,no transliteration,54,50
+record_kind,other,3,5
+record_kind,rations / wages,1,1
+record_kind,receipt,0,1
+archibab,False,14,23
+archibab,True,46,39
