@@ -85,20 +85,22 @@ def points(S):
 Y, G = [], []
 for name, (pers, y0, y1) in STRETCH.items():
     g = d[d.period.isin(pers)]
-    S = points(scan(g, y0, y1, ['site', 'genre'])); S.insert(0, 'stretch', name); Y.append(S)
-    cp = S[S.change_point]; print(name, 'years scanned', len(S), '| change points', cp.year.tolist(), '| near events', cp.near_event.tolist())
+    SITES = os.environ.get('SH_SCAN_SITES')            # optional: only these site groups (parallel runs)
+    if os.environ.get('SH_SCAN_SKIPSTRETCH') == '1': S = pd.DataFrame(columns=['change_point', 'year', 'near_event'])
+    else: S = points(scan(g, y0, y1, ['site', 'genre'])); S.insert(0, 'stretch', name); Y.append(S)
+    cp = S[S.change_point.astype(bool)]; print(name, 'years scanned', len(S), '| change points', cp.year.tolist(), '| near events', cp.near_event.tolist())
     for (site, gen), gg in (g.groupby(['site', 'genre']) if GROUPS else []):
-        if len(gg) < 200: continue
+        if len(gg) < 200 or (SITES and site not in SITES.split(',')): continue
         S2 = points(scan(gg, y0, y1, ['site']));
         if S2.empty: continue
         S2.insert(0, 'group', f'{site} {gen}'); S2.insert(0, 'stretch', name); G.append(S2)
         print('   ', site, gen, 'change points', S2[S2.change_point].year.tolist())
-Y = pd.concat(Y); Y.to_csv(f'{O}/cp_scan_years{SUF}.csv', index=False)
+Y = pd.concat(Y) if Y else pd.DataFrame(); Y.to_csv(f'{O}/cp_scan_years{SUF}.csv', index=False)
 G = pd.concat(G) if G else pd.DataFrame(); G.to_csv(f'{O}/cp_scan_groups{SUF}.csv', index=False)
-P = pd.concat([Y[Y.change_point].assign(group='all sites and types'), G[G.change_point]] if len(G) else [Y[Y.change_point]])
+P = pd.concat(([Y[Y.change_point].assign(group='all sites and types')] if len(Y) else []) + ([G[G.change_point]] if len(G) else []))
 P.to_csv(f'{O}/cp_scan_points{SUF}.csv', index=False)
 # how often would a change point fall within 3 years of a listed event by chance? share of scanned years near an event
-for name in STRETCH:
+for name in (STRETCH if len(Y) else []):
     yrs = Y[Y.stretch == name].year; near = yrs.map(lambda y: any(abs(k - y) <= 3 for k in EVENTS)).mean()
     cp = P[P.stretch == name]; hit = (cp.near_event != '').mean() if len(cp) else np.nan
     print(f'{name}: {len(cp)} change points, {hit:.0%} near an event; chance {near:.0%}' if len(cp) else f'{name}: no change points; chance {near:.0%}')
