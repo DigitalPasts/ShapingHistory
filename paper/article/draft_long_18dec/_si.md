@@ -1104,6 +1104,160 @@ The scan compares tablets within strata of site and CDLI genre, and CDLI classes
 
 
 
+**What the sources say about these years.** No written source marks 1756 BCE. The sources of these years say that the province was being worked harder and watched more closely, not that it was reorganised at a stroke. Hammurabi's letters to his governor Sîn-iddinam pursue the arrears of the territorial governors for the years Hammurabi 36 to 39, and a lot of twelve documents of Hammurabi 39 records the transfer of workers between services in the region of Larsa [@fietteArchibab3Palais2018, pp. 20, 32]. From about Hammurabi 38 Šamaš-ḫazir may also have held an office in the temple of Šamaš; his archive ends in the second year of Samsu-iluna, who replaced Sîn-iddinam and wrote no letters to either man [@fietteArchibab3Palais2018, pp. 320-321]. The documents themselves vary. The contracts for the date orchards of the domain say that the gardener "received" the orchard (ŠU.TI) in Hammurabi 32 to 34, use a plain formulary from Hammurabi 35, and say that he will "bring" the dates (ÍL) in Hammurabi 39 [@fietteArchibab3Palais2018, pp. 265-268]. Whether such variants mark different scribes is an old question: Cocquerillat thought the contracts with unusual formularies were written by scribes who did not specialise in the estimate of the harvest, and Fiette doubts it, since no single formulary existed for these contracts any more than for the field contracts of the same archive [@cocquerillatApercusPhoeniciculture1967; @fietteArchibab3Palais2018, p. 265 n. 916]. A related debate concerns the script itself: whether Hammurabi's chancery imposed a northern, Babylonian spelling on the south, which the letters of the king do not bear out in any uniform way [@hernaizStudiesLinguisticOrthographic2020]. We found no study that measures or describes a change in the format of Larsa administrative tablets in these years. Whether more receipts were written, or fewer accounts were kept, the tablets cannot tell.
+
+
+
+## Record types at every turning point
+
+The 1756 BCE case shows that a change measured within CDLI's genres can be a change in the mix of records. Each event of the protocol (S8) and the Kassite successions (S7) was therefore tested again with finer record types (Materials and Methods, Record types; script 140). Table S9.5 gives, for each event, the share of tablets that could be typed on each side, the change in the type mix (total variation distance, TVD, and its p-value from permutations within sites), and the shape test on the typed tablets with four kinds of strata. Table S9.6 lists the most common types on each side. The Early Dynastic types are our own keyword reading of the Girsu transliterations and are coarser than the others; Archibab types cover only the Old Babylonian tablets matched to it (about 40-70% of each window); Sassmannshausen's sections cover the Kassite tablets he edited (36-82% of each window).
+
+| event | typed, before / after | type mix TVD (p) | control | n before / after | strata | excess (p) |
+|---|---|---|---|---|---|---|
+| Urukagina | 100% / 100% | 0.23 (0.000) | site x CDLI genre | 439 / 362 | 2.0 | 0.71 (0.0005) |
+|  |  |  | site x record type | 432 / 345 | 6.0 | 0.38 (0.0005) |
+|  |  |  | site x CDLI genre x museum | 414 / 339 | 5.0 | 0.45 (0.0005) |
+|  |  |  | site x record type x museum | 399 / 276 | 13.0 | 0.22 (0.0105) |
+| Sulgi 21 | 90% / 94% | 0.25 (0.818) | site x CDLI genre | 15 / 163 | 1.0 | 0.30 (0.1649) |
+|  |  |  | site x record type | untestable |  |  |
+|  |  |  | site x CDLI genre x museum | untestable |  |  |
+|  |  |  | site x record type x museum | untestable |  |  |
+| Sulgi 39 | 94% / 94% | 0.29 (0.000) | site x CDLI genre | 1229 / 12038 | 6.0 | 0.74 (0.0005) |
+|  |  |  | site x record type | 1205 / 11527 | 32.0 | 0.64 (0.0005) |
+|  |  |  | site x CDLI genre x museum | 1123 / 9944 | 65.0 | 0.73 (0.0005) |
+|  |  |  | site x record type x museum | 871 / 5018 | 98.0 | 0.52 (0.0005) |
+| Ibbi-Suen 3 | 95% / 90% | 0.34 (0.000) | site x CDLI genre | 13273 / 615 | 9.0 | 0.13 (0.0150) |
+|  |  |  | site x record type | 6515 / 572 | 25.0 | 0.17 (0.0110) |
+|  |  |  | site x CDLI genre x museum | 4136 / 553 | 28.0 | 0.06 (0.1494) |
+|  |  |  | site x record type x museum | 2129 / 463 | 33.0 | 0.08 (0.1654) |
+| Hammurabi 1763 | 41% / 70% | 0.50 (0.034) | site x CDLI genre | 25 / 131 | 5.0 | 0.01 (0.4918) |
+|  |  |  | site x record type | untestable |  |  |
+|  |  |  | site x CDLI genre x museum | untestable |  |  |
+|  |  |  | site x record type x museum | untestable |  |  |
+| Samsu-iluna 1739 | 63% / 62% | 0.43 (0.000) | site x CDLI genre | 154 / 139 | 10.0 | 0.06 (0.3328) |
+|  |  |  | site x record type | 32 / 38 | 6.0 | -0.08 (0.6677) |
+|  |  |  | site x CDLI genre x museum | 92 / 72 | 13.0 | 0.12 (0.2264) |
+|  |  |  | site x record type x museum | untestable |  |  |
+| Sargon II > Sennacherib | 100% / 100% | 0.66 (0.000) | site x CDLI genre | 1037 / 190 | 2.0 | 0.58 (0.0005) |
+|  |  |  | site x record type | 1037 / 191 | 2.0 | 0.58 (0.0005) |
+|  |  |  | site x CDLI genre x museum | 1037 / 190 | 2.0 | 0.58 (0.0005) |
+|  |  |  | site x record type x museum | 1037 / 191 | 2.0 | 0.58 (0.0005) |
+| Esarhaddon 681 | 100% / 98% | 0.84 (0.000) | site x CDLI genre | 96 / 105 | 2.0 | 0.05 (0.3543) |
+|  |  |  | site x record type | 97 / 106 | 2.0 | 0.05 (0.3398) |
+|  |  |  | site x CDLI genre x museum | 96 / 104 | 2.0 | 0.03 (0.4028) |
+|  |  |  | site x record type x museum | 97 / 105 | 2.0 | 0.05 (0.3353) |
+| Larsa 1756 (scan) | 71% / 60% | 0.53 (0.000) | site x CDLI genre | 105 / 190 | 9.0 | 0.73 (0.0005) |
+|  |  |  | site x record type | 23 / 49 | 5.0 | 0.62 (0.0115) |
+|  |  |  | site x CDLI genre x museum | 68 / 71 | 10.0 | 0.33 (0.0330) |
+|  |  |  | site x record type x museum | untestable |  |  |
+| Nazi-Maruttaš 1307 | 60% / 56% | 0.63 (0.000) | site x CDLI genre | 54 / 64 | 1.0 | 0.84 (0.0005) |
+|  |  |  | site x record type | 21 / 24 | 3.0 | -0.04 (0.5467) |
+|  |  |  | site x CDLI genre x museum | 54 / 64 | 1.0 | 0.84 (0.0005) |
+|  |  |  | site x record type x museum | 21 / 24 | 3.0 | -0.02 (0.5252) |
+| Kadašman-Turgu 1281 | 56% / 36% | 0.59 (0.007) | site x CDLI genre | untestable |  |  |
+|  |  |  | site x record type | untestable |  |  |
+|  |  |  | site x CDLI genre x museum | untestable |  |  |
+|  |  |  | site x record type x museum | untestable |  |  |
+| Kadašman-Enlil II 1263 | 37% / 60% | 0.28 (0.719) | site x CDLI genre | untestable |  |  |
+|  |  |  | site x record type | untestable |  |  |
+|  |  |  | site x CDLI genre x museum | untestable |  |  |
+|  |  |  | site x record type x museum | untestable |  |  |
+| Kudur-Enlil 1254 | 55% / 60% | 0.18 (0.842) | site x CDLI genre | 27 / 88 | 2.0 | 0.01 (0.4868) |
+|  |  |  | site x record type | 20 / 57 | 4.0 | -0.08 (0.6457) |
+|  |  |  | site x CDLI genre x museum | 25 / 84 | 2.0 | 0.26 (0.1234) |
+|  |  |  | site x record type x museum | 17 / 51 | 3.0 | -0.05 (0.5717) |
+| Šagarakti-šuriaš 1245 | 59% / 74% | 0.57 (0.000) | site x CDLI genre | 69 / 76 | 2.0 | 0.42 (0.0110) |
+|  |  |  | site x record type | 32 / 46 | 5.0 | 0.20 (0.1694) |
+|  |  |  | site x CDLI genre x museum | 69 / 76 | 3.0 | 0.27 (0.0495) |
+|  |  |  | site x record type x museum | 31 / 43 | 5.0 | 0.30 (0.0910) |
+| Kaštiliaš IV 1232 | 65% / 82% | 0.26 (0.584) | site x CDLI genre | 72 / 22 | 1.0 | 0.00 (0.4953) |
+|  |  |  | site x record type | 40 / 17 | 4.0 | 1.05 (0.0005) |
+|  |  |  | site x CDLI genre x museum | 68 / 22 | 1.0 | -0.02 (0.5392) |
+|  |  |  | site x record type x museum | 40 / 17 | 4.0 | 1.04 (0.0005) |
+
+: **Table S9.5. Turning points tested within record types.** typed, share of the event's tablets with a record type; type mix TVD, total variation distance between the type mixes before and after (0, same mix; 1, no type in common), p from 2,000 permutations within sites; then the shape test on the typed tablets with strata of site and CDLI genre (as in the paper) or of site and record type, each with and without museum: excess of the VAE shift over its permutation median, p from 2,000 permutations. Larsa 1756 is the scan change point. Script 140.
+
+
+
+| event | record type | before | after | share_before | share_after |
+|---|---|---|---|---|---|
+| Urukagina | offerings | 123 | 111 | 0.278 | 0.307 |
+|  | livestock | 94 | 59 | 0.212 | 0.163 |
+|  | other | 87 | 53 | 0.196 | 0.146 |
+|  | barley/wool/oil rations | 28 | 80 | 0.063 | 0.221 |
+|  | barley | 73 | 17 | 0.165 | 0.047 |
+| Sulgi 21 | other | 7 | 544 | 0.412 | 0.345 |
+|  | receipt (szu ba-ti) | 4 | 544 | 0.235 | 0.345 |
+|  | delivery (mu-DU) | 3 | 134 | 0.176 | 0.085 |
+|  | labour | 0 | 114 | 0.000 | 0.072 |
+|  | balanced account | 2 | 67 | 0.118 | 0.043 |
+| Sulgi 39 | other | 414 | 3332 | 0.335 | 0.274 |
+|  | receipt (szu ba-ti) | 444 | 1986 | 0.360 | 0.163 |
+|  | transfer (i-dab) | 59 | 2125 | 0.048 | 0.175 |
+|  | delivery (mu-DU) | 92 | 1686 | 0.074 | 0.139 |
+|  | labour | 94 | 1116 | 0.076 | 0.092 |
+| Ibbi-Suen 3 | other | 3829 | 241 | 0.287 | 0.387 |
+|  | transfer (i-dab) | 2347 | 11 | 0.176 | 0.018 |
+|  | receipt (szu ba-ti) | 1740 | 171 | 0.130 | 0.275 |
+|  | labour | 1420 | 37 | 0.106 | 0.059 |
+|  | expenditure (ba-zi) | 1214 | 16 | 0.091 | 0.026 |
+| Hammurabi 1763 | lettre | 1 | 79 | 0.028 | 0.238 |
+|  | reçu | 4 | 25 | 0.111 | 0.075 |
+|  | prêt autre | 3 | 25 | 0.083 | 0.075 |
+|  | prêt à intérêt | 5 | 21 | 0.139 | 0.063 |
+|  | autres documents comptables | 0 | 24 | 0.000 | 0.072 |
+| Samsu-iluna 1739 | achat | 17 | 28 | 0.057 | 0.175 |
+|  | reçu | 30 | 14 | 0.100 | 0.088 |
+|  | prêt autre | 27 | 15 | 0.090 | 0.094 |
+|  | location | 13 | 21 | 0.043 | 0.131 |
+|  | lettre | 30 | 0 | 0.100 | 0.000 |
+| Sargon II > Sennacherib | Administrative Letter | 1061 | 62 | 0.942 | 0.313 |
+|  | Legal Transaction | 15 | 134 | 0.013 | 0.677 |
+|  | Administrative Record | 50 | 2 | 0.044 | 0.010 |
+| Esarhaddon 681 | Administrative Letter | 0 | 353 | 0.000 | 0.482 |
+|  | Scholarly Letter | 0 | 236 | 0.000 | 0.322 |
+|  | Legal Transaction | 97 | 106 | 0.980 | 0.145 |
+|  | Priestly Letter | 0 | 21 | 0.000 | 0.029 |
+|  | Administrative Record | 2 | 12 | 0.020 | 0.016 |
+| Larsa 1756 (scan) | lettre | 50 | 30 | 0.305 | 0.103 |
+|  | achat | 5 | 35 | 0.030 | 0.121 |
+|  | reçu | 7 | 31 | 0.043 | 0.107 |
+|  | prêt autre | 9 | 23 | 0.055 | 0.079 |
+|  | prêt à intérêt | 6 | 23 | 0.037 | 0.079 |
+| Nazi-Maruttaš 1307 | tax lists | 28 | 2 | 0.491 | 0.030 |
+|  | textiles, dye, wood | 6 | 14 | 0.105 | 0.212 |
+|  | ration lists | 10 | 3 | 0.175 | 0.045 |
+|  | issues of grain, flour | 5 | 7 | 0.088 | 0.106 |
+|  | issues of other food | 2 | 9 | 0.035 | 0.136 |
+| Kadašman-Turgu 1281 | issues of grain, flour | 9 | 4 | 0.164 | 0.267 |
+|  | livestock | 11 | 1 | 0.200 | 0.067 |
+|  | textiles, dye, wood | 11 | 0 | 0.200 | 0.000 |
+|  | issues of other food | 7 | 0 | 0.127 | 0.000 |
+|  | fragments, other | 5 | 1 | 0.091 | 0.067 |
+| Kadašman-Enlil II 1263 | issues of beer, malt | 4 | 30 | 0.267 | 0.370 |
+|  | issues of grain, flour | 4 | 14 | 0.267 | 0.173 |
+|  | fragments, other | 1 | 7 | 0.067 | 0.086 |
+|  | legal | 1 | 7 | 0.067 | 0.086 |
+|  | issues of other food | 0 | 6 | 0.000 | 0.074 |
+| Kudur-Enlil 1254 | issues of beer, malt | 9 | 24 | 0.333 | 0.273 |
+|  | issues of grain, flour | 4 | 14 | 0.148 | 0.159 |
+|  | livestock | 4 | 13 | 0.148 | 0.148 |
+|  | fragments, other | 3 | 6 | 0.111 | 0.068 |
+|  | issues of other food | 1 | 8 | 0.037 | 0.091 |
+| Šagarakti-šuriaš 1245 | issues of beer, malt | 30 | 0 | 0.435 | 0.000 |
+|  | livestock | 4 | 20 | 0.058 | 0.263 |
+|  | issues of grain, flour | 14 | 8 | 0.203 | 0.105 |
+|  | ration lists | 2 | 11 | 0.029 | 0.145 |
+|  | fragments, other | 5 | 6 | 0.072 | 0.079 |
+| Kaštiliaš IV 1232 | livestock | 16 | 5 | 0.198 | 0.217 |
+|  | issues of grain, flour | 11 | 5 | 0.136 | 0.217 |
+|  | ration lists | 9 | 3 | 0.111 | 0.130 |
+|  | issues of other food | 9 | 2 | 0.111 | 0.087 |
+|  | issues of beer, malt | 9 | 0 | 0.111 | 0.000 |
+
+: **Table S9.6. The five most common record types on each side of every event.** Shares of the typed tablets. Ur III: BDTNS types (capitalised) and keyword types; Old Babylonian: Archibab types (French, as in Archibab); Neo-Assyrian: Oracc genres; Kassite: sections of Sassmannshausen 2001; Urukagina: keyword types. Script 140.
+
+
 
 # S10. Polity scores and uniformity
 

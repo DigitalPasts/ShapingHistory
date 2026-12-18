@@ -1,0 +1,69 @@
+rtype,before,after,share_before,share_after,event
+fodder,0,5,0.0,0.076,Nazi-Maruttaš 1307
+"fragments, other",2,8,0.035,0.121,Nazi-Maruttaš 1307
+grain as material,1,3,0.018,0.045,Nazi-Maruttaš 1307
+"issues of beer, malt",2,1,0.035,0.015,Nazi-Maruttaš 1307
+"issues of grain, flour",5,7,0.088,0.106,Nazi-Maruttaš 1307
+issues of other food,2,9,0.035,0.136,Nazi-Maruttaš 1307
+letters,1,0,0.018,0.0,Nazi-Maruttaš 1307
+livestock,0,8,0.0,0.121,Nazi-Maruttaš 1307
+"metals, personnel",0,6,0.0,0.091,Nazi-Maruttaš 1307
+ration lists,10,3,0.175,0.045,Nazi-Maruttaš 1307
+tax lists,28,2,0.491,0.03,Nazi-Maruttaš 1307
+"textiles, dye, wood",6,14,0.105,0.212,Nazi-Maruttaš 1307
+fodder,1,0,0.018,0.0,Kadašman-Turgu 1281
+"fragments, other",5,1,0.091,0.067,Kadašman-Turgu 1281
+grain as material,1,0,0.018,0.0,Kadašman-Turgu 1281
+"issues of beer, malt",2,4,0.036,0.267,Kadašman-Turgu 1281
+"issues of grain, flour",9,4,0.164,0.267,Kadašman-Turgu 1281
+issues of other food,7,0,0.127,0.0,Kadašman-Turgu 1281
+legal,0,1,0.0,0.067,Kadašman-Turgu 1281
+letters,0,1,0.0,0.067,Kadašman-Turgu 1281
+livestock,11,1,0.2,0.067,Kadašman-Turgu 1281
+"metals, personnel",4,0,0.073,0.0,Kadašman-Turgu 1281
+ration lists,3,1,0.055,0.067,Kadašman-Turgu 1281
+tax lists,1,2,0.018,0.133,Kadašman-Turgu 1281
+"textiles, dye, wood",11,0,0.2,0.0,Kadašman-Turgu 1281
+"fragments, other",1,7,0.067,0.086,Kadašman-Enlil II 1263
+"issues of beer, malt",4,30,0.267,0.37,Kadašman-Enlil II 1263
+"issues of grain, flour",4,14,0.267,0.173,Kadašman-Enlil II 1263
+issues of other food,0,6,0.0,0.074,Kadašman-Enlil II 1263
+legal,1,7,0.067,0.086,Kadašman-Enlil II 1263
+letters,1,1,0.067,0.012,Kadašman-Enlil II 1263
+livestock,1,5,0.067,0.062,Kadašman-Enlil II 1263
+"metals, personnel",0,3,0.0,0.037,Kadašman-Enlil II 1263
+ration lists,1,4,0.067,0.049,Kadašman-Enlil II 1263
+tax lists,2,2,0.133,0.025,Kadašman-Enlil II 1263
+"textiles, dye, wood",0,2,0.0,0.025,Kadašman-Enlil II 1263
+"fragments, other",3,6,0.111,0.068,Kudur-Enlil 1254
+"issues of beer, malt",9,24,0.333,0.273,Kudur-Enlil 1254
+"issues of grain, flour",4,14,0.148,0.159,Kudur-Enlil 1254
+issues of other food,1,8,0.037,0.091,Kudur-Enlil 1254
+legal,1,8,0.037,0.091,Kudur-Enlil 1254
+letters,1,0,0.037,0.0,Kudur-Enlil 1254
+livestock,4,13,0.148,0.148,Kudur-Enlil 1254
+"metals, personnel",1,3,0.037,0.034,Kudur-Enlil 1254
+ration lists,1,7,0.037,0.08,Kudur-Enlil 1254
+tax lists,2,3,0.074,0.034,Kudur-Enlil 1254
+"textiles, dye, wood",0,2,0.0,0.023,Kudur-Enlil 1254
+"fragments, other",5,6,0.072,0.079,Šagarakti-šuriaš 1245
+"issues of beer, malt",30,0,0.435,0.0,Šagarakti-šuriaš 1245
+"issues of grain, flour",14,8,0.203,0.105,Šagarakti-šuriaš 1245
+issues of other food,2,9,0.029,0.118,Šagarakti-šuriaš 1245
+legal,6,5,0.087,0.066,Šagarakti-šuriaš 1245
+letters,1,0,0.014,0.0,Šagarakti-šuriaš 1245
+livestock,4,20,0.058,0.263,Šagarakti-šuriaš 1245
+"metals, personnel",3,7,0.043,0.092,Šagarakti-šuriaš 1245
+ration lists,2,11,0.029,0.145,Šagarakti-šuriaš 1245
+tax lists,1,4,0.014,0.053,Šagarakti-šuriaš 1245
+"textiles, dye, wood",1,6,0.014,0.079,Šagarakti-šuriaš 1245
+"fragments, other",6,2,0.074,0.087,Kaštiliaš IV 1232
+"issues of beer, malt",9,0,0.111,0.0,Kaštiliaš IV 1232
+"issues of grain, flour",11,5,0.136,0.217,Kaštiliaš IV 1232
+issues of other food,9,2,0.111,0.087,Kaštiliaš IV 1232
+legal,6,0,0.074,0.0,Kaštiliaš IV 1232
+livestock,16,5,0.198,0.217,Kaštiliaš IV 1232
+"metals, personnel",7,2,0.086,0.087,Kaštiliaš IV 1232
+ration lists,9,3,0.111,0.13,Kaštiliaš IV 1232
+tax lists,4,0,0.049,0.0,Kaštiliaš IV 1232
+"textiles, dye, wood",4,4,0.049,0.174,Kaštiliaš IV 1232

@@ -1,0 +1,195 @@
+rtype,before,after,share_before,share_after,event
+barley,73,17,0.165,0.047,Urukagina
+barley/wool/oil rations,28,80,0.063,0.221,Urukagina
+fields,6,0,0.014,0.0,Urukagina
+fish,30,37,0.068,0.102,Urukagina
+livestock,94,59,0.212,0.163,Urukagina
+offerings,123,111,0.278,0.307,Urukagina
+other,87,53,0.196,0.146,Urukagina
+textiles/wool,2,5,0.005,0.014,Urukagina
+Legal Text: court record,0,1,0.0,0.001,Sulgi 21
+Legal Text: other,0,5,0.0,0.003,Sulgi 21
+Letter-order,0,2,0.0,0.001,Sulgi 21
+Loan Document,0,20,0.0,0.013,Sulgi 21
+Messenger Text,0,2,0.0,0.001,Sulgi 21
+Sale Document,0,9,0.0,0.006,Sulgi 21
+balanced account,2,67,0.118,0.043,Sulgi 21
+delivery (mu-DU),3,134,0.176,0.085,Sulgi 21
+expenditure (ba-zi),0,18,0.0,0.011,Sulgi 21
+labour,0,114,0.0,0.072,Sulgi 21
+messenger text,0,4,0.0,0.003,Sulgi 21
+offerings,0,47,0.0,0.03,Sulgi 21
+other,7,544,0.412,0.345,Sulgi 21
+receipt (szu ba-ti),4,544,0.235,0.345,Sulgi 21
+transfer (i-dab),1,64,0.059,0.041,Sulgi 21
+Legal Text: court record,1,19,0.001,0.002,Sulgi 39
+Legal Text: other,4,37,0.003,0.003,Sulgi 39
+Letter-order,2,15,0.002,0.001,Sulgi 39
+Loan Document,12,198,0.01,0.016,Sulgi 39
+Messenger Text,2,182,0.002,0.015,Sulgi 39
+Sale Document,3,20,0.002,0.002,Sulgi 39
+balanced account,53,226,0.043,0.019,Sulgi 39
+delivery (mu-DU),92,1686,0.074,0.139,Sulgi 39
+expenditure (ba-zi),15,808,0.012,0.067,Sulgi 39
+labour,94,1116,0.076,0.092,Sulgi 39
+messenger text,4,129,0.003,0.011,Sulgi 39
+offerings,36,267,0.029,0.022,Sulgi 39
+other,414,3332,0.335,0.274,Sulgi 39
+pisan dub-ba,0,3,0.0,0.0,Sulgi 39
+receipt (szu ba-ti),444,1986,0.36,0.163,Sulgi 39
+transfer (i-dab),59,2125,0.048,0.175,Sulgi 39
+Legal Text: court record,28,2,0.002,0.003,Ibbi-Suen 3
+Legal Text: other,75,8,0.006,0.013,Ibbi-Suen 3
+Letter-order,20,4,0.001,0.006,Ibbi-Suen 3
+Loan Document,362,63,0.027,0.101,Ibbi-Suen 3
+Messenger Text,588,0,0.044,0.0,Ibbi-Suen 3
+Sale Document,35,5,0.003,0.008,Ibbi-Suen 3
+balanced account,218,10,0.016,0.016,Ibbi-Suen 3
+delivery (mu-DU),1080,36,0.081,0.058,Ibbi-Suen 3
+expenditure (ba-zi),1214,16,0.091,0.026,Ibbi-Suen 3
+labour,1420,37,0.106,0.059,Ibbi-Suen 3
+messenger text,116,2,0.009,0.003,Ibbi-Suen 3
+offerings,267,16,0.02,0.026,Ibbi-Suen 3
+other,3829,241,0.287,0.387,Ibbi-Suen 3
+pisan dub-ba,3,0,0.0,0.0,Ibbi-Suen 3
+receipt (szu ba-ti),1740,171,0.13,0.275,Ibbi-Suen 3
+transfer (i-dab),2347,11,0.176,0.018,Ibbi-Suen 3
+3,0,1,0.0,0.003,Hammurabi 1763
+accord,0,2,0.0,0.006,Hammurabi 1763
+achat,2,12,0.056,0.036,Hammurabi 1763
+adoption,1,0,0.028,0.0,Hammurabi 1763
+affranchissement,0,1,0.0,0.003,Hammurabi 1763
+apport,0,7,0.0,0.021,Hammurabi 1763
+association commerciale,0,1,0.0,0.003,Hammurabi 1763
+attribution de ration,0,1,0.0,0.003,Hammurabi 1763
+autres documents comptables,0,24,0.0,0.072,Hammurabi 1763
+compte récapitulatif,2,20,0.056,0.06,Hammurabi 1763
+créance,4,6,0.111,0.018,Hammurabi 1763
+don gratuit,1,1,0.028,0.003,Hammurabi 1763
+déclaration/attestation,2,0,0.056,0.0,Hammurabi 1763
+dépense,2,20,0.056,0.06,Hammurabi 1763
+dépôt,0,1,0.0,0.003,Hammurabi 1763
+embauche,0,6,0.0,0.018,Hammurabi 1763
+estimation forfaitaire,1,19,0.028,0.057,Hammurabi 1763
+fermage,2,9,0.056,0.027,Hammurabi 1763
+gestion de personnel,0,2,0.0,0.006,Hammurabi 1763
+héritage,0,5,0.0,0.015,Hammurabi 1763
+inventaire,0,1,0.0,0.003,Hammurabi 1763
+itinéraire,0,1,0.0,0.003,Hammurabi 1763
+lettre,1,79,0.028,0.238,Hammurabi 1763
+liste de personnes,0,5,0.0,0.015,Hammurabi 1763
+location,0,6,0.0,0.018,Hammurabi 1763
+mandement (letter order),0,1,0.0,0.003,Hammurabi 1763
+mariage,0,1,0.0,0.003,Hammurabi 1763
+métayage,0,1,0.0,0.003,Hammurabi 1763
+pacage,1,5,0.028,0.015,Hammurabi 1763
+partage (hors héritage),1,0,0.028,0.0,Hammurabi 1763
+procès,1,3,0.028,0.009,Hammurabi 1763
+prêt autre,3,25,0.083,0.075,Hammurabi 1763
+prêt à intérêt,5,21,0.139,0.063,Hammurabi 1763
+quantités + noms propres,1,2,0.028,0.006,Hammurabi 1763
+quittance,0,2,0.0,0.006,Hammurabi 1763
+rachat,0,1,0.0,0.003,Hammurabi 1763
+remise,0,1,0.0,0.003,Hammurabi 1763
+reçu,4,25,0.111,0.075,Hammurabi 1763
+serment promissoire,0,1,0.0,0.003,Hammurabi 1763
+sûreté pour dette/gage,1,1,0.028,0.003,Hammurabi 1763
+texte administratif indéterminé,1,1,0.028,0.003,Hammurabi 1763
+texte juridique indéterminé,0,6,0.0,0.018,Hammurabi 1763
+tâche à effectuer,0,1,0.0,0.003,Hammurabi 1763
+échange,0,4,0.0,0.012,Hammurabi 1763
+accord,2,0,0.007,0.0,Samsu-iluna 1739
+achat,17,28,0.057,0.175,Samsu-iluna 1739
+affranchissement,1,0,0.003,0.0,Samsu-iluna 1739
+apport,8,3,0.027,0.019,Samsu-iluna 1739
+association commerciale,1,0,0.003,0.0,Samsu-iluna 1739
+attribution de ration,1,0,0.003,0.0,Samsu-iluna 1739
+autres documents comptables,15,0,0.05,0.0,Samsu-iluna 1739
+compte récapitulatif,7,4,0.023,0.025,Samsu-iluna 1739
+créance,9,1,0.03,0.006,Samsu-iluna 1739
+déclaration/attestation,2,0,0.007,0.0,Samsu-iluna 1739
+dépense,25,4,0.084,0.025,Samsu-iluna 1739
+dépôt,1,0,0.003,0.0,Samsu-iluna 1739
+embauche,8,6,0.027,0.038,Samsu-iluna 1739
+estimation forfaitaire,19,2,0.064,0.012,Samsu-iluna 1739
+fermage,8,5,0.027,0.031,Samsu-iluna 1739
+gestion de personnel,3,8,0.01,0.05,Samsu-iluna 1739
+héritage,8,5,0.027,0.031,Samsu-iluna 1739
+inventaire,1,0,0.003,0.0,Samsu-iluna 1739
+itinéraire,1,0,0.003,0.0,Samsu-iluna 1739
+lettre,30,0,0.1,0.0,Samsu-iluna 1739
+liste de personnes,4,2,0.013,0.012,Samsu-iluna 1739
+location,13,21,0.043,0.131,Samsu-iluna 1739
+mandement (letter order),1,0,0.003,0.0,Samsu-iluna 1739
+mariage,1,0,0.003,0.0,Samsu-iluna 1739
+métayage,1,0,0.003,0.0,Samsu-iluna 1739
+pacage,5,4,0.017,0.025,Samsu-iluna 1739
+procès,2,4,0.007,0.025,Samsu-iluna 1739
+prêt ana šám,0,8,0.0,0.05,Samsu-iluna 1739
+prêt autre,27,15,0.09,0.094,Samsu-iluna 1739
+prêt à intérêt,24,3,0.08,0.019,Samsu-iluna 1739
+quantités + noms propres,2,3,0.007,0.019,Samsu-iluna 1739
+quittance,3,11,0.01,0.069,Samsu-iluna 1739
+rachat,1,1,0.003,0.006,Samsu-iluna 1739
+remise,2,1,0.007,0.006,Samsu-iluna 1739
+reçu,30,14,0.1,0.088,Samsu-iluna 1739
+serment promissoire,1,1,0.003,0.006,Samsu-iluna 1739
+sûreté pour dette/gage,1,0,0.003,0.0,Samsu-iluna 1739
+texte administratif indéterminé,1,0,0.003,0.0,Samsu-iluna 1739
+texte juridique indéterminé,6,4,0.02,0.025,Samsu-iluna 1739
+tâche à effectuer,1,0,0.003,0.0,Samsu-iluna 1739
+échange,6,2,0.02,0.012,Samsu-iluna 1739
+Administrative Letter,1061,62,0.942,0.313,Sargon II > Sennacherib
+Administrative Record,50,2,0.044,0.01,Sargon II > Sennacherib
+Legal Transaction,15,134,0.013,0.677,Sargon II > Sennacherib
+Administrative Letter,0,353,0.0,0.482,Esarhaddon 681
+Administrative Record,2,12,0.02,0.016,Esarhaddon 681
+Extispicy Query,0,3,0.0,0.004,Esarhaddon 681
+Legal,0,1,0.0,0.001,Esarhaddon 681
+Legal Transaction,97,106,0.98,0.145,Esarhaddon 681
+Priestly Letter,0,21,0.0,0.029,Esarhaddon 681
+Scholarly Letter,0,236,0.0,0.322,Esarhaddon 681
+3,1,0,0.006,0.0,Larsa 1756 (scan)
+accord,0,2,0.0,0.007,Larsa 1756 (scan)
+achat,5,35,0.03,0.121,Larsa 1756 (scan)
+adoption,1,0,0.006,0.0,Larsa 1756 (scan)
+affranchissement,0,1,0.0,0.003,Larsa 1756 (scan)
+apport,1,7,0.006,0.024,Larsa 1756 (scan)
+association commerciale,0,1,0.0,0.003,Larsa 1756 (scan)
+attribution de ration,1,0,0.006,0.0,Larsa 1756 (scan)
+autres documents comptables,20,4,0.122,0.014,Larsa 1756 (scan)
+compte récapitulatif,17,5,0.104,0.017,Larsa 1756 (scan)
+créance,7,6,0.043,0.021,Larsa 1756 (scan)
+don gratuit,2,0,0.012,0.0,Larsa 1756 (scan)
+déclaration/attestation,0,2,0.0,0.007,Larsa 1756 (scan)
+dépense,4,23,0.024,0.079,Larsa 1756 (scan)
+dépôt,0,1,0.0,0.003,Larsa 1756 (scan)
+embauche,0,10,0.0,0.034,Larsa 1756 (scan)
+estimation forfaitaire,6,14,0.037,0.048,Larsa 1756 (scan)
+fermage,9,5,0.055,0.017,Larsa 1756 (scan)
+gestion de personnel,1,2,0.006,0.007,Larsa 1756 (scan)
+héritage,1,9,0.006,0.031,Larsa 1756 (scan)
+inventaire,0,1,0.0,0.003,Larsa 1756 (scan)
+itinéraire,0,1,0.0,0.003,Larsa 1756 (scan)
+lettre,50,30,0.305,0.103,Larsa 1756 (scan)
+liste de personnes,3,2,0.018,0.007,Larsa 1756 (scan)
+location,1,15,0.006,0.052,Larsa 1756 (scan)
+mandement (letter order),0,1,0.0,0.003,Larsa 1756 (scan)
+mariage,0,1,0.0,0.003,Larsa 1756 (scan)
+métayage,1,0,0.006,0.0,Larsa 1756 (scan)
+pacage,2,4,0.012,0.014,Larsa 1756 (scan)
+partage (hors héritage),1,0,0.006,0.0,Larsa 1756 (scan)
+procès,2,2,0.012,0.007,Larsa 1756 (scan)
+prêt autre,9,23,0.055,0.079,Larsa 1756 (scan)
+prêt à intérêt,6,23,0.037,0.079,Larsa 1756 (scan)
+quantités + noms propres,2,2,0.012,0.007,Larsa 1756 (scan)
+quittance,0,5,0.0,0.017,Larsa 1756 (scan)
+rachat,0,2,0.0,0.007,Larsa 1756 (scan)
+remise,0,2,0.0,0.007,Larsa 1756 (scan)
+reçu,7,31,0.043,0.107,Larsa 1756 (scan)
+serment promissoire,0,2,0.0,0.007,Larsa 1756 (scan)
+sûreté pour dette/gage,1,1,0.006,0.003,Larsa 1756 (scan)
+texte administratif indéterminé,1,0,0.006,0.0,Larsa 1756 (scan)
+texte juridique indéterminé,0,9,0.0,0.031,Larsa 1756 (scan)
+tâche à effectuer,0,1,0.0,0.003,Larsa 1756 (scan)
+échange,2,5,0.012,0.017,Larsa 1756 (scan)

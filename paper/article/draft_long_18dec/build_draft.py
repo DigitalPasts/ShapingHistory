@@ -13,6 +13,10 @@ BIB = [f'{P}/Library300326.bib', f'{P}/deeplomatics.bib', f'{P}/sections/05_new_
        f'{P}/centralization/codebook_theory.bib', f'{P}/centralization/lit_centralization.bib', f'{P}/centralization/lit_extra.bib',
        f'{H}/article_refs_10nov.bib', f'{P}/article/draft_guides/refs_guides.bib']
 BIB = [b for b in BIB + [f'{H}/refs_long18dec.bib'] if os.path.exists(b)]
+def _clean_bib(p):   # Zotero exports carry 'type = {Journal {{Article}}}', which citeproc prints; drop that field in a copy
+    q = f'/tmp/_clean_{os.path.basename(p)}'
+    open(q, 'w').write(re.sub(r'\n\s*type = \{[^\n]*\},?(?=\n)', '', open(p, encoding='utf-8').read())); return q
+BIB = [_clean_bib(b) for b in BIB]
 DER = os.path.abspath(f'{P}/../data/derived'); T = f'{DER}/turning'; C = f'{DER}/centralization'
 
 def paths(s):
@@ -86,6 +90,24 @@ def tables():
     t['si_1756_types'] = md(a.sort_values('before', ascending=False).head(15), '**Table S9.3. Archibab document types at Larsa and of unknown origin, Hammurabi 27-36 (before) and Hammurabi 37 - Samsu-iluna 3 (after).** All dated Archibab texts except letters, photographed or not. Script 138.')
     u = pd.read_csv(f'{T}/scan_1756_subsets.csv')[['subset', 'strata_by', 'n_before', 'n_after', 'excess', 'p']].round(4)
     t['si_1756_subsets'] = md(u.fillna(''), '**Table S9.4. The 1756 BCE change without particular blocks of tablets.** Script 137.')
+    import glob as _g
+    ev = pd.concat([pd.read_csv(x) for x in [f'{T}/record_type_events_main.csv', f'{T}/record_type_events_kassite.csv'] if os.path.exists(x)])
+    ev = ev[ev.control.notna()] if 'control' in ev else ev
+    ev['typed, before / after'] = ev.cover_before.map(lambda v: f'{v:.0%}' if pd.notna(v) else '') + ' / ' + ev.cover_after.map(lambda v: f'{v:.0%}' if pd.notna(v) else '')
+    ev['type mix TVD (p)'] = [f'{a:.2f} ({b:.3f})' if pd.notna(a) else '' for a, b in zip(ev.mix_tvd, ev.p_mix)]
+    ev['n before / after'] = [f'{int(a)} / {int(b)}' if pd.notna(a) else 'untestable' for a, b in zip(ev.n_before, ev.n_after)]
+    ev['excess (p)'] = [f'{a:.2f} ({b:.4f})' if pd.notna(a) else '' for a, b in zip(ev.vae_shift_excess, ev.p_vae_shift)]
+    keep = ev[['event', 'typed, before / after', 'type mix TVD (p)', 'control', 'n before / after', 'strata', 'excess (p)']].copy()
+    keep.loc[keep.event.duplicated(), ['event', 'typed, before / after', 'type mix TVD (p)']] = ''
+    t['si_rt_events'] = md(keep.fillna(''), '**Table S9.5. Turning points tested within record types.** typed, share of the event\'s tablets with a record type; type mix TVD, total variation distance between the type mixes before and after (0, same mix; 1, no type in common), p from 2,000 permutations within sites; then the shape test on the typed tablets with strata of site and CDLI genre (as in the paper) or of site and record type, each with and without museum: excess of the VAE shift over its permutation median, p from 2,000 permutations. Larsa 1756 is the scan change point. Script 140.')
+    mx = pd.concat([pd.read_csv(x) for x in [f'{T}/record_type_mix_main.csv', f'{T}/record_type_mix_kassite.csv'] if os.path.exists(x)])
+    mx['n'] = mx.before + mx.after
+    top = mx.sort_values(['event', 'n'], ascending=[True, False]).groupby('event', sort=False).head(5)
+    order = list(dict.fromkeys(ev.event))
+    top['o'] = top.event.map({e: i for i, e in enumerate(order)}); top = top.sort_values(['o', 'n'], ascending=[True, False])
+    top = top[['event', 'rtype', 'before', 'after', 'share_before', 'share_after']].rename(columns={'rtype': 'record type'})
+    top.loc[top.event.duplicated(), 'event'] = ''
+    t['si_rt_mix'] = md(top, '**Table S9.6. The five most common record types on each side of every event.** Shares of the typed tablets. Ur III: BDTNS types (capitalised) and keyword types; Old Babylonian: Archibab types (French, as in Archibab); Neo-Assyrian: Oracc genres; Kassite: sections of Sassmannshausen 2001; Urukagina: keyword types. Script 140.')
     return t
 
 def table1():
