@@ -108,6 +108,9 @@ def tables():
     top = top[['event', 'rtype', 'before', 'after', 'share_before', 'share_after']].rename(columns={'rtype': 'record type'})
     top.loc[top.event.duplicated(), 'event'] = ''
     t['si_rt_mix'] = md(top, '**Table S9.6. The five most common record types on each side of every event.** Shares of the typed tablets. Ur III: BDTNS types (capitalised) and keyword types; Old Babylonian: Archibab types (French, as in Archibab); Neo-Assyrian: Oracc genres; Kassite: sections of Sassmannshausen 2001; Urukagina: keyword types. Script 140.')
+    em = pd.read_csv(f'{P}/../data/derived/periodo/ebl_modifier_dates.csv')
+    em = em[['ebl_period', 'modifier', 'tablets', 'cdli_early_ob', 'dated', 'median_bce', 'q25_bce', 'q75_bce', 'uncertain']].rename(columns={'cdli_early_ob': 'CDLI Early OB', 'q25_bce': 'upper quartile BCE', 'q75_bce': 'lower quartile BCE'})
+    t['si_ebl_mod'] = md(em.fillna(''), '**Table S1.6. eBL Early and Late qualifiers against the dates of the tablets.** eBL script period and qualifier (None, no qualifier); tablets; for Old Babylonian, how many CDLI calls Early Old Babylonian; tablets with a date (year or reign) and their median and quartiles; tablets eBL flags as uncertain. Scripts 131, 132.')
     return t
 
 def table1():
