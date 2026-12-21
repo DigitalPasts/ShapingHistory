@@ -45,7 +45,7 @@ for per,P in d.groupby('period'):
         mus=Gd.museum.value_counts(); mu=mus.index[0]; share=mus.iloc[0]/n
         Q=P[P.museum==mu]; pm=np.nan; obs_m=np.nan
         G2=Gd[Gd.museum==mu]; Rm=Q.drop(G2.index)
-        if len(G2)>=20 and len(Rm)>=20:
+        if os.environ.get('SH_MUSEUM') and len(G2)>=20 and len(Rm)>=20:   # museum layer removed 21 Dec 2026; SH_MUSEUM=1 restores
             obs_m=stat(G2[FE].values,Rm[FE].values,s); Xq=Q[FE].values; k=len(G2); nm=[]
             for _ in range(500):
                 r=np.zeros(len(Q),bool); r[rng.choice(len(Q),k,replace=False)]=True; nm.append(stat(Xq[r],Xq[~r],s))

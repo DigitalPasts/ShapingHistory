@@ -1,23 +1,12 @@
 event,name,type,year,control,n_before,n_after,strata,sites,vae_shift,vae_shift_null_median,vae_shift_excess,p_vae_shift,vae_disp,p_vae_disp,note,q_vae_shift,q_vae_disp
-Urukagina,"Urukagina takes power in Lagas, ""reforms""",reform,2351,"site x type, damage",411.0,351.0,2.0,2.0,1.43,0.311,1.118,0.0004997501249375312,-0.031,0.2593703148425787,,0.00079960019990005,0.3984674329501916
-Urukagina,"Urukagina takes power in Lagas, ""reforms""",reform,2351,"site x type x museum, damage",387.0,329.0,5.0,1.0,1.363,0.317,1.046,0.0004997501249375312,-0.019,0.6271864067966016,,0.0009995002498750624,0.7167844649104019
+Urukagina,"Urukagina takes power in Lagas, ""reforms""",reform,2351,"site x type, damage",411.0,351.0,2.0,2.0,1.43,0.311,1.118,0.0004997501249375,-0.031,0.2593703148425787,,0.0007996001999,0.3984674329501916
 Sulgi 21,"Sulgi 21: army, calendar and accounting reforms",reform,2072,"site x type, damage",,,,,,,,,,,too few in shared strata,,
-Sulgi 21,"Sulgi 21: army, calendar and accounting reforms",reform,2072,"site x type x museum, damage",,,,,,,,,,,too few in shared strata,,
-Sulgi 39,Sulgi 39: Puzris-Dagan founded,foundation,2054,"site x type, damage",969.0,8967.0,6.0,6.0,0.719,0.139,0.58,0.0004997501249375312,0.019,0.21989005497251374,,0.00079960019990005,0.3984674329501916
-Sulgi 39,Sulgi 39: Puzris-Dagan founded,foundation,2054,"site x type x museum, damage",888.0,7361.0,60.0,6.0,0.749,0.153,0.596,0.0004997501249375312,0.145,0.004497751124437781,,0.0009995002498750624,0.01199400299850075
-Ibbi-Suen 3,Ibbi-Suen 3: the provinces break away,collapse,2024,"site x type, damage",10482.0,538.0,8.0,7.0,0.606,0.219,0.387,0.0004997501249375312,-0.012,0.8300849575212393,,0.00079960019990005,0.8300849575212393
-Ibbi-Suen 3,Ibbi-Suen 3: the provinces break away,collapse,2024,"site x type x museum, damage",3420.0,477.0,22.0,5.0,0.599,0.25,0.349,0.0004997501249375312,-0.152,0.1329335332333833,,0.0009995002498750624,0.2658670664667666
-Hammurabi 1763,Hammurabi conquers Larsa,conquest,1763,"site x type, damage",19.0,47.0,3.0,2.0,1.279,1.002,0.278,0.1054472763618191,0.076,0.783608195902049,,0.14059636848242546,0.8300849575212393
-Hammurabi 1763,Hammurabi conquers Larsa,conquest,1763,"site x type x museum, damage",15.0,41.0,3.0,2.0,1.447,1.032,0.415,0.050974512743628186,0.248,0.4382808595702149,,0.06796601699150424,0.69232050641346
-Samsu-iluna 1739,Samsu-iluna loses the south,collapse,1739,"site x type, damage",123.0,115.0,8.0,5.0,0.911,0.438,0.473,0.0004997501249375312,-0.152,0.047976011994003,,0.00079960019990005,0.127936031984008
-Samsu-iluna 1739,Samsu-iluna loses the south,collapse,1739,"site x type x museum, damage",80.0,57.0,7.0,4.0,0.87,0.567,0.303,0.029985007496251874,0.029,0.8375812093953023,,0.047976011994003,0.8375812093953023
-Sargon II > Sennacherib,Sargon II to Sennacherib (by reign),succession,705,"site x type, damage",1005.0,188.0,2.0,1.0,2.342,0.47,1.871,0.0004997501249375312,-0.152,0.0014992503748125937,,0.00079960019990005,0.009995002498750625
-Sargon II > Sennacherib,Sargon II to Sennacherib (by reign),succession,705,"site x type x museum, damage",1005.0,188.0,2.0,1.0,2.342,0.468,1.873,0.0004997501249375312,-0.152,0.0024987506246876563,,0.0009995002498750624,0.009995002498750625
-Esarhaddon 681,Esarhaddon accedes after the murder of Sennacherib,succession,681,"site x type, damage",94.0,105.0,2.0,2.0,0.709,0.616,0.093,0.2703648175912044,0.198,0.0024987506246876563,,0.2703648175912044,0.009995002498750625
-Esarhaddon 681,Esarhaddon accedes after the murder of Sennacherib,succession,681,"site x type x museum, damage",94.0,104.0,2.0,2.0,0.731,0.617,0.114,0.22688655672163918,0.212,0.0004997501249375312,,0.25929892196758764,0.00399800099950025
+Sulgi 39,Sulgi 39: Puzris-Dagan founded,foundation,2054,"site x type, damage",969.0,8967.0,6.0,6.0,0.719,0.139,0.58,0.0004997501249375,0.019,0.2198900549725137,,0.0007996001999,0.3984674329501916
+Ibbi-Suen 3,Ibbi-Suen 3: the provinces break away,collapse,2024,"site x type, damage",10482.0,538.0,8.0,7.0,0.606,0.219,0.387,0.0004997501249375,-0.012,0.8300849575212393,,0.0007996001999,0.8300849575212393
+Hammurabi 1763,Hammurabi conquers Larsa,conquest,1763,"site x type, damage",19.0,47.0,3.0,2.0,1.279,1.002,0.278,0.1054472763618191,0.076,0.783608195902049,,0.1405963684824254,0.8300849575212393
+Samsu-iluna 1739,Samsu-iluna loses the south,collapse,1739,"site x type, damage",123.0,115.0,8.0,5.0,0.911,0.438,0.473,0.0004997501249375,-0.152,0.047976011994003,,0.0007996001999,0.127936031984008
+Sargon II > Sennacherib,Sargon II to Sennacherib (by reign),succession,705,"site x type, damage",1005.0,188.0,2.0,1.0,2.342,0.47,1.871,0.0004997501249375,-0.152,0.0014992503748125,,0.0007996001999,0.0099950024987506
+Esarhaddon 681,Esarhaddon accedes after the murder of Sennacherib,succession,681,"site x type, damage",94.0,105.0,2.0,2.0,0.709,0.616,0.093,0.2703648175912044,0.198,0.0024987506246876,,0.2703648175912044,0.0099950024987506
 Cyrus 539,Cyrus takes Babylon,conquest,539,"site x type, damage",,,,,,,,,,,too few in shared strata,,
-Cyrus 539,Cyrus takes Babylon,conquest,539,"site x type x museum, damage",,,,,,,,,,,too few in shared strata,,
 Darius I 521,Darius I reorganises the empire,succession,521,"site x type, damage",,,,,,,,,,,too few in shared strata,,
-Darius I 521,Darius I reorganises the empire,succession,521,"site x type x museum, damage",,,,,,,,,,,too few in shared strata,,
-Larsa 1756 (scan),Larsa 1756 (scan change point),scan,1756,"site x type, damage",28.0,138.0,6.0,4.0,0.935,0.71,0.224,0.12443778110944528,0.471,0.2988505747126437,,0.14221460698222319,0.3984674329501916
-Larsa 1756 (scan),Larsa 1756 (scan change point),scan,1756,"site x type x museum, damage",18.0,82.0,4.0,3.0,0.723,0.937,-0.215,0.841079460269865,0.361,0.519240379810095,,0.841079460269865,0.69232050641346
+Larsa 1756 (scan),Larsa 1756 (scan change point),scan,1756,"site x type, damage",28.0,138.0,6.0,4.0,0.935,0.71,0.224,0.1244377811094452,0.471,0.2988505747126437,,0.1422146069822231,0.3984674329501916

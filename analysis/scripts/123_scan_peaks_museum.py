@@ -1,4 +1,5 @@
-"""Peaks of the blind scan (script 101) re-tested with the holding museum as an extra stratum (site x document type x
+"""RETIRED 21 Dec 2026 (ShG): the museum layer was removed from the study; kept for the record of earlier drafts.
+Peaks of the blind scan (script 101) re-tested with the holding museum as an extra stratum (site x document type x
 museum), 10,000 permutations, for the years examined in script 122. Uses script 101's functions unchanged.
 Output: WORK/turning/nearmiss_museum_test.csv"""
 import os, re, numpy as np, pandas as pd

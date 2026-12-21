@@ -765,50 +765,30 @@ The Middle Babylonian and Middle Assyrian tablets had few dates before 18 Decemb
 | event | type | control | n_before | n_after | strata | change | null median | excess | p | q | log dispersion ratio | q (dispersion) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Urukagina | reform | site x type, damage | 439 | 362 | 2.000 | 0.979 | 0.266 | 0.713 | 0.000 | 0.002 | 0.115 | 0.035 |
-| Urukagina | reform | site x type x museum, damage | 414 | 339 | 5.000 | 0.720 | 0.269 | 0.452 | 0.000 | 0.001 | 0.158 | 0.004 |
 | Sulgi 21 | reform | site x type, damage | 19 | 235 | 2.000 | 0.980 | 0.926 | 0.055 | 0.421 | 0.421 | 0.235 | 0.517 |
-| Sulgi 21 | reform | site x type x museum, damage |  |  |  |  |  |  |  |  |  |  |
 | Sulgi 39 | foundation | site x type, damage | 1306 | 12798 | 7.000 | 0.831 | 0.123 | 0.708 | 0.000 | 0.002 | 0.024 | 0.310 |
-| Sulgi 39 | foundation | site x type x museum, damage | 1183 | 10479 | 70 | 0.846 | 0.131 | 0.715 | 0.000 | 0.001 | 0.140 | 0.004 |
 | Ibbi-Suen 3 | collapse | site x type, damage | 14048 | 687 | 10 | 0.276 | 0.217 | 0.059 | 0.123 | 0.247 | -0.067 | 0.270 |
-| Ibbi-Suen 3 | collapse | site x type x museum, damage | 4685 | 619 | 31 | 0.214 | 0.217 | -0.004 | 0.527 | 0.568 | -0.155 | 0.218 |
 | Hammurabi 1763 | conquest | site x type, damage | 72 | 282 | 8.000 | 0.574 | 0.516 | 0.058 | 0.334 | 0.417 | 0.055 | 0.916 |
-| Hammurabi 1763 | conquest | site x type x museum, damage | 44 | 115 | 6.000 | 0.875 | 0.708 | 0.167 | 0.204 | 0.306 | 0.130 | 0.585 |
 | Samsu-iluna 1739 | collapse | site x type, damage | 271 | 235 | 12 | 0.419 | 0.353 | 0.066 | 0.268 | 0.417 | 0.005 | 0.916 |
-| Samsu-iluna 1739 | collapse | site x type x museum, damage | 169 | 124 | 16 | 0.800 | 0.451 | 0.349 | 0.019 | 0.043 | -0.111 | 0.497 |
 | Sargon II > Sennacherib | succession | site x type, damage | 1039 | 190 | 2.000 | 1.068 | 0.486 | 0.582 | 0.000 | 0.002 | 0.091 | 0.292 |
-| Sargon II > Sennacherib | succession | site x type x museum, damage | 1039 | 190 | 2.000 | 1.068 | 0.487 | 0.580 | 0.000 | 0.001 | 0.091 | 0.218 |
 | Esarhaddon 681 | succession | site x type, damage | 96 | 105 | 2.000 | 0.638 | 0.582 | 0.056 | 0.327 | 0.417 | 0.026 | 0.816 |
-| Esarhaddon 681 | succession | site x type x museum, damage | 96 | 104 | 2.000 | 0.624 | 0.599 | 0.025 | 0.416 | 0.535 | 0.026 | 0.759 |
 | Cyrus 539 | conquest | site x type, damage | 103 | 103 | 7.000 | 0.863 | 0.585 | 0.277 | 0.056 | 0.140 | 0.120 | 0.517 |
-| Cyrus 539 | conquest | site x type x museum, damage | 57 | 72 | 6.000 | 0.627 | 0.660 | -0.033 | 0.568 | 0.568 | -0.052 | 0.765 |
 | Darius I 521 | succession | site x type, damage | 60 | 36 | 4.000 | 0.878 | 0.826 | 0.052 | 0.396 | 0.421 | -0.088 | 0.742 |
-| Darius I 521 | succession | site x type x museum, damage | 32 | 16 | 2.000 | 1.659 | 1.070 | 0.589 | 0.024 | 0.043 | -0.223 | 0.497 |
 
 : Table S8.1a. Turning-point protocol, VAE features: change in form (length of the 12 stratum-weighted median shifts, robust SD units), its null median, excess, permutation p and BH q; dispersion after vs before.
 
 | event | type | control | n_before | n_after | strata | change | null median | excess | p | q | log dispersion ratio | q (dispersion) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Urukagina | reform | site x type, damage | 439 | 362 | 2.000 | 0.771 | 0.299 | 0.472 | 0.001 | 0.003 | 0.070 | 0.669 |
-| Urukagina | reform | site x type x museum, damage | 414 | 339 | 5.000 | 0.595 | 0.278 | 0.317 | 0.001 | 0.003 | 0.129 | 0.027 |
 | Sulgi 21 | reform | site x type, damage | 19 | 235 | 2.000 | 1.592 | 0.981 | 0.612 | 0.014 | 0.035 | 0.200 | 0.976 |
-| Sulgi 21 | reform | site x type x museum, damage |  |  |  |  |  |  |  |  |  |  |
 | Sulgi 39 | foundation | site x type, damage | 1306 | 12798 | 7.000 | 0.593 | 0.118 | 0.476 | 0.001 | 0.003 | 0.002 | 0.976 |
-| Sulgi 39 | foundation | site x type x museum, damage | 1183 | 10479 | 70 | 0.617 | 0.122 | 0.495 | 0.001 | 0.003 | 0.093 | 0.889 |
 | Ibbi-Suen 3 | collapse | site x type, damage | 14048 | 687 | 10 | 0.462 | 0.207 | 0.255 | 0.001 | 0.003 | -0.031 | 0.976 |
-| Ibbi-Suen 3 | collapse | site x type x museum, damage | 4685 | 619 | 31 | 0.443 | 0.215 | 0.228 | 0.001 | 0.003 | -0.160 | 0.468 |
 | Hammurabi 1763 | conquest | site x type, damage | 72 | 282 | 8.000 | 0.416 | 0.487 | -0.071 | 0.761 | 0.783 | 0.103 | 0.976 |
-| Hammurabi 1763 | conquest | site x type x museum, damage | 44 | 115 | 6.000 | 0.374 | 0.644 | -0.270 | 0.980 | 0.980 | 0.101 | 0.889 |
 | Samsu-iluna 1739 | collapse | site x type, damage | 271 | 235 | 12 | 0.310 | 0.369 | -0.059 | 0.783 | 0.783 | 0.033 | 0.976 |
-| Samsu-iluna 1739 | collapse | site x type x museum, damage | 169 | 124 | 16 | 0.719 | 0.455 | 0.264 | 0.023 | 0.052 | 0.017 | 0.950 |
 | Sargon II > Sennacherib | succession | site x type, damage | 1039 | 190 | 2.000 | 0.553 | 0.504 | 0.049 | 0.336 | 0.589 | 0.018 | 0.976 |
-| Sargon II > Sennacherib | succession | site x type x museum, damage | 1039 | 190 | 2.000 | 0.553 | 0.505 | 0.048 | 0.337 | 0.505 | 0.018 | 0.889 |
 | Esarhaddon 681 | succession | site x type, damage | 96 | 105 | 2.000 | 0.512 | 0.564 | -0.052 | 0.638 | 0.783 | 0.002 | 0.976 |
-| Esarhaddon 681 | succession | site x type x museum, damage | 96 | 104 | 2.000 | 0.498 | 0.559 | -0.060 | 0.706 | 0.795 | 0.003 | 0.950 |
 | Cyrus 539 | conquest | site x type, damage | 103 | 103 | 7.000 | 0.624 | 0.571 | 0.053 | 0.354 | 0.589 | 0.064 | 0.976 |
-| Cyrus 539 | conquest | site x type x museum, damage | 57 | 72 | 6.000 | 0.673 | 0.691 | -0.018 | 0.544 | 0.700 | 0.095 | 0.889 |
 | Darius I 521 | succession | site x type, damage | 60 | 36 | 4.000 | 0.769 | 0.844 | -0.075 | 0.640 | 0.783 | -0.011 | 0.976 |
-| Darius I 521 | succession | site x type x museum, damage | 32 | 16 | 2.000 | 1.460 | 1.134 | 0.326 | 0.140 | 0.252 | -0.099 | 0.889 |
 
 : Table S8.1b. Turning-point protocol, DINOv2 features: change in form (length of the 12 stratum-weighted median shifts, robust SD units), its null median, excess, permutation p and BH q; dispersion after vs before.
 
@@ -947,28 +927,20 @@ The Middle Babylonian and Middle Assyrian tablets had few dates before 18 Decemb
 
 ## Kassite successions at Nippur
 
-With the new dates, every Kassite succession at Nippur from Kurigalzu II to Kaštiliaš IV, and the conquest by Tukulti-Ninurta I, was put to the same protocol as the ten events of the main text (archival tablets of Nippur only; site and document type strata; damage removed; 2,000 permutations) [script 124]. Table S8.5 gives the results. Three of the seven testable successions change beyond chance after correction (q < 0.05): Nazi-Maruttaš (1307 BCE, 0.68 SD beyond chance), Kadašman-Enlil II (1263 BCE, 1.03 SD) and Šagarakti-šuriaš (1245 BCE, 0.62 SD; its dispersion also changes). Three more fall just short (Kadašman-Turgu, Kudur-Enlil and Kaštiliaš IV, q = 0.055 to 0.093; Kudur-Enlil passes within museum, q = 0.035). Kurigalzu II does not change (q = 0.71). Two of these tests fall below the rule of 30 tablets a side used in the main text (Kurigalzu II, 16 before; Kaštiliaš IV, 27 after). Tukulti-Ninurta's conquest of Babylon (1225 BCE) cannot be tested: one dated tablet follows it.
+With the new dates, every Kassite succession at Nippur from Kurigalzu II to Kaštiliaš IV, and the conquest by Tukulti-Ninurta I, was put to the same protocol as the ten events of the main text (archival tablets of Nippur only; site and document type strata; damage removed; 2,000 permutations) [script 124]. Table S8.5 gives the results. Three of the seven testable successions change beyond chance after correction (q < 0.05): Nazi-Maruttaš (1307 BCE, 0.68 SD beyond chance), Kadašman-Enlil II (1263 BCE, 1.03 SD) and Šagarakti-šuriaš (1245 BCE, 0.62 SD; its dispersion also changes). Three more fall just short (Kadašman-Turgu, Kudur-Enlil and Kaštiliaš IV, q = 0.055 to 0.093). Kurigalzu II does not change (q = 0.71). Two of these tests fall below the rule of 30 tablets a side used in the main text (Kurigalzu II, 16 before; Kaštiliaš IV, 27 after). Tukulti-Ninurta's conquest of Babylon (1225 BCE) cannot be tested: one dated tablet follows it.
 
 These changes are not evidence that successions changed tablets. The same test run at every year from 1325 to 1236 BCE, with no event in view, finds a change beyond chance (p < 0.05) at 74% of the 88 years, with a median excess of 0.51 SD. Among those years the succession of Kadašman-Enlil II ranks 7th, Nazi-Maruttaš 22nd, Šagarakti-šuriaš 31st, Kudur-Enlil 64th and Kadašman-Turgu 69th. Nippur tablets of the thirteenth century change shape steadily, year on year, and successions do not stand out from that drift. Only Kadašman-Enlil II comes close to the top. A steady drift of this kind is what a single administration with changing staff and changing tasks would produce; it gives no ground to call any succession a turning point.
 
 | event | control | n_before | n_after | change | null median | excess | p | q | log dispersion ratio | q (dispersion) | note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Kurigalzu II 1332 | site x type, damage | 16 | 81 | 1.006 | 1.137 | -0.131 | 0.714 | 0.714 | 0.322 | 0.089 |  |
-| Kurigalzu II 1332 | site x type x museum, damage | 16 | 81 | 1.006 | 1.125 | -0.119 | 0.698 | 0.698 | 0.322 | 0.082 |  |
 | Nazi-Maruttaš 1307 | site x type, damage | 94 | 117 | 1.247 | 0.568 | 0.679 | 0.0 | 0.001 | -0.146 | 0.129 |  |
-| Nazi-Maruttaš 1307 | site x type x museum, damage | 94 | 117 | 1.247 | 0.571 | 0.676 | 0.0 | 0.001 | -0.146 | 0.121 |  |
 | Kadašman-Turgu 1281 | site x type, damage | 98 | 42 | 1.054 | 0.771 | 0.282 | 0.079 | 0.093 | 0.021 | 0.811 |  |
-| Kadašman-Turgu 1281 | site x type x museum, damage | 98 | 42 | 1.054 | 0.766 | 0.288 | 0.082 | 0.096 | 0.021 | 0.823 |  |
 | Kadašman-Enlil II 1263 | site x type, damage | 41 | 134 | 1.788 | 0.754 | 1.034 | 0.0 | 0.001 | -0.051 | 0.745 |  |
-| Kadašman-Enlil II 1263 | site x type x museum, damage | 41 | 129 | 1.698 | 0.727 | 0.971 | 0.0 | 0.001 | -0.057 | 0.823 |  |
 | Kudur-Enlil 1254 | site x type, damage | 49 | 147 | 1.003 | 0.669 | 0.334 | 0.031 | 0.055 | 0.051 | 0.745 |  |
-| Kudur-Enlil 1254 | site x type x museum, damage | 47 | 143 | 1.088 | 0.676 | 0.412 | 0.02 | 0.035 | 0.077 | 0.729 |  |
 | Šagarakti-šuriaš 1245 | site x type, damage | 117 | 103 | 1.237 | 0.612 | 0.624 | 0.0 | 0.001 | 0.32 | 0.003 |  |
-| Šagarakti-šuriaš 1245 | site x type x museum, damage | 117 | 103 | 1.164 | 0.607 | 0.557 | 0.0 | 0.001 | 0.332 | 0.003 |  |
 | Kaštiliaš IV 1232 | site x type, damage | 107 | 27 | 1.331 | 0.937 | 0.393 | 0.045 | 0.064 | 0.051 | 0.745 |  |
-| Kaštiliaš IV 1232 | site x type x museum, damage | 103 | 27 | 1.321 | 0.918 | 0.403 | 0.038 | 0.054 | 0.033 | 0.823 |  |
 | Tukulti-Ninurta I 1225 | site x type, damage | 108 | 1 |  |  |  |  |  |  |  | too few tablets |
-| Tukulti-Ninurta I 1225 | site x type x museum, damage | 108 | 1 |  |  |  |  |  |  |  | too few tablets |
 
 : **Table S8.5. Kassite successions at Nippur** (VAE features; archival tablets of Nippur; 2,000 permutations). Columns as in Table S8.1a; q across the eight events. Dates from Brinkman 1976 and Sassmannshausen 2001 (S7). Script 124.
 
@@ -1033,34 +1005,29 @@ The scan as first run used 300 permutations a year. The smallest p-value it coul
 
 ## Reading the change points closely
 
-A change point says that tablets after a year differ from those before it, within the same sites and document types. It does not say why. Following the practice of reporting every reasonable specification rather than one cut-off [@simonsohnSpecificationCurveAnalysis2020], we read each Old Babylonian change point and the 529 BCE peak tablet by tablet: which strata carry the change, which museums and archives supply the tablets on each side, and whether the change survives when the holding museum is added to the strata [scripts 122, 123, 125].
+A change point says that tablets after a year differ from those before it, within the same sites and document types. It does not say why. Following the practice of reporting every reasonable specification rather than one cut-off [@simonsohnSpecificationCurveAnalysis2020], we read each Old Babylonian change point and the 529 BCE peak tablet by tablet: which strata carry the change, which archives and dossiers supply the tablets on each side, and whether the change survives without them [scripts 122, 125].
 
-**1792 BCE is one archive-year at Nippur.** The change rests on Nippur administrative tablets (27 before, 126 after; without that stratum the change falls from 1.21 to 0.82 SD). Of the Nippur tablets after the date, 105 are dated to year 31 of Rim-Sin of Larsa (1792 BCE), all held in the Penn Museum and most edited in Robertson's dissertation [@robertsonRedistributiveEconomiesAncient1981]. The year is that of Rim-Sin's hold on Nippur after his conquest of Isin, not of Hammurabi's accession at Babylon, which falls in the same year. The change survives within museum (1.09 SD beyond chance, p = 0.0001), because all the tablets are in one museum, but it is the record of one office in one year.
+**1792 BCE is one archive-year at Nippur.** The change rests on Nippur administrative tablets (27 before, 126 after; without that stratum the change falls from 1.21 to 0.82 SD). Of the Nippur tablets after the date, 105 are dated to year 31 of Rim-Sin of Larsa (1792 BCE), all held in the Penn Museum and most edited in Robertson's dissertation [@robertsonRedistributiveEconomiesAncient1981]. The year is that of Rim-Sin's hold on Nippur after his conquest of Isin, not of Hammurabi's accession at Babylon, which falls in the same year. It is the record of one office in one year.
 
-**1756 BCE falls seven years after the conquest of Larsa.** With ten-year windows, the tablets before are those of Hammurabi 27 to 36 and the tablets after those of Hammurabi 37 to Samsu-iluna 3. Both sides lie mostly after Hammurabi took Larsa (1763 BCE). The change is 1.00 SD beyond chance (p = 0.0001, q = 0.0035) and 0.61 SD within museum (p = 0.0015). Two strata carry most of it: administrative tablets from Larsa (33 before, 14 after) and unprovenanced administrative tablets (17 before, 38 after); without either, the change falls from 1.47 to 1.28 or 1.19 SD. After the date these tablets are squatter, closer to square than tall: the median height-to-width ratio falls from 1.58 to 1.15 at Larsa and from 1.53 to 1.12 among the unprovenanced tablets (log height to width −0.55 SD; the VAE features that track width and rounded corners rise by 0.5 to 0.6 SD).
+**1756 BCE falls seven years after the conquest of Larsa.** With ten-year windows, the tablets before are those of Hammurabi 27 to 36 and the tablets after those of Hammurabi 37 to Samsu-iluna 3. Both sides lie mostly after Hammurabi took Larsa (1763 BCE). The change is 1.00 SD beyond chance (p = 0.0001, q = 0.0035). Two strata carry most of it: administrative tablets from Larsa (33 before, 14 after) and unprovenanced administrative tablets (17 before, 38 after); without either, the change falls from 1.47 to 1.28 or 1.19 SD. After the date these tablets are squatter, closer to square than tall: the median height-to-width ratio falls from 1.58 to 1.15 at Larsa and from 1.53 to 1.12 among the unprovenanced tablets (log height to width −0.55 SD; the VAE features that track width and rounded corners rise by 0.5 to 0.6 SD).
 
-The tablets before the date include two dossiers of the royal domain of Larsa managed by Šamaš-ḫazir, which Fiette has reconstructed: the harvest reports of the third month of Hammurabi 32 (TEBA 1 to 11, in Geneva) and the harvest registers and yield tables of Hammurabi 35 and 36 (Oxford, Paris, Toronto) [@fietteArchibab3Palais2018; @fietteDomaineRoyalHammurabi2018]. The eleven Geneva harvest reports are tall tablets (median photographed height-to-width ratio 1.73). Removing both dossiers, and every other tablet labelled as part of the Šamaš-ḫazir archive, lowers the change to 0.65 SD beyond chance, which remains significant (p = 0.001; 0.52 SD and p = 0.008 within museum; Table S9.2). The change is therefore not one dossier, but it is carried by the administration of the province of Larsa in the first decade of Babylonian rule.
+The tablets before the date include two dossiers of the royal domain of Larsa managed by Šamaš-ḫazir, which Fiette has reconstructed: the harvest reports of the third month of Hammurabi 32 (TEBA 1 to 11, in Geneva) and the harvest registers and yield tables of Hammurabi 35 and 36 (Oxford, Paris, Toronto) [@fietteArchibab3Palais2018; @fietteDomaineRoyalHammurabi2018]. The eleven Geneva harvest reports are tall tablets (median photographed height-to-width ratio 1.73). Removing both dossiers, and every other tablet labelled as part of the Šamaš-ḫazir archive, lowers the change to 0.65 SD beyond chance, which remains significant (p = 0.001; Table S9.2). The change is therefore not one dossier, but it is carried by the administration of the province of Larsa in the first decade of Babylonian rule.
 
 **Is this known?** No study we found describes a change in the format of Larsa administrative tablets in these years. Read against the document types of Archibab, the change is one in the kinds of record kept, from accounts to receipts and loans, and not in the form of any one kind (see the end of this section).
 
-**529 BCE.** The Neo-Babylonian peak rests on unprovenanced administrative tablets (19 before, 7 after), the last years of Cyrus against the first of Cambyses. Too few tablets remain once museum is added to the strata to repeat the test.
+**529 BCE.** The Neo-Babylonian peak rests on unprovenanced administrative tablets (19 before, 7 after), the last years of Cyrus against the first of Cambyses.
 
 ## A rule for borderline change points
 
-We report a change point as *supported* when it passes the correction at 10,000 permutations, holds within museum, and is not carried by a single archive or dossier. A change point that passes the correction but fails one of the other two tests is *undecided*: it marks a change in the record that needs a close study before it can be read historically. By this rule the four Ur III change points and 1756 BCE are supported, 1792 BCE is undecided (one archive-year), and 529 BCE is undecided (it fails the correction and cannot be tested within museum). Table S9.2 gives every specification for 1756 BCE.
+We report a change point as *supported* when it passes the correction at 10,000 permutations and is not carried by a single archive or dossier. A change point that passes the correction but fails the second test is *undecided*: it marks a change in the record that needs a close study before it can be read historically. By this rule the four Ur III change points and 1756 BCE are supported, 1792 BCE is undecided (one archive-year), and 529 BCE is undecided (it fails the correction). Table S9.2 gives every specification for 1756 BCE.
 
 | subset | strata_by | dropped | n_before | n_after | strata | shift | excess | p |
 |---|---|---|---|---|---|---|---|---|
 | all tablets | site x type | 0 | 115 | 161 | 9 | 1.467 | 0.999 | 0.000 |
-| all tablets | site x type x museum | 0 | 72 | 101 | 10 | 1.131 | 0.612 | 0.001 |
 | without harvest reports | site x type | 12 | 103 | 161 | 9 | 1.275 | 0.800 | 0.000 |
-| without harvest reports | site x type x museum | 12 | 71 | 101 | 10 | 1.155 | 0.631 | 0.002 |
 | without registers | site x type | 3 | 112 | 161 | 9 | 1.481 | 1.010 | 0.000 |
-| without registers | site x type x museum | 3 | 71 | 101 | 10 | 1.119 | 0.598 | 0.001 |
 | without both dossiers | site x type | 15 | 100 | 161 | 9 | 1.275 | 0.797 | 0.000 |
-| without both dossiers | site x type x museum | 15 | 70 | 101 | 10 | 1.142 | 0.621 | 0.001 |
 | without dossiers and Samas-hazir label | site x type | 36 | 96 | 145 | 9 | 1.159 | 0.655 | 0.001 |
-| without dossiers and Samas-hazir label | site x type x museum | 36 | 55 | 83 | 8 | 1.104 | 0.519 | 0.007 |
 
 : **Table S9.2. The change point of 1756 BCE under every specification** (10,000 permutations). dropped, tablets removed: the harvest reports of Hammurabi 32 (TEBA 1 to 11 and parallels), the harvest registers and yield tables of Hammurabi 35 to 36, and all tablets labelled as the Šamaš-ḫazir archive. Script 125.
 
@@ -1074,7 +1041,7 @@ We reran the Ur III scan with the BDTNS province in place of the CDLI findspot f
 
 ## The 1756 BCE change point read against Archibab
 
-The scan compares tablets within strata of site and CDLI genre, and CDLI classes every tablet on both sides of 1756 BCE as administrative. Archibab records the kind of each document. Of the 122 tablets in the two strata that carry the change (Larsa, and administrative tablets without findspot), 94 were matched to Archibab, by the project's links and then by museum number [script 138; Archibab export of 9 November 2026]. Before the date 34 of the 49 matched tablets are accounts (compte récapitulatif, autres documents comptables, lists), after it 5 of 45; receipts, expenditures and deliveries rise from 7 to 24, loans from 4 to 8. The median height-to-width ratio is 1.63 for the accounts before the date and 1.01 to 1.18 for receipts and loans; within each kind it does not fall. Stratified by site and Archibab type, the two sides share only one stratum with at least three tablets on each side (loans at Larsa, 3 and 3), so the scan cannot be run on Archibab types [script 139]. Across all Archibab texts from Larsa or of unknown origin dated Hammurabi 27 to Samsu-iluna 3, photographed or not, receipts rise from 9% to 29% of the dated documents and the other accounting records fall from 19% to 1% (Table S9.3). Other blocks of tablets matter less [script 137]: without the harvest reports TEBA 1-11 the change is 0.81 SD (p = 0.0002; within museum 0.62); without the ten Berlin tablets (VS 18) it is larger; without thirteen unpublished Toronto tablets of Hammurabi 37 to 41 (ROM 910x209 series), which Archibab does not list, it remains across sites and types (0.89) but falls within museum to 0.26 SD (p = 0.057). The change point is therefore a change in the mix of records, not in the form of a kind of record.
+The scan compares tablets within strata of site and CDLI genre, and CDLI classes every tablet on both sides of 1756 BCE as administrative. Archibab records the kind of each document. Of the 122 tablets in the two strata that carry the change (Larsa, and administrative tablets without findspot), 94 were matched to Archibab, by the project's links and then by museum number [script 138; Archibab export of 9 November 2026]. Before the date 34 of the 49 matched tablets are accounts (compte récapitulatif, autres documents comptables, lists), after it 5 of 45; receipts, expenditures and deliveries rise from 7 to 24, loans from 4 to 8. The median height-to-width ratio is 1.63 for the accounts before the date and 1.01 to 1.18 for receipts and loans; within each kind it does not fall. Stratified by site and Archibab type, the two sides share only one stratum with at least three tablets on each side (loans at Larsa, 3 and 3), so the scan cannot be run on Archibab types [script 139]. Across all Archibab texts from Larsa or of unknown origin dated Hammurabi 27 to Samsu-iluna 3, photographed or not, receipts rise from 9% to 29% of the dated documents and the other accounting records fall from 19% to 1% (Table S9.3). Other blocks of tablets matter less [script 137]: without the harvest reports TEBA 1-11 the change is 0.81 SD (p = 0.0002); without the ten Berlin tablets (VS 18) it is larger; without thirteen unpublished Toronto tablets of Hammurabi 37 to 41 (ROM 910x209 series), which Archibab does not list, it remains (0.89 SD). The change point is therefore a change in the mix of records, not in the form of a kind of record.
 
 | type | after | before | share_before | share_after |
 |---|---|---|---|---|
@@ -1101,17 +1068,11 @@ The scan compares tablets within strata of site and CDLI genre, and CDLI classes
 | subset | strata_by | n_before | n_after | excess | p |
 |---|---|---|---|---|---|
 | all | site x type | 115.0 | 161.0 | 0.9995 | 0.0001 |
-| all | site x type x museum | 72.0 | 101.0 | 0.6116 | 0.0013 |
 | without TEBA 1-11 | site x type | 104.0 | 161.0 | 0.8053 | 0.0002 |
-| without TEBA 1-11 | site x type x museum | 72.0 | 101.0 | 0.6205 | 0.0013 |
 | without unpublished ROM | site x type | 106.0 | 148.0 | 0.8915 | 0.0002 |
-| without unpublished ROM | site x type x museum | 63.0 | 88.0 | 0.2591 | 0.0567 |
 | without VS 18 | site x type | 110.0 | 147.0 | 1.1243 | 0.0001 |
-| without VS 18 | site x type x museum | 69.0 | 97.0 | 0.674 | 0.0012 |
 | without all three | site x type | 90.0 | 134.0 | 0.7673 | 0.0005 |
-| without all three | site x type x museum | 60.0 | 84.0 | 0.2959 | 0.0462 |
 | OECT 15 only (Ashmolean) | site x type |  |  |  |  |
-| OECT 15 only (Ashmolean) | site x type x museum |  |  |  |  |
 
 : **Table S9.4. The 1756 BCE change without particular blocks of tablets.** Script 137.
 
@@ -1129,66 +1090,36 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 |---|---|---|---|---|---|---|
 | Urukagina | 100% / 100% | 0.23 (0.000) | site x CDLI genre | 439 / 362 | 2.0 | 0.71 (0.0005) |
 |  |  |  | site x record type | 432 / 345 | 6.0 | 0.38 (0.0005) |
-|  |  |  | site x CDLI genre x museum | 414 / 339 | 5.0 | 0.45 (0.0005) |
-|  |  |  | site x record type x museum | 399 / 276 | 13.0 | 0.22 (0.0105) |
 | Sulgi 21 | 90% / 94% | 0.25 (0.818) | site x CDLI genre | 15 / 163 | 1.0 | 0.30 (0.1649) |
 |  |  |  | site x record type | untestable |  |  |
-|  |  |  | site x CDLI genre x museum | untestable |  |  |
-|  |  |  | site x record type x museum | untestable |  |  |
 | Sulgi 39 | 94% / 94% | 0.29 (0.000) | site x CDLI genre | 1229 / 12038 | 6.0 | 0.74 (0.0005) |
 |  |  |  | site x record type | 1205 / 11527 | 32.0 | 0.64 (0.0005) |
-|  |  |  | site x CDLI genre x museum | 1123 / 9944 | 65.0 | 0.73 (0.0005) |
-|  |  |  | site x record type x museum | 871 / 5018 | 98.0 | 0.52 (0.0005) |
 | Ibbi-Suen 3 | 95% / 90% | 0.34 (0.000) | site x CDLI genre | 13273 / 615 | 9.0 | 0.13 (0.0150) |
 |  |  |  | site x record type | 6515 / 572 | 25.0 | 0.17 (0.0110) |
-|  |  |  | site x CDLI genre x museum | 4136 / 553 | 28.0 | 0.06 (0.1494) |
-|  |  |  | site x record type x museum | 2129 / 463 | 33.0 | 0.08 (0.1654) |
 | Hammurabi 1763 | 41% / 70% | 0.50 (0.034) | site x CDLI genre | 25 / 131 | 5.0 | 0.01 (0.4918) |
 |  |  |  | site x record type | untestable |  |  |
-|  |  |  | site x CDLI genre x museum | untestable |  |  |
-|  |  |  | site x record type x museum | untestable |  |  |
 | Samsu-iluna 1739 | 63% / 62% | 0.43 (0.000) | site x CDLI genre | 154 / 139 | 10.0 | 0.06 (0.3328) |
 |  |  |  | site x record type | 32 / 38 | 6.0 | -0.08 (0.6677) |
-|  |  |  | site x CDLI genre x museum | 92 / 72 | 13.0 | 0.12 (0.2264) |
-|  |  |  | site x record type x museum | untestable |  |  |
 | Sargon II > Sennacherib | 100% / 100% | 0.66 (0.000) | site x CDLI genre | 1037 / 190 | 2.0 | 0.58 (0.0005) |
 |  |  |  | site x record type | 1037 / 191 | 2.0 | 0.58 (0.0005) |
-|  |  |  | site x CDLI genre x museum | 1037 / 190 | 2.0 | 0.58 (0.0005) |
-|  |  |  | site x record type x museum | 1037 / 191 | 2.0 | 0.58 (0.0005) |
 | Esarhaddon 681 | 100% / 98% | 0.84 (0.000) | site x CDLI genre | 96 / 105 | 2.0 | 0.05 (0.3543) |
 |  |  |  | site x record type | 97 / 106 | 2.0 | 0.05 (0.3398) |
-|  |  |  | site x CDLI genre x museum | 96 / 104 | 2.0 | 0.03 (0.4028) |
-|  |  |  | site x record type x museum | 97 / 105 | 2.0 | 0.05 (0.3353) |
 | Larsa 1756 (scan) | 71% / 60% | 0.53 (0.000) | site x CDLI genre | 105 / 190 | 9.0 | 0.73 (0.0005) |
 |  |  |  | site x record type | 23 / 49 | 5.0 | 0.62 (0.0115) |
-|  |  |  | site x CDLI genre x museum | 68 / 71 | 10.0 | 0.33 (0.0330) |
-|  |  |  | site x record type x museum | untestable |  |  |
 | Nazi-Maruttaš 1307 | 60% / 56% | 0.63 (0.000) | site x CDLI genre | 54 / 64 | 1.0 | 0.84 (0.0005) |
 |  |  |  | site x record type | 21 / 24 | 3.0 | -0.04 (0.5467) |
-|  |  |  | site x CDLI genre x museum | 54 / 64 | 1.0 | 0.84 (0.0005) |
-|  |  |  | site x record type x museum | 21 / 24 | 3.0 | -0.02 (0.5252) |
 | Kadašman-Turgu 1281 | 56% / 36% | 0.59 (0.007) | site x CDLI genre | untestable |  |  |
 |  |  |  | site x record type | untestable |  |  |
-|  |  |  | site x CDLI genre x museum | untestable |  |  |
-|  |  |  | site x record type x museum | untestable |  |  |
 | Kadašman-Enlil II 1263 | 37% / 60% | 0.28 (0.719) | site x CDLI genre | untestable |  |  |
 |  |  |  | site x record type | untestable |  |  |
-|  |  |  | site x CDLI genre x museum | untestable |  |  |
-|  |  |  | site x record type x museum | untestable |  |  |
 | Kudur-Enlil 1254 | 55% / 60% | 0.18 (0.842) | site x CDLI genre | 27 / 88 | 2.0 | 0.01 (0.4868) |
 |  |  |  | site x record type | 20 / 57 | 4.0 | -0.08 (0.6457) |
-|  |  |  | site x CDLI genre x museum | 25 / 84 | 2.0 | 0.26 (0.1234) |
-|  |  |  | site x record type x museum | 17 / 51 | 3.0 | -0.05 (0.5717) |
 | Šagarakti-šuriaš 1245 | 59% / 74% | 0.57 (0.000) | site x CDLI genre | 69 / 76 | 2.0 | 0.42 (0.0110) |
 |  |  |  | site x record type | 32 / 46 | 5.0 | 0.20 (0.1694) |
-|  |  |  | site x CDLI genre x museum | 69 / 76 | 3.0 | 0.27 (0.0495) |
-|  |  |  | site x record type x museum | 31 / 43 | 5.0 | 0.30 (0.0910) |
 | Kaštiliaš IV 1232 | 65% / 82% | 0.26 (0.584) | site x CDLI genre | 72 / 22 | 1.0 | 0.00 (0.4953) |
 |  |  |  | site x record type | 40 / 17 | 4.0 | 1.05 (0.0005) |
-|  |  |  | site x CDLI genre x museum | 68 / 22 | 1.0 | -0.02 (0.5392) |
-|  |  |  | site x record type x museum | 40 / 17 | 4.0 | 1.04 (0.0005) |
 
-: **Table S9.5. Turning points tested within record types.** typed, share of the event's tablets with a record type; type mix TVD, total variation distance between the type mixes before and after (0, same mix; 1, no type in common), p from 2,000 permutations within sites; then the shape test on the typed tablets with strata of site and CDLI genre (as in the paper) or of site and record type, each with and without museum: excess of the VAE shift over its permutation median, p from 2,000 permutations. Larsa 1756 is the scan change point. Script 140.
+: **Table S9.5. Turning points tested within record types.** typed, share of the event's tablets with a record type; type mix TVD, total variation distance between the type mixes before and after (0, same mix; 1, no type in common), p from 2,000 permutations within sites; then the shape test on the typed tablets with strata of site and CDLI genre (as in the paper) or of site and record type: excess of the VAE shift over its permutation median, p from 2,000 permutations. Larsa 1756 is the scan change point. Script 140.
 
 
 
@@ -1276,28 +1207,28 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 
 **Scores.** The codebook (Appendix) defines twelve parameters in three dimensions, each scored 0 to 3 in half points, with the evidence each level requires. The scores rest on 915 quoted statements from 166 works, each with a page reference; S.G. reviewed every score and statement in three rounds (4, 8 and 9 November 2026), and the full statement table is SI Dataset S5. Table S10.1 gives the indices and the uniformity measures for the fourteen periods.
 
-| period | n | n_museums | MAD | MAD_in_museum | VAEd | VAEd_in_museum | A_polity_reach | B_institutional_economy | C_control_of_writing | mean_all |
+| period | n | n_site_genre | MAD | MAD_in_sitegenre | VAEd | VAEd_in_sitegenre | A_polity_reach | B_institutional_economy | C_control_of_writing | mean_all |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ED IIIa | 144 | 10 | 0.040 | 0.043 | 2.677 | 2.355 | 1.375 | 1.875 | 1.250 | 1.500 |
-| ED IIIb | 1208 | 27 | 0.050 | 0.096 | 2.171 | 1.675 | 1.750 | 2.500 | 1.250 | 1.833 |
-| Ebla | 411 | 1 | 0.121 | 0.121 | 4.564 | 4.564 | 2.000 | 2.000 | 1.625 | 1.875 |
-| Old Akkadian | 2532 | 52 | 0.159 | 0.173 | 3.147 | 2.447 | 2.500 | 2.250 | 2.125 | 2.292 |
-| Ur III | 26464 | 154 | 0.074 | 0.079 | 2.028 | 1.846 | 2.750 | 2.500 | 2.500 | 2.583 |
-| Early Old Babylonian | 641 | 27 | 0.146 | 0.145 | 2.462 | 2.172 | 1.250 | 1.875 | 1.875 | 1.667 |
-| Old Babylonian | 7337 | 89 | 0.205 | 0.186 | 2.607 | 2.417 | 2.375 | 1.750 | 2.250 | 2.125 |
-| Old Assyrian | 887 | 26 | 0.178 | 0.181 | 2.023 | 1.768 | 1.375 | 0.500 | 1.500 | 1.125 |
-| Middle Babylonian | 4557 | 23 | 0.243 | 0.235 | 3.280 | 3.175 | 2.250 | 2.000 | 1.875 | 2.042 |
-| Middle Assyrian | 337 | 11 | 0.193 | 0.193 | 3.402 | 3.497 | 2.500 | 2.125 | 2.625 | 2.417 |
-| Neo-Assyrian | 3719 | 14 | 0.250 | 0.250 | 3.749 | 3.726 | 3.000 | 1.875 | 2.875 | 2.583 |
-| Neo-Babylonian | 2241 | 42 | 0.126 | 0.133 | 3.227 | 2.726 | 2.750 | 2.250 | 2.625 | 2.542 |
-| Achaemenid | 771 | 26 | 0.107 | 0.127 | 3.366 | 2.824 | 2.875 | 2.250 | 2.375 | 2.500 |
-| Hellenistic | 171 | 13 | 0.064 | 0.056 | 2.308 | 2.457 | 2.625 | 2.000 | 2.375 | 2.333 |
+| ED IIIa | 144 | 11 | 0.040 | 0.041 | 2.677 | 2.366 | 1.375 | 1.875 | 1.250 | 1.500 |
+| ED IIIb | 1208 | 18 | 0.050 | 0.052 | 2.171 | 2.085 | 1.750 | 2.500 | 1.250 | 1.833 |
+| Ebla | 411 | 3 | 0.121 | 0.157 | 4.564 | 3.846 | 2.000 | 2.000 | 1.625 | 1.875 |
+| Old Akkadian | 2532 | 36 | 0.159 | 0.164 | 3.147 | 3.009 | 2.500 | 2.250 | 2.125 | 2.292 |
+| Ur III | 26464 | 51 | 0.074 | 0.076 | 2.028 | 1.969 | 2.750 | 2.500 | 2.500 | 2.583 |
+| Early Old Babylonian | 641 | 38 | 0.146 | 0.131 | 2.462 | 1.999 | 1.250 | 1.875 | 1.875 | 1.667 |
+| Old Babylonian | 7337 | 89 | 0.205 | 0.185 | 2.607 | 2.489 | 2.375 | 1.750 | 2.250 | 2.125 |
+| Old Assyrian | 887 | 8 | 0.178 | 0.176 | 2.023 | 1.911 | 1.375 | 0.500 | 1.500 | 1.125 |
+| Middle Babylonian | 4557 | 27 | 0.243 | 0.215 | 3.280 | 3.155 | 2.250 | 2.000 | 1.875 | 2.042 |
+| Middle Assyrian | 337 | 14 | 0.193 | 0.187 | 3.402 | 3.532 | 2.500 | 2.125 | 2.625 | 2.417 |
+| Neo-Assyrian | 3719 | 28 | 0.250 | 0.246 | 3.749 | 3.614 | 3.000 | 1.875 | 2.875 | 2.583 |
+| Neo-Babylonian | 2241 | 41 | 0.126 | 0.132 | 3.227 | 2.964 | 2.750 | 2.250 | 2.625 | 2.542 |
+| Achaemenid | 771 | 32 | 0.107 | 0.111 | 3.366 | 2.751 | 2.875 | 2.250 | 2.375 | 2.500 |
+| Hellenistic | 171 | 16 | 0.064 | 0.053 | 2.308 | 1.989 | 2.625 | 2.000 | 2.375 | 2.333 |
 
-: Table S10.1. Uniformity of archival tablets and polity indices by period. MAD = median absolute deviation of log height/width (pooled, and within museum); VAEd = median distance from the period median in the 12 VAE dimensions.
+: Table S10.1. Uniformity of archival tablets and polity indices by period. MAD = median absolute deviation of log height/width (pooled, and within site x genre groups); VAEd = median distance from the period median in the 12 VAE dimensions.
 
 
 
-**Tests.** Table S10.2 gives the Spearman correlations with permutation p-values and the range across 2,000 redraws of the score table; Table S10.3 the tablet-level regressions with museum fixed effects and wild cluster restricted bootstrap p-values [script 86]. With fourteen periods, a correlation must exceed about 0.54 in absolute value to reach p < 0.05; none does.
+**Tests.** Table S10.2 gives the Spearman correlations with permutation p-values and the range across 2,000 redraws of the score table; Table S10.3 the tablet-level regressions with site-and-genre fixed effects and wild cluster restricted bootstrap p-values [script 86]. With fourteen periods, a correlation must exceed about 0.54 in absolute value to reach p < 0.05; none does.
 
 | outcome | index | n_periods | rho | p_perm | rho_draws_median | rho_draws_lo | rho_draws_hi | share_draws_negative |
 |---|---|---|---|---|---|---|---|---|
@@ -1305,18 +1236,18 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 | MAD | B_institutional_economy | 14 | -0.430 | 0.124 | -0.353 | -0.678 | -0.038 | 0.987 |
 | MAD | C_control_of_writing | 14 | 0.382 | 0.179 | 0.447 | 0.239 | 0.636 | 0.000 |
 | MAD | mean_all | 14 | 0.174 | 0.553 | 0.223 | 0.070 | 0.379 | 0.004 |
-| MAD_in_museum | A_polity_reach | 14 | 0.139 | 0.632 | 0.226 | 0.033 | 0.406 | 0.010 |
-| MAD_in_museum | B_institutional_economy | 14 | -0.352 | 0.213 | -0.293 | -0.630 | 0.029 | 0.963 |
-| MAD_in_museum | C_control_of_writing | 14 | 0.349 | 0.219 | 0.418 | 0.201 | 0.613 | 0.000 |
-| MAD_in_museum | mean_all | 14 | 0.150 | 0.606 | 0.211 | 0.055 | 0.378 | 0.004 |
+| MAD_in_sitegenre | A_polity_reach | 14 | 0.199 | 0.493 | 0.288 | 0.104 | 0.455 | 0.000 |
+| MAD_in_sitegenre | B_institutional_economy | 14 | -0.372 | 0.188 | -0.316 | -0.631 | -0.002 | 0.976 |
+| MAD_in_sitegenre | C_control_of_writing | 14 | 0.389 | 0.170 | 0.440 | 0.239 | 0.622 | 0.000 |
+| MAD_in_sitegenre | mean_all | 14 | 0.205 | 0.482 | 0.256 | 0.101 | 0.413 | 0.002 |
 | VAEd | A_polity_reach | 14 | 0.366 | 0.198 | 0.405 | 0.248 | 0.552 | 0.000 |
 | VAEd | B_institutional_economy | 14 | 0.022 | 0.942 | 0.000 | -0.248 | 0.262 | 0.494 |
 | VAEd | C_control_of_writing | 14 | 0.362 | 0.202 | 0.352 | 0.164 | 0.517 | 0.001 |
 | VAEd | mean_all | 14 | 0.343 | 0.227 | 0.370 | 0.230 | 0.533 | 0.000 |
-| VAEd_in_museum | A_polity_reach | 14 | 0.474 | 0.088 | 0.513 | 0.373 | 0.653 | 0.000 |
-| VAEd_in_museum | B_institutional_economy | 14 | -0.029 | 0.923 | -0.046 | -0.292 | 0.221 | 0.638 |
-| VAEd_in_museum | C_control_of_writing | 14 | 0.492 | 0.073 | 0.437 | 0.265 | 0.577 | 0.000 |
-| VAEd_in_museum | mean_all | 14 | 0.442 | 0.114 | 0.453 | 0.326 | 0.599 | 0.000 |
+| VAEd_in_sitegenre | A_polity_reach | 14 | 0.302 | 0.290 | 0.345 | 0.184 | 0.503 | 0.000 |
+| VAEd_in_sitegenre | B_institutional_economy | 14 | 0.067 | 0.822 | 0.069 | -0.210 | 0.328 | 0.305 |
+| VAEd_in_sitegenre | C_control_of_writing | 14 | 0.298 | 0.298 | 0.325 | 0.130 | 0.490 | 0.001 |
+| VAEd_in_sitegenre | mean_all | 14 | 0.299 | 0.298 | 0.345 | 0.197 | 0.507 | 0.000 |
 
 : Table S10.2. Spearman correlation of uniformity with each index (14 periods), permutation p (50,000), and the median and 2.5-97.5% range across 2,000 redraws of the score table.
 
@@ -1324,16 +1255,16 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 
 | outcome | index | b_per_sd | se_cluster | t | p_wcr | mean_outcome | n_tablets |
 |---|---|---|---|---|---|---|---|
-| dev_period | A_polity_reach | -0.008 | 0.009 | -0.863 | 0.467 | 0.192 | 51420 |
-| dev_period | B_institutional_economy | -0.023 | 0.010 | -2.336 | 0.201 | 0.192 | 51420 |
-| dev_period | C_control_of_writing | -0.006 | 0.010 | -0.555 | 0.615 | 0.192 | 51420 |
-| dev_period | mean_all | -0.014 | 0.010 | -1.449 | 0.323 | 0.192 | 51420 |
-| dev_pm | A_polity_reach | -0.006 | 0.009 | -0.679 | 0.559 | 0.186 | 51420 |
-| dev_pm | B_institutional_economy | -0.020 | 0.009 | -2.159 | 0.248 | 0.186 | 51420 |
-| dev_pm | C_control_of_writing | -0.005 | 0.010 | -0.477 | 0.666 | 0.186 | 51420 |
-| dev_pm | mean_all | -0.012 | 0.009 | -1.272 | 0.348 | 0.186 | 51420 |
+| dev_period | A_polity_reach | 0.003 | 0.009 | 0.290 | 0.776 | 0.192 | 51420 |
+| dev_period | B_institutional_economy | -0.016 | 0.007 | -2.183 | 0.208 | 0.192 | 51420 |
+| dev_period | C_control_of_writing | 0.004 | 0.010 | 0.352 | 0.727 | 0.192 | 51420 |
+| dev_period | mean_all | -0.003 | 0.011 | -0.294 | 0.822 | 0.192 | 51420 |
+| dev_pm | A_polity_reach | 0.002 | 0.008 | 0.302 | 0.760 | 0.185 | 51420 |
+| dev_pm | B_institutional_economy | -0.016 | 0.006 | -2.443 | 0.120 | 0.185 | 51420 |
+| dev_pm | C_control_of_writing | 0.003 | 0.009 | 0.346 | 0.733 | 0.185 | 51420 |
+| dev_pm | mean_all | -0.003 | 0.010 | -0.321 | 0.800 | 0.185 | 51420 |
 
-: Table S10.3. Tablet-level regressions of deviation from the period median (dev_period) and from the period-by-museum median (dev_pm) on each index, museum fixed effects; p from the wild cluster restricted bootstrap (14 clusters).
+: Table S10.3. Tablet-level regressions of deviation from the period median (dev_period) and from the period-by-site-and-genre median (dev_pm) on each index, site-and-genre fixed effects; p from the wild cluster restricted bootstrap (14 clusters).
 
 
 
@@ -1343,7 +1274,7 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 
 **Labels.** Archive labels come from Archibab (Old Babylonian), NaBuCCo and Prosobab (Neo-Babylonian and Achaemenid), the Oracc catalogues (Pedersén's Middle Assyrian archives at Assur; Neo-Assyrian findspot archives), the BDTNS provinces (Ur III) and the CDLI archive field; "Miscellaneous" and unknown archives were dropped [script 99b]. The type of document is the finest label available: Oracc subgenre or genre, NaBuCCo type, Archibab type or BDTNS type, otherwise the CDLI genre.
 
-**Across archives.** Table S11.1 gives, for each period with at least two archives of 30 tablets, how often a tablet's archive is predicted from its shape (leave-one-out nearest median) against permuted labels; Table S11.2 the Mantel tests comparing distances between archive medians with distances in document-type, genre, museum and site mix and in median date.
+**Across archives.** Table S11.1 gives, for each period with at least two archives of 30 tablets, how often a tablet's archive is predicted from its shape (leave-one-out nearest median) against permuted labels; Table S11.2 the Mantel tests comparing distances between archive medians with distances in document-type, genre and site mix and in median date.
 
 | period | archives | n | loo_accuracy | majority_baseline | perm_mean | p |
 |---|---|---|---|---|---|---|
@@ -1362,11 +1293,9 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 |---|---|---|---|---|
 | Middle Assyrian | 10 | text-type mix | 0.515 | 0.003 |
 | Middle Assyrian | 10 | genre mix | 0.003 | 0.483 |
-| Middle Assyrian | 10 | museum mix | 0.307 | 0.093 |
 | Middle Assyrian | 10 | site mix | 0.114 | 0.314 |
 | Ur III | 6 | text-type mix | 0.321 | 0.135 |
 | Ur III | 6 | genre mix | 0.275 | 0.177 |
-| Ur III | 6 | museum mix | 0.661 | 0.009 |
 | Ur III | 6 | site mix | 0.433 | 0.068 |
 | Ur III | 6 | median date | 0.467 | 0.043 |
 
@@ -1379,116 +1308,112 @@ The 1756 BCE case shows that a change measured within CDLI's genres can be a cha
 | period | archive | n | k | silhouette | variable | levels | nmi | nmi_null | q |
 |---|---|---|---|---|---|---|---|---|---|
 | Achaemenid | Murašû | 364 | 2 | 0.518 | damage | 3 | 0.095 | 0.004 | 0.004 |
-| Achaemenid | Murašû | 364 | 2 | 0.518 | decade | 10 | 0.020 | 0.012 | 0.175 |
 | Achaemenid | Murašû | 364 | 2 | 0.518 | genre | 3 | 0.191 | 0.011 | 0.004 |
-| Achaemenid | Murašû | 364 | 2 | 0.518 | reign | 3 | 0.006 | 0.006 | 0.524 |
-| Achaemenid | Murašû | 364 | 2 | 0.518 | site | 2 | 0.001 | 0.005 | 1.000 |
 | Achaemenid | Murašû | 364 | 2 | 0.518 | text type | 4 | 0.177 | 0.012 | 0.004 |
-| Middle Assyrian | Aššur-kašid archive | 65 | 2 | 0.330 | damage | 3 | 0.007 | 0.023 | 0.876 |
-| Middle Assyrian | Aššur-kašid archive | 65 | 2 | 0.330 | genre | 2 | 0.021 | 0.027 | 1.000 |
-| Middle Assyrian | Aššur-kašid archive | 65 | 2 | 0.330 | text type | 21 | 0.125 | 0.107 | 0.367 |
-| Middle Assyrian | M 04 Archive | 240 | 4 | 0.195 | damage | 3 | 0.042 | 0.013 | 0.010 |
-| Middle Assyrian | M 04 Archive | 240 | 4 | 0.195 | genre | 3 | 0.044 | 0.014 | 0.021 |
-| Middle Assyrian | M 04 Archive | 240 | 4 | 0.195 | museum | 2 | 0.006 | 0.008 | 1.000 |
 | Middle Assyrian | M 04 Archive | 240 | 4 | 0.195 | text type | 22 | 0.157 | 0.071 | 0.004 |
-| Middle Assyrian | M 06 Archive | 51 | 2 | 0.439 | damage | 3 | 0.104 | 0.034 | 0.215 |
-| Middle Assyrian | M 06 Archive | 51 | 2 | 0.439 | text type | 3 | 0.205 | 0.048 | 0.175 |
-| Middle Assyrian | M 07 Archive | 56 | 4 | 0.204 | damage | 3 | 0.094 | 0.060 | 0.215 |
-| Middle Assyrian | M 07 Archive | 56 | 4 | 0.204 | genre | 4 | 0.068 | 0.083 | 0.752 |
-| Middle Assyrian | M 07 Archive | 56 | 4 | 0.204 | text type | 18 | 0.276 | 0.217 | 0.089 |
-| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | damage | 3 | 0.044 | 0.014 | 0.114 |
-| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | genre | 3 | 0.060 | 0.032 | 0.495 |
-| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | museum | 2 | 0.008 | 0.018 | 1.000 |
-| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | site | 2 | 0.008 | 0.017 | 1.000 |
-| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | text type | 26 | 0.089 | 0.086 | 0.560 |
-| Middle Assyrian | M 10 Archive | 75 | 3 | 0.316 | damage | 3 | 0.058 | 0.033 | 0.228 |
-| Middle Assyrian | M 10 Archive | 75 | 3 | 0.316 | genre | 2 | 0.013 | 0.025 | 1.000 |
-| Middle Assyrian | M 10 Archive | 75 | 3 | 0.316 | text type | 25 | 0.234 | 0.180 | 0.045 |
-| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | damage | 3 | 0.094 | 0.030 | 0.114 |
-| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | genre | 3 | 0.036 | 0.058 | 0.868 |
-| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | museum | 4 | 0.043 | 0.072 | 0.916 |
-| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | site | 2 | 0.015 | 0.031 | 1.000 |
-| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | text type | 14 | 0.119 | 0.117 | 0.566 |
-| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | damage | 3 | 0.004 | 0.015 | 0.945 |
-| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | decade | 2 | 0.046 | 0.009 | 0.089 |
-| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | genre | 3 | 0.014 | 0.034 | 1.000 |
-| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | museum | 2 | 0.000 | 0.018 | 1.000 |
-| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | reign | 2 | 0.046 | 0.009 | 0.094 |
-| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | text type | 2 | 0.008 | 0.019 | 1.000 |
-| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | damage | 3 | 0.039 | 0.030 | 0.420 |
-| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | genre | 5 | 0.097 | 0.060 | 0.258 |
-| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | museum | 2 | 0.014 | 0.034 | 1.000 |
-| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | text type | 4 | 0.109 | 0.051 | 0.196 |
-| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | damage | 3 | 0.073 | 0.034 | 0.266 |
-| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | decade | 13 | 0.089 | 0.057 | 0.165 |
-| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | genre | 3 | 0.259 | 0.045 | 0.041 |
-| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | reign | 6 | 0.068 | 0.047 | 0.309 |
-| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | site | 2 | 0.125 | 0.028 | 0.218 |
-| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | text type | 3 | 0.259 | 0.046 | 0.035 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | damage | 3 | 0.021 | 0.003 | 0.016 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | decade | 13 | 0.014 | 0.019 | 0.864 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | genre | 8 | 0.045 | 0.012 | 0.004 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | museum | 11 | 0.041 | 0.013 | 0.004 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | reign | 10 | 0.013 | 0.017 | 0.864 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | site | 9 | 0.018 | 0.017 | 0.524 |
-| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | text type | 17 | 0.055 | 0.023 | 0.007 |
-| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | damage | 3 | 0.038 | 0.028 | 0.370 |
-| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | decade | 13 | 0.185 | 0.148 | 0.182 |
-| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | genre | 3 | 0.193 | 0.034 | 0.004 |
-| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | museum | 3 | 0.084 | 0.053 | 0.215 |
-| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | reign | 6 | 0.142 | 0.097 | 0.123 |
-| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | text type | 15 | 0.372 | 0.140 | 0.004 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | damage | 3 | 0.001 | 0.008 | 0.986 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | decade | 5 | 0.164 | 0.020 | 0.004 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | genre | 7 | 0.113 | 0.020 | 0.004 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | museum | 6 | 0.130 | 0.018 | 0.004 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | reign | 2 | 0.031 | 0.012 | 0.383 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | site | 3 | 0.057 | 0.013 | 0.039 |
-| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | text type | 16 | 0.184 | 0.042 | 0.004 |
-| Ur III | Shulgi-simti | 118 | 4 | 0.151 | damage | 3 | 0.052 | 0.025 | 0.089 |
-| Ur III | Shulgi-simti | 118 | 4 | 0.151 | decade | 4 | 0.046 | 0.035 | 0.346 |
-| Ur III | Shulgi-simti | 118 | 4 | 0.151 | text type | 7 | 0.053 | 0.058 | 0.734 |
 | Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | damage | 3 | 0.028 | 0.001 | 0.004 |
-| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | decade | 9 | 0.010 | 0.004 | 0.033 |
-| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | genre | 3 | 0.002 | 0.002 | 0.566 |
-| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | museum | 31 | 0.019 | 0.008 | 0.004 |
-| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | reign | 5 | 0.003 | 0.002 | 0.251 |
-| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | text type | 11 | 0.043 | 0.002 | 0.004 |
-| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | damage | 3 | 0.029 | 0.006 | 0.021 |
-| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | decade | 5 | 0.012 | 0.018 | 0.853 |
-| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | genre | 4 | 0.027 | 0.021 | 0.420 |
-| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | museum | 18 | 0.080 | 0.058 | 0.178 |
-| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | reign | 4 | 0.001 | 0.013 | 1.000 |
-| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | text type | 10 | 0.031 | 0.034 | 0.706 |
-| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | damage | 3 | 0.009 | 0.001 | 0.004 |
-| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | decade | 7 | 0.012 | 0.002 | 0.004 |
-| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | genre | 4 | 0.005 | 0.003 | 0.089 |
-| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | museum | 44 | 0.220 | 0.009 | 0.004 |
-| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | reign | 4 | 0.014 | 0.001 | 0.004 |
+| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | text type | 16 | 0.184 | 0.042 | 0.004 |
+| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | decade | 5 | 0.164 | 0.020 | 0.004 |
+| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | genre | 8 | 0.045 | 0.012 | 0.004 |
+| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | genre | 3 | 0.193 | 0.034 | 0.004 |
+| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | genre | 7 | 0.113 | 0.020 | 0.004 |
+| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | text type | 15 | 0.372 | 0.140 | 0.004 |
 | Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | text type | 10 | 0.029 | 0.002 | 0.004 |
 | Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | damage | 3 | 0.004 | 0.000 | 0.004 |
-| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | decade | 7 | 0.001 | 0.001 | 0.706 |
-| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | genre | 5 | 0.001 | 0.003 | 0.960 |
-| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | museum | 52 | 0.027 | 0.006 | 0.004 |
-| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | reign | 5 | 0.001 | 0.001 | 0.494 |
+| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | decade | 7 | 0.012 | 0.002 | 0.004 |
+| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | reign | 4 | 0.014 | 0.001 | 0.004 |
+| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | text type | 11 | 0.043 | 0.002 | 0.004 |
 | Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | text type | 10 | 0.018 | 0.002 | 0.004 |
-| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | damage | 3 | 0.002 | 0.001 | 0.283 |
 | Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | decade | 7 | 0.027 | 0.004 | 0.004 |
-| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | genre | 6 | 0.008 | 0.006 | 0.369 |
-| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | museum | 27 | 0.024 | 0.010 | 0.004 |
+| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | damage | 3 | 0.009 | 0.001 | 0.004 |
 | Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | reign | 4 | 0.016 | 0.002 | 0.004 |
-| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | site | 6 | 0.008 | 0.003 | 0.016 |
 | Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | text type | 11 | 0.053 | 0.003 | 0.004 |
+| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | text type | 17 | 0.055 | 0.023 | 0.008 |
+| Middle Assyrian | M 04 Archive | 240 | 4 | 0.195 | damage | 3 | 0.042 | 0.013 | 0.011 |
+| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | site | 6 | 0.008 | 0.003 | 0.018 |
+| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | damage | 3 | 0.021 | 0.003 | 0.018 |
+| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | damage | 3 | 0.029 | 0.006 | 0.023 |
+| Middle Assyrian | M 04 Archive | 240 | 4 | 0.195 | genre | 3 | 0.044 | 0.014 | 0.023 |
+| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | decade | 9 | 0.010 | 0.004 | 0.035 |
+| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | text type | 3 | 0.259 | 0.046 | 0.036 |
+| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | site | 3 | 0.057 | 0.013 | 0.041 |
+| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | genre | 3 | 0.259 | 0.045 | 0.043 |
+| Middle Assyrian | M 10 Archive | 75 | 3 | 0.316 | text type | 25 | 0.234 | 0.180 | 0.047 |
+| Middle Assyrian | M 07 Archive | 56 | 4 | 0.204 | text type | 18 | 0.276 | 0.217 | 0.090 |
+| Ur III | Ur III Puzriš-Dagan provincial archive | 3153 | 3 | 0.283 | genre | 4 | 0.005 | 0.003 | 0.090 |
+| Ur III | Shulgi-simti | 118 | 4 | 0.151 | damage | 3 | 0.052 | 0.025 | 0.090 |
+| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | decade | 2 | 0.046 | 0.009 | 0.090 |
+| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | reign | 2 | 0.046 | 0.009 | 0.095 |
+| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | damage | 3 | 0.094 | 0.030 | 0.115 |
+| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | damage | 3 | 0.044 | 0.014 | 0.115 |
+| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | reign | 6 | 0.142 | 0.097 | 0.123 |
+| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | decade | 13 | 0.089 | 0.057 | 0.165 |
+| Middle Assyrian | M 06 Archive | 51 | 2 | 0.439 | text type | 3 | 0.205 | 0.048 | 0.174 |
+| Achaemenid | Murašû | 364 | 2 | 0.518 | decade | 10 | 0.020 | 0.012 | 0.174 |
+| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | decade | 13 | 0.185 | 0.148 | 0.184 |
+| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | text type | 4 | 0.109 | 0.051 | 0.197 |
+| Middle Assyrian | M 06 Archive | 51 | 2 | 0.439 | damage | 3 | 0.104 | 0.034 | 0.217 |
+| Middle Assyrian | M 07 Archive | 56 | 4 | 0.204 | damage | 3 | 0.094 | 0.060 | 0.217 |
+| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | site | 2 | 0.125 | 0.028 | 0.222 |
+| Middle Assyrian | M 10 Archive | 75 | 3 | 0.316 | damage | 3 | 0.058 | 0.033 | 0.231 |
+| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | reign | 5 | 0.003 | 0.002 | 0.253 |
+| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | genre | 5 | 0.097 | 0.060 | 0.260 |
+| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | damage | 3 | 0.073 | 0.034 | 0.267 |
+| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | damage | 3 | 0.002 | 0.001 | 0.284 |
+| Neo-Babylonian | Ea-ilūtu-bāni, Ilī-bāni, Nanāhu | 56 | 2 | 0.513 | reign | 6 | 0.068 | 0.047 | 0.309 |
+| Ur III | Shulgi-simti | 118 | 4 | 0.151 | decade | 4 | 0.046 | 0.035 | 0.345 |
+| Middle Assyrian | Aššur-kašid archive | 65 | 2 | 0.330 | text type | 21 | 0.125 | 0.107 | 0.366 |
+| Ur III | Ur III unprovenanced provincial archive | 1390 | 2 | 0.367 | genre | 6 | 0.008 | 0.006 | 0.367 |
+| Old Babylonian | Babylone/Merkes/A2 | 70 | 3 | 0.307 | damage | 3 | 0.038 | 0.028 | 0.367 |
+| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | reign | 2 | 0.031 | 0.012 | 0.378 |
+| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | genre | 4 | 0.027 | 0.021 | 0.414 |
+| Neo-Assyrian | 012 - Governor’s Palace | 50 | 2 | 0.345 | damage | 3 | 0.039 | 0.030 | 0.414 |
+| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | reign | 5 | 0.001 | 0.001 | 0.486 |
+| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | genre | 3 | 0.060 | 0.032 | 0.486 |
+| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | site | 9 | 0.018 | 0.017 | 0.513 |
+| Achaemenid | Murašû | 364 | 2 | 0.518 | reign | 3 | 0.006 | 0.006 | 0.513 |
+| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | text type | 26 | 0.089 | 0.086 | 0.547 |
+| Ur III | Ur III Girsu provincial archive | 1819 | 2 | 0.330 | genre | 3 | 0.002 | 0.002 | 0.551 |
+| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | text type | 14 | 0.119 | 0.117 | 0.551 |
+| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | decade | 7 | 0.001 | 0.001 | 0.686 |
+| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | text type | 10 | 0.031 | 0.034 | 0.686 |
+| Ur III | Shulgi-simti | 118 | 4 | 0.151 | text type | 7 | 0.053 | 0.058 | 0.712 |
+| Middle Assyrian | M 07 Archive | 56 | 4 | 0.204 | genre | 4 | 0.068 | 0.083 | 0.728 |
+| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | decade | 5 | 0.012 | 0.018 | 0.825 |
+| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | decade | 13 | 0.014 | 0.019 | 0.833 |
+| Neo-Babylonian | Eanna temple | 396 | 2 | 0.460 | reign | 10 | 0.013 | 0.017 | 0.833 |
+| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | genre | 3 | 0.036 | 0.058 | 0.836 |
+| Middle Assyrian | Aššur-kašid archive | 65 | 2 | 0.330 | damage | 3 | 0.007 | 0.023 | 0.843 |
+| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | damage | 3 | 0.004 | 0.015 | 0.919 |
+| Ur III | Ur III Umma provincial archive | 2959 | 2 | 0.345 | genre | 5 | 0.001 | 0.003 | 0.931 |
+| Old Babylonian | Larsa/?/Hammu-rabi/Šamaš-hazir | 154 | 2 | 0.292 | damage | 3 | 0.001 | 0.008 | 0.956 |
+| Ur III | Ur III Nippur provincial archive | 209 | 2 | 0.341 | reign | 4 | 0.001 | 0.013 | 1.000 |
+| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | text type | 2 | 0.008 | 0.019 | 1.000 |
+| Achaemenid | Murašû | 364 | 2 | 0.518 | site | 2 | 0.001 | 0.005 | 1.000 |
+| Middle Assyrian | M 09 Archive | 102 | 2 | 0.362 | site | 2 | 0.008 | 0.017 | 1.000 |
+| Middle Assyrian | M 10 Archive | 75 | 3 | 0.316 | genre | 2 | 0.013 | 0.025 | 1.000 |
+| Neo-Assyrian | 006 - Northwest Palace, Room ZT 4 | 97 | 2 | 0.321 | genre | 3 | 0.014 | 0.034 | 1.000 |
+| Middle Assyrian | M 11 Archive | 50 | 2 | 0.300 | site | 2 | 0.015 | 0.031 | 1.000 |
+| Middle Assyrian | Aššur-kašid archive | 65 | 2 | 0.330 | genre | 2 | 0.021 | 0.027 | 1.000 |
 
 : Table S11.3. Within archives: normalised mutual information between shape groups (k-means) and each field, its permutation mean, and BH q.
 
 
 
+**Museums as collection history.** Tablets reached their museums in lots: excavation shares, purchases from dealers, the registration of a season's finds. A museum therefore holds parts of archives, and tablets of one lot share their origin. We tested whether the museum differences in shape lie in the tablets or in how they were photographed [script 141]. The statistic is the share of shape variance that museum (or lot) explains inside cells of the same period, site and genre, minus the share that permuting museums inside the cells gives (excess R², 300 permutations).
+
+- *Hand measurements.* For the 8,550 Ur III administrative tablets with catalogue dimensions, which do not depend on the photographs, museums differ in height-to-width (excess 0.05) and in size (0.10). The museum deviations from the site median in catalogue and photographed height-to-width agree (r = 0.77); their spread is 0.040 log units in the catalogue and 0.017 in the difference between photograph and catalogue.
+- *Lots inside one collection.* Inside one museum, tablets of the same site and year from different inventory blocks differ in shape: at the Hermitage as much as whole museums do at Umma (excess 0.19 against 0.21), with no difference in how the blocks were photographed (0.03). Among the British Museum's tablets from Nineveh, the registration groups (Kuyunjik, Smith, Rassam, Daily Telegraph and dated lots) differ inside each genre (0.055), as much as museums differ for Old Babylonian Nippur (0.053).
+- *Resolution.* Pixels per millimetre differ between museums (0.15) but do not move the VAE features (mean r² 0.01 inside one museum, site and year).
+- *Documentation.* How many faces were photographed, how much of the frame the tablet fills and shadows that fall into the mask also differ between museums. Adjusting the VAE features for these three properties lowers the museum signal by 14% (Ur III), 34% (Old Babylonian) and 42% (Neo-Babylonian), and leaves the ten turning-point results as they are: the same events change (Urukagina, Šulgi 39, Sargon II to Sennacherib) and the same do not (scripts 100 and 141, SH_IMAGING=1).
+
+The museum signal in the silhouettes is thus mostly the history of the collections. Its photographic part is largest for the British Museum, whose masks hold fewer views and more shadow holes; this is what the period classifiers learned for Nineveh (S3). The museum is therefore not used as a stratum or a control in this study.
+
 # S12. Results withdrawn or revised during the study
 
 Distant viewing produces patterns quickly, and several did not survive closer checks. We list them so that readers can judge the protocol.
 
-- *Literary tablets.* An apparent difference in the form of literary tablets across periods followed the holding museum and was withdrawn (S3).
+- *Literary tablets.* An apparent resemblance between Old Babylonian literary tablets from Ur and the Nineveh library came from the British Museum's photographs, learned by the classifiers, and was withdrawn (S3).
 - *"Breakage inflates dispersion."* This came from filtering to complete tablets; with damage as a control, the ranking of periods by uniformity is unchanged (S2).
 - *Neo-Babylonian as the most varied period.* This came from wrong dimensions in one museum's catalogue entries (S5.1).
 - *Change points at 1792, 713 and 676 BCE.* These came from tablets dated only to a reign being placed at the accession year (S7). After correction, the 1792 BCE Old Babylonian and the 713 and 676 BCE Neo-Assyrian change points disappear, and the scan finds no change points outside Ur III (S9).
@@ -1508,27 +1433,16 @@ Distant viewing produces patterns quickly, and several did not survive closer ch
 | event | control | n_before | n_after | strata | shift | excess | q |
 |---|---|---|---|---|---|---|---|
 | Urukagina | site x type, damage | 411.0 | 351.0 | 2.0 | 1.43 | 1.118 | 0.001 |
-| Urukagina | site x type x museum, damage | 387.0 | 329.0 | 5.0 | 1.363 | 1.046 | 0.001 |
 | Sulgi 21 | site x type, damage |  |  |  |  |  |  |
-| Sulgi 21 | site x type x museum, damage |  |  |  |  |  |  |
 | Sulgi 39 | site x type, damage | 969.0 | 8967.0 | 6.0 | 0.719 | 0.58 | 0.001 |
-| Sulgi 39 | site x type x museum, damage | 888.0 | 7361.0 | 60.0 | 0.749 | 0.596 | 0.001 |
 | Ibbi-Suen 3 | site x type, damage | 10482.0 | 538.0 | 8.0 | 0.606 | 0.387 | 0.001 |
-| Ibbi-Suen 3 | site x type x museum, damage | 3420.0 | 477.0 | 22.0 | 0.599 | 0.349 | 0.001 |
 | Hammurabi 1763 | site x type, damage | 19.0 | 47.0 | 3.0 | 1.279 | 0.278 | 0.141 |
-| Hammurabi 1763 | site x type x museum, damage | 15.0 | 41.0 | 3.0 | 1.447 | 0.415 | 0.068 |
 | Samsu-iluna 1739 | site x type, damage | 123.0 | 115.0 | 8.0 | 0.911 | 0.473 | 0.001 |
-| Samsu-iluna 1739 | site x type x museum, damage | 80.0 | 57.0 | 7.0 | 0.87 | 0.303 | 0.048 |
 | Sargon II > Sennacherib | site x type, damage | 1005.0 | 188.0 | 2.0 | 2.342 | 1.871 | 0.001 |
-| Sargon II > Sennacherib | site x type x museum, damage | 1005.0 | 188.0 | 2.0 | 2.342 | 1.873 | 0.001 |
 | Esarhaddon 681 | site x type, damage | 94.0 | 105.0 | 2.0 | 0.709 | 0.093 | 0.27 |
-| Esarhaddon 681 | site x type x museum, damage | 94.0 | 104.0 | 2.0 | 0.731 | 0.114 | 0.259 |
 | Cyrus 539 | site x type, damage |  |  |  |  |  |  |
-| Cyrus 539 | site x type x museum, damage |  |  |  |  |  |  |
 | Darius I 521 | site x type, damage |  |  |  |  |  |  |
-| Darius I 521 | site x type x museum, damage |  |  |  |  |  |  |
 | Larsa 1756 (scan) | site x type, damage | 28.0 | 138.0 | 6.0 | 0.935 | 0.224 | 0.142 |
-| Larsa 1756 (scan) | site x type x museum, damage | 18.0 | 82.0 | 4.0 | 0.723 | -0.215 | 0.841 |
 
 : **Table S13.1. Sign-use profile before and after each event.** Same windows, strata and permutations as the shape protocol (S8), with the 12 principal components of the reading profile in place of the VAE numbers; Larsa 1756 is the scan change point, not an event. Cyrus and Darius I: too few transliterated tablets. Scripts 134, 100.
 

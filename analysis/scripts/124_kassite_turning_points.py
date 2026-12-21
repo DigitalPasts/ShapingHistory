@@ -45,7 +45,8 @@ E, F, C = [], [], []
 for name, short, typ, yr in EV:
     fb, fa = win(yr); b = d[fb(d)].assign(post=0); a = d[fa(d)].assign(post=1); h = pd.concat([b, a])
     C.append(h.groupby(['site', 'genre', 'post']).size().rename('n').reset_index().assign(event=short))
-    for keys, label in [(['site', 'genre'], 'site x type, damage'), (['site', 'genre', 'museum'], 'site x type x museum, damage')]:
+    CTRL = [(['site', 'genre'], 'site x type, damage')] + ([(['site', 'genre', 'museum'], 'site x type x museum, damage')] if os.environ.get('SH_MUSEUM') else [])
+    for keys, label in CTRL:  # museum run only with SH_MUSEUM=1 (museum layer removed 21 Dec 2026)
         ev, ft = (None, None) if min(len(b), len(a)) < 15 else run(h, keys, label)
         if ev is None:
             E.append(dict(event=short, name=name, type=typ, year=yr, control=label, n_before=len(b), n_after=len(a), note='too few tablets')); continue

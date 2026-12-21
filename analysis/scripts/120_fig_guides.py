@@ -39,21 +39,17 @@ fig, axs = plt.subplots(1, 2, figsize=(7.0, 3.3), sharey=True, gridspec_kw=dict(
 rows = {}
 for ax, suf, title in zip(axs, ['', '_dinov2'], ['VAE shape features', 'DINOv2 features (no period labels)']):
     P = pd.read_csv(f'{T}/tp_power{suf}.csv'); E = pd.read_csv(f'{T}/tp_protocol_events{suf}.csv')
-    E1 = E[E.control.eq('site x type, damage')].set_index('event'); Em = E[E.control.str.contains('museum')].set_index('event')
+    E1 = E[E.control.eq('site x type, damage')].set_index('event')   # museum layer removed (21 Dec 2026)
     for i, r in enumerate(P.itertuples()):
         y = len(P) - 1 - i; t = E1.loc[r.event, 'type']; c = TYPE_COL[t]
         ax.barh(y, r.null_95, height=0.55, color='#e6e6e6', edgecolor='none', zorder=1)
         q = E1.loc[r.event, 'q_vae_shift']; sig = q < 0.05
-        qm = Em.loc[r.event, 'q_vae_shift'] if r.event in Em.index else np.nan
         ax.scatter(r.observed, y, s=36, color=c if sig else 'white', edgecolor=c, linewidth=1.3, zorder=3,
                    marker='o')
-        if not np.isnan(qm) and qm < 0.05:
-            ax.text(min(r.observed, 1.9) + 0.07, y, 'm', va='center', fontsize=6.5)
         key = 'vae' if suf == '' else 'dino'
         d = rows.setdefault(r.event, dict(event=LABEL[r.event], type=t, year=int(E1.loc[r.event, 'year']),
                                          n_before=int(r.n_before), n_after=int(r.n_after)))
         d[f'{key}_excess'] = round(E1.loc[r.event, 'vae_shift_excess'], 2); d[f'{key}_q'] = round(q, 3)
-        d[f'{key}_museum_q'] = None if np.isnan(qm) else round(qm, 3)
         d[f'{key}_power_at_Puzris-Dagan'] = r.power_at_Sulgi39_excess
     ax.set_xlim(0, 2.0); ax.set_xticks([0, 0.5, 1.0, 1.5]); ax.set_title(title, loc='left')
     ax.set_xlabel('change in tablet form (robust SD units)')
@@ -133,7 +129,7 @@ def nice(a):
     if a.startswith('M ') and a.endswith('Archive'): return 'Assur ' + a.replace(' Archive', '').replace('M 0', 'M ')
     return a
 A['label'] = A.archive.map(nice) + ' (' + A.period.map(PER) + ')'
-cols = ['text type', 'genre', 'museum', 'site', 'reign', 'decade', 'damage']
+cols = ['text type', 'genre', 'site', 'reign', 'decade', 'damage']
 M = A.pivot_table(index='label', columns='variable', values='nmi').reindex(columns=cols)
 Q = A.pivot_table(index='label', columns='variable', values='q').reindex(columns=cols)
 order = M['text type'].fillna(0).sort_values(ascending=True).index; M = M.loc[order]; Q = Q.loc[order]
@@ -159,7 +155,7 @@ AB = {'ED IIIa': 'ED IIIa', 'ED IIIb': 'ED IIIb', 'Ebla': 'Ebla', 'Old Akkadian'
       'Old Babylonian': 'OB', 'Old Assyrian': 'OA', 'Middle Babylonian': 'MB', 'Middle Assyrian': 'MA', 'Neo-Assyrian': 'NA',
       'Neo-Babylonian': 'NB', 'Achaemenid': 'Ach', 'Hellenistic': 'Hell'}
 IDX = [('A_polity_reach', 'A, polity reach'), ('B_institutional_economy', 'B, institutional economy'), ('C_control_of_writing', 'C, control of writing')]
-OUT = [('MAD_in_museum', 'proportion\nvariation'), ('VAEd_in_museum', 'outline\nvariation')]
+OUT = [('MAD_in_sitegenre', 'proportion\nvariation'), ('VAEd_in_sitegenre', 'outline\nvariation')]
 fig, axs = plt.subplots(2, 3, figsize=(7.0, 3.9), sharey='row', sharex='col', gridspec_kw=dict(hspace=0.35, wspace=0.08))
 for i, (o, ol) in enumerate(OUT):
     for j, (k, kl) in enumerate(IDX):

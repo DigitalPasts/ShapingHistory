@@ -43,7 +43,7 @@
 
 {{TABLE:si_period_table}}
 
-**Tests.** Table S10.2 gives the Spearman correlations with permutation p-values and the range across 2,000 redraws of the score table; Table S10.3 the tablet-level regressions with museum fixed effects and wild cluster restricted bootstrap p-values [script 86]. With fourteen periods, a correlation must exceed about 0.54 in absolute value to reach p < 0.05; none does.
+**Tests.** Table S10.2 gives the Spearman correlations with permutation p-values and the range across 2,000 redraws of the score table; Table S10.3 the tablet-level regressions with site-and-genre fixed effects and wild cluster restricted bootstrap p-values [script 86]. With fourteen periods, a correlation must exceed about 0.54 in absolute value to reach p < 0.05; none does.
 
 {{TABLE:si_spearman}}
 
@@ -55,7 +55,7 @@
 
 **Labels.** Archive labels come from Archibab (Old Babylonian), NaBuCCo and Prosobab (Neo-Babylonian and Achaemenid), the Oracc catalogues (Pedersén's Middle Assyrian archives at Assur; Neo-Assyrian findspot archives), the BDTNS provinces (Ur III) and the CDLI archive field; "Miscellaneous" and unknown archives were dropped [script 99b]. The type of document is the finest label available: Oracc subgenre or genre, NaBuCCo type, Archibab type or BDTNS type, otherwise the CDLI genre.
 
-**Across archives.** Table S11.1 gives, for each period with at least two archives of 30 tablets, how often a tablet's archive is predicted from its shape (leave-one-out nearest median) against permuted labels; Table S11.2 the Mantel tests comparing distances between archive medians with distances in document-type, genre, museum and site mix and in median date.
+**Across archives.** Table S11.1 gives, for each period with at least two archives of 30 tablets, how often a tablet's archive is predicted from its shape (leave-one-out nearest median) against permuted labels; Table S11.2 the Mantel tests comparing distances between archive medians with distances in document-type, genre and site mix and in median date.
 
 {{TABLE:si_arch_across}}
 
@@ -65,11 +65,20 @@
 
 {{TABLE:si_arch_within}}
 
+**Museums as collection history.** Tablets reached their museums in lots: excavation shares, purchases from dealers, the registration of a season's finds. A museum therefore holds parts of archives, and tablets of one lot share their origin. We tested whether the museum differences in shape lie in the tablets or in how they were photographed [script 141]. The statistic is the share of shape variance that museum (or lot) explains inside cells of the same period, site and genre, minus the share that permuting museums inside the cells gives (excess R², 300 permutations).
+
+- *Hand measurements.* For the 8,550 Ur III administrative tablets with catalogue dimensions, which do not depend on the photographs, museums differ in height-to-width (excess 0.05) and in size (0.10). The museum deviations from the site median in catalogue and photographed height-to-width agree (r = 0.77); their spread is 0.040 log units in the catalogue and 0.017 in the difference between photograph and catalogue.
+- *Lots inside one collection.* Inside one museum, tablets of the same site and year from different inventory blocks differ in shape: at the Hermitage as much as whole museums do at Umma (excess 0.19 against 0.21), with no difference in how the blocks were photographed (0.03). Among the British Museum's tablets from Nineveh, the registration groups (Kuyunjik, Smith, Rassam, Daily Telegraph and dated lots) differ inside each genre (0.055), as much as museums differ for Old Babylonian Nippur (0.053).
+- *Resolution.* Pixels per millimetre differ between museums (0.15) but do not move the VAE features (mean r² 0.01 inside one museum, site and year).
+- *Documentation.* How many faces were photographed, how much of the frame the tablet fills and shadows that fall into the mask also differ between museums. Adjusting the VAE features for these three properties lowers the museum signal by 14% (Ur III), 34% (Old Babylonian) and 42% (Neo-Babylonian), and leaves the ten turning-point results as they are: the same events change (Urukagina, Šulgi 39, Sargon II to Sennacherib) and the same do not (scripts 100 and 141, SH_IMAGING=1).
+
+The museum signal in the silhouettes is thus mostly the history of the collections. Its photographic part is largest for the British Museum, whose masks hold fewer views and more shadow holes; this is what the period classifiers learned for Nineveh (S3). The museum is therefore not used as a stratum or a control in this study.
+
 # S12. Results withdrawn or revised during the study
 
 Distant viewing produces patterns quickly, and several did not survive closer checks. We list them so that readers can judge the protocol.
 
-- *Literary tablets.* An apparent difference in the form of literary tablets across periods followed the holding museum and was withdrawn (S3).
+- *Literary tablets.* An apparent resemblance between Old Babylonian literary tablets from Ur and the Nineveh library came from the British Museum's photographs, learned by the classifiers, and was withdrawn (S3).
 - *"Breakage inflates dispersion."* This came from filtering to complete tablets; with damage as a control, the ranking of periods by uniformity is unchanged (S2).
 - *Neo-Babylonian as the most varied period.* This came from wrong dimensions in one museum's catalogue entries (S5.1).
 - *Change points at 1792, 713 and 676 BCE.* These came from tablets dated only to a reign being placed at the accession year (S7). After correction, the 1792 BCE Old Babylonian and the 713 and 676 BCE Neo-Assyrian change points disappear, and the scan finds no change points outside Ur III (S9).

@@ -80,7 +80,7 @@ for p in sorted({i[0] for i in big.index}):
         def comp(col):
             cats=sorted(g[col].dropna().astype(str).unique())
             P=np.array([[np.mean(g[g.archive_db==a][col].astype(str)==c) for c in cats] for a in arcs]); return squareform(pdist(P,jensenshannon))
-        mats={'text-type mix':comp('text_type'),'genre mix':comp('genre'),'museum mix':comp('museum'),'site mix':comp('site'),
+        mats={'text-type mix':comp('text_type'),'genre mix':comp('genre'),'site mix':comp('site'),
               'median date':squareform(pdist(np.array([[g[g.archive_db==a].bce.median()] for a in arcs]))) }
         iu=np.triu_indices(len(arcs),1)
         for k,M in mats.items():
@@ -92,7 +92,7 @@ for p in sorted({i[0] for i in big.index}):
 pd.DataFrame(acr).to_csv(f'{R}/turning/archive_across{SUF}.csv',index=False); pd.DataFrame(man).to_csv(f'{R}/turning/archive_mantel{SUF}.csv',index=False)
 print(pd.DataFrame(acr).to_string()); print(pd.DataFrame(man).to_string())
 # ---------- within archives
-VARS={'text type':'text_type','genre':'genre','museum':'museum','reign':'king_final','decade':'decade','damage':'dam3','site':'site'}
+VARS={'text type':'text_type','genre':'genre','reign':'king_final','decade':'decade','damage':'dam3','site':'site'}
 win=[]; clus={}
 for (p,a),n in X.groupby(['period','archive_db']).size().items():
     if n<50: continue

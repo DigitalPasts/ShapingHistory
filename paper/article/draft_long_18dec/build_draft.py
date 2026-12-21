@@ -63,9 +63,9 @@ def tables():
     t['si_periodo'] = md(pd.read_csv(f'{DER}/periodo/si_table_periodo.csv').fillna('-'), '**Table S1.4. Corpus periods linked to four PeriodO authorities.** = exact, ~ close, > broader, < narrower (the listed parts together cover the period), & overlapping; PeriodO identifiers in brackets. Tablets, photographed tablets of the period. Script 110, PeriodO dataset version 307.')
     t['si_ebl'] = md(pd.read_csv(f'{DER}/periodo/ebl_agreement.csv').round(3).fillna(''), '**Table S1.5. CDLI period against eBL script period, tablet by tablet.** Photographed tablets with an eBL record; agree, share on which the two schemes agree after the name mapping in the text; eBL instead, the two most frequent eBL periods where they disagree. Script 132.')
     pt = pd.read_csv(f'{C}/stats_period_table.csv').rename(columns={'Unnamed: 0': 'period'})
-    t['si_period_table'] = md(pt, 'Table S10.1. Uniformity of archival tablets and polity indices by period. MAD = median absolute deviation of log height/width (pooled, and within museum); VAEd = median distance from the period median in the 12 VAE dimensions.')
+    t['si_period_table'] = md(pt, 'Table S10.1. Uniformity of archival tablets and polity indices by period. MAD = median absolute deviation of log height/width (pooled, and within site x genre groups); VAEd = median distance from the period median in the 12 VAE dimensions.')
     t['si_spearman'] = md(pd.read_csv(f'{C}/stats_spearman.csv'), 'Table S10.2. Spearman correlation of uniformity with each index (14 periods), permutation p (50,000), and the median and 2.5-97.5% range across 2,000 redraws of the score table.')
-    t['si_wild'] = md(pd.read_csv(f'{C}/stats_wild_cluster.csv'), 'Table S10.3. Tablet-level regressions of deviation from the period median (dev_period) and from the period-by-museum median (dev_pm) on each index, museum fixed effects; p from the wild cluster restricted bootstrap (14 clusters).')
+    t['si_wild'] = md(pd.read_csv(f'{C}/stats_wild_cluster.csv'), 'Table S10.3. Tablet-level regressions of deviation from the period median (dev_period) and from the period-by-site-and-genre median (dev_pm) on each index, site-and-genre fixed effects; p from the wild cluster restricted bootstrap (14 clusters).')
     t['si_arch_across'] = md(pd.read_csv(f'{T}/archive_across.csv'), 'Table S11.1. Predicting the archive of a tablet from its shape (leave-one-out nearest median) against permuted labels.')
     t['si_arch_mantel'] = md(pd.read_csv(f'{T}/archive_mantel.csv'), 'Table S11.2. Mantel tests: distances between archive medians against distances in metadata (Spearman, 2,000 permutations).')
     w = pd.read_csv(f'{T}/archive_within.csv')
@@ -99,7 +99,7 @@ def tables():
     ev['excess (p)'] = [f'{a:.2f} ({b:.4f})' if pd.notna(a) else '' for a, b in zip(ev.vae_shift_excess, ev.p_vae_shift)]
     keep = ev[['event', 'typed, before / after', 'type mix TVD (p)', 'control', 'n before / after', 'strata', 'excess (p)']].copy()
     keep.loc[keep.event.duplicated(), ['event', 'typed, before / after', 'type mix TVD (p)']] = ''
-    t['si_rt_events'] = md(keep.fillna(''), '**Table S9.5. Turning points tested within record types.** typed, share of the event\'s tablets with a record type; type mix TVD, total variation distance between the type mixes before and after (0, same mix; 1, no type in common), p from 2,000 permutations within sites; then the shape test on the typed tablets with strata of site and CDLI genre (as in the paper) or of site and record type, each with and without museum: excess of the VAE shift over its permutation median, p from 2,000 permutations. Larsa 1756 is the scan change point. Script 140.')
+    t['si_rt_events'] = md(keep.fillna(''), '**Table S9.5. Turning points tested within record types.** typed, share of the event\'s tablets with a record type; type mix TVD, total variation distance between the type mixes before and after (0, same mix; 1, no type in common), p from 2,000 permutations within sites; then the shape test on the typed tablets with strata of site and CDLI genre (as in the paper) or of site and record type: excess of the VAE shift over its permutation median, p from 2,000 permutations. Larsa 1756 is the scan change point. Script 140.')
     mx = pd.concat([pd.read_csv(x) for x in [f'{T}/record_type_mix_main.csv', f'{T}/record_type_mix_kassite.csv'] if os.path.exists(x)])
     mx['n'] = mx.before + mx.after
     top = mx.sort_values(['event', 'n'], ascending=[True, False]).groupby('event', sort=False).head(5)
@@ -115,19 +115,17 @@ def tables():
 
 def table1():
     t = pd.read_csv(f'{FIGDIR}/Table1_events.csv').sort_values('year', ascending=False)
-    def cell(e, q, mq):
-        s = f'{e:.2f} ({q:.3f})' if q >= 0.001 else f'{e:.2f} (<0.001)'
-        return s + (' m' if pd.notna(mq) and mq < 0.05 else '')
+    def cell(e, q):
+        return f'{e:.2f} ({q:.3f})' if q >= 0.001 else f'{e:.2f} (<0.001)'
     out = pd.DataFrame({
         'Event': t.event, 'Type': t.type, 'n before / after': t.n_before.astype(str) + ' / ' + t.n_after.astype(str),
-        'VAE excess (q)': [cell(*r) for r in zip(t.vae_excess, t.vae_q, t.vae_museum_q)],
-        'DINOv2 excess (q)': [cell(*r) for r in zip(t.dino_excess, t.dino_q, t.dino_museum_q)],
+        'VAE excess (q)': [cell(*r) for r in zip(t.vae_excess, t.vae_q)],
+        'DINOv2 excess (q)': [cell(*r) for r in zip(t.dino_excess, t.dino_q)],
         'Power, VAE / DINOv2': [f'{a:.0%} / {b:.0%}' for a, b in zip(t['vae_power_at_Puzris-Dagan'], t['dino_power_at_Puzris-Dagan'])]})
     cap = ('**Table 1. Ten political turning points and one test.** Events fixed before the test, in date order, typed by what '
            'they did to the institution that wrote the tablets. n, dated archival tablets in the 20 years before and from the '
            'event (VAE run) at the same sites and document types. Excess, change in form beyond its median under the null, in '
-           'robust SD units; q, Benjamini-Hochberg across the ten events; m, significant (q < 0.05) when the '
-           'comparison is also stratified by holding museum. Power, the chance that the test detects a change of the size observed at the foundation of '
+           'robust SD units; q, Benjamini-Hochberg across the ten events. Power, the chance that the test detects a change of the size observed at the foundation of '
            'Puzriš-Dagan. Bold rows change under every test. Scripts 100 (test) and 105 (power); *SI Appendix*, S8.')
     s = md(out, cap)
     for ev in ['Urukagina', 'Puzriš-Dagan']:
@@ -157,7 +155,7 @@ old = open(f'{P}/article/supplementary_information.md').read()
 body = old[old.index('# S1.'):old.index('# S7.')]
 body = body.replace('# S2.', open(f'{H}/si_periodo.md').read() + '\n\n# S2.', 1)
 tb = tables(); new = open(f'{H}/si_new_sections.md').read()
-add = open(f'{P}/article/draft_guides/si_18dec.md').read()
+add = open(f'{H}/si_18dec_long.md').read()   # long-draft copy of the 18 Dec SI additions (museum layer removed 21 Dec 2026)
 def addpart(tag):
     i = add.index(f'<!-- {tag} -->') + len(f'<!-- {tag} -->'); j = add.find('<!--', i); return add[i:j if j > 0 else None]
 new = new.replace('# S8. The turning-point protocol', addpart('S6') + '\n# S8. The turning-point protocol')

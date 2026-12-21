@@ -163,7 +163,10 @@ for name, short, typ, pers, fb, fa, yr in EV:
     b = g[fb(g)].assign(post=0); a = g[fa(g)].assign(post=1)
     h = pd.concat([b, a])
     C.append(h.groupby(['site', 'genre', 'post']).size().rename('n').reset_index().assign(event=short))
-    CTRL = [(['site', 'genre'], 'site x type, damage'), (['site', 'genre', 'museum'], 'site x type x museum, damage')]
+    # 21 Dec 2026 (ShG): the museum layer is removed from the study; museum = collection history, not a bias to control.
+    # The museum-stratified run is kept only behind SH_MUSEUM=1, for comparison with earlier drafts.
+    CTRL = [(['site', 'genre'], 'site x type, damage')]
+    if os.environ.get('SH_MUSEUM'): CTRL.append((['site', 'genre', 'museum'], 'site x type x museum, damage'))
     if os.environ.get('SH_IMAGING') and 'img_views' in d: CTRL.append((['site', 'genre'], 'site x type, damage + imaging'))
     for keys, label in CTRL:
         ev, ft = run(h, keys, label)
