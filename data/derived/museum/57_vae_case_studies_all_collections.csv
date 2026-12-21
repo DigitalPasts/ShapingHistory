@@ -1,0 +1,46 @@
+case,question,classes,n_each,tier,acc,chance,p
+A Ur III,"province: Messenger Text, all collections",Girsu | Umma,238,ratio,0.834,0.504,0.01
+A Ur III,"province: Messenger Text, all collections",Girsu | Umma,238,ruler,0.866,0.5,0.01
+A Ur III,"province: Messenger Text, all collections",Girsu | Umma,238,outline,0.898,0.498,0.01
+A Ur III,"province: Messenger Text, all collections",Girsu | Umma,238,VAE,0.911,0.501,0.01
+A Ur III,"province: balanced account, all collections",Girsu | Umma | Puzriš-Dagan,23,ratio,0.375,0.346,0.356
+A Ur III,"province: balanced account, all collections",Girsu | Umma | Puzriš-Dagan,23,ruler,0.461,0.332,0.02
+A Ur III,"province: balanced account, all collections",Girsu | Umma | Puzriš-Dagan,23,outline,0.399,0.323,0.149
+A Ur III,"province: balanced account, all collections",Girsu | Umma | Puzriš-Dagan,23,VAE,0.53,0.326,0.01
+A Ur III,"province: delivery (mu-DU), all collections",Puzriš-Dagan | Umma | Girsu,22,ratio,0.243,0.338,0.911
+A Ur III,"province: delivery (mu-DU), all collections",Puzriš-Dagan | Umma | Girsu,22,ruler,0.541,0.338,0.01
+A Ur III,"province: delivery (mu-DU), all collections",Puzriš-Dagan | Umma | Girsu,22,outline,0.433,0.33,0.079
+A Ur III,"province: delivery (mu-DU), all collections",Puzriš-Dagan | Umma | Girsu,22,VAE,0.423,0.33,0.079
+A Ur III,"province: expenditure (ba-zi), all collections",Puzriš-Dagan | Girsu | Umma,8,ratio,0.213,0.322,0.842
+A Ur III,"province: expenditure (ba-zi), all collections",Puzriš-Dagan | Girsu | Umma,8,ruler,0.307,0.319,0.515
+A Ur III,"province: expenditure (ba-zi), all collections",Puzriš-Dagan | Girsu | Umma,8,outline,0.387,0.347,0.376
+A Ur III,"province: expenditure (ba-zi), all collections",Puzriš-Dagan | Girsu | Umma,8,VAE,0.313,0.327,0.584
+A Ur III,"province: receipt (šu ba-ti), all collections",Puzriš-Dagan | Umma | Girsu,147,ratio,0.475,0.322,0.01
+A Ur III,"province: receipt (šu ba-ti), all collections",Puzriš-Dagan | Umma | Girsu,147,ruler,0.67,0.334,0.01
+A Ur III,"province: receipt (šu ba-ti), all collections",Puzriš-Dagan | Umma | Girsu,147,outline,0.632,0.333,0.01
+A Ur III,"province: receipt (šu ba-ti), all collections",Puzriš-Dagan | Umma | Girsu,147,VAE,0.594,0.328,0.01
+A Ur III,"province: transfer (i-dab), all collections",Puzriš-Dagan | Girsu | Umma,55,ratio,0.401,0.319,0.01
+A Ur III,"province: transfer (i-dab), all collections",Puzriš-Dagan | Girsu | Umma,55,ruler,0.567,0.327,0.01
+A Ur III,"province: transfer (i-dab), all collections",Puzriš-Dagan | Girsu | Umma,55,outline,0.589,0.329,0.01
+A Ur III,"province: transfer (i-dab), all collections",Puzriš-Dagan | Girsu | Umma,55,VAE,0.568,0.348,0.01
+B Amarna,great kings vs vassals (all collections),vassal | great king,13,ratio,0.803,0.506,0.005
+B Amarna,great kings vs vassals (all collections),vassal | great king,13,outline,0.583,0.473,0.209
+B Amarna,great kings vs vassals (all collections),vassal | great king,13,VAE,0.683,0.52,0.104
+B Amarna,Byblos vs other vassals (all collections),other Levant | Byblos,39,ratio,0.664,0.507,0.01
+B Amarna,Byblos vs other vassals (all collections),other Levant | Byblos,39,outline,0.705,0.497,0.005
+B Amarna,Byblos vs other vassals (all collections),other Levant | Byblos,39,VAE,0.709,0.499,0.005
+B Amarna,"place of making, Goren et al. (all collections)",Byblos | Gaza | Bashan | unknown | Beqa valley | Gath | Babylon | Sumur,6,ratio,0.212,0.128,0.09
+B Amarna,"place of making, Goren et al. (all collections)",Byblos | Gaza | Bashan | unknown | Beqa valley | Gath | Babylon | Sumur,6,outline,0.195,0.13,0.149
+B Amarna,"place of making, Goren et al. (all collections)",Byblos | Gaza | Bashan | unknown | Beqa valley | Gath | Babylon | Sumur,6,VAE,0.168,0.127,0.214
+C Eanna,Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,52,ratio,0.624,0.489,0.01
+C Eanna,Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,52,outline,0.655,0.503,0.015
+C Eanna,Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,52,VAE,0.664,0.501,0.005
+C Eanna,List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,33,ratio,0.663,0.518,0.01
+C Eanna,List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,33,outline,0.66,0.486,0.015
+C Eanna,List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,33,VAE,0.703,0.501,0.005
+C Eanna,Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,26,ratio,0.679,0.489,0.015
+C Eanna,Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,26,outline,0.783,0.504,0.005
+C Eanna,Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections),Npl-Nbk | Nbn-Camb,26,VAE,0.82,0.495,0.005
+C Eanna,List: Nbk to year 20 vs years 21-43,to Nbk 20 | Nbk 21-43,17,ratio,0.468,0.498,0.602
+C Eanna,List: Nbk to year 20 vs years 21-43,to Nbk 20 | Nbk 21-43,17,outline,0.738,0.48,0.015
+C Eanna,List: Nbk to year 20 vs years 21-43,to Nbk 20 | Nbk 21-43,17,VAE,0.558,0.494,0.289

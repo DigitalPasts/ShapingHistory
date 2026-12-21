@@ -151,7 +151,7 @@ main = main.replace('TABLE1', table1()).replace('{{GROUPSTAT}}', groupstat())
 main += '\n\n# References\n\n::: {#refs}\n:::\n'
 open(f'{H}/_main.md', 'w').write(paths(main)); pandoc(f'{H}/_main.md', f'{OUT}/ShapingHistory_main_long_18dec.docx', ref)
 
-old = open(f'{P}/article/supplementary_information.md').read()
+old = open(f'{H}/si_s1_s7_long.md').read()   # long-draft copy of SI S1-S6 (museum layer removed 22 Dec 2026)
 body = old[old.index('# S1.'):old.index('# S7.')]
 body = body.replace('# S2.', open(f'{H}/si_periodo.md').read() + '\n\n# S2.', 1)
 tb = tables(); new = open(f'{H}/si_new_sections.md').read()

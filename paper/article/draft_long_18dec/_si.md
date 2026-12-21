@@ -180,14 +180,14 @@ Accuracy of the released silhouette classifier by damage tercile: least damaged 
 
 An earlier version of this analysis restricted uniformity to complete tablets and found a different ranking. That result was a selection artefact: only 2% of Neo-Assyrian tablets survive such a filter, and these are not typical of the period.
 
-# S3. Period identification and the museum layer
+# S3. Period identification and the photograph check
 
 ## S3.1 Classifiers
 
 Three classifiers were used, for different questions.
 
 1. **The released ResNet50 on silhouettes** (notebooks 9 and 9.1). Fine-tuned from ImageNet weights on the masks. On its held-out test set it reaches accuracy 0.77 and macro-F1 0.61 over the fourteen classes of the original release (tablets only: 0.78 and 0.59). Over the full set of 21 period labels macro-F1 is 0.43. A decision tree on the ratio alone reaches 0.39, against 0.30 for always answering "Ur III" (Table S3). Fig. S2 shows its confusions for the twelve main periods [scripts 03, 12, 14].
-2. **DINOv2 features of the silhouettes with logistic regression** for the museum test (S3.2): twelve periods from Early Dynastic IIIb to Achaemenid, at most 3,000 tablets per period, five-fold cross-validation either random or with museums held out. This classifier gives the 57% of the main text. DINOv2 [@oquabDINOv2LearningRobust2023] is trained without any period labels.
+2. **DINOv2 features of the silhouettes with logistic regression** for the photograph check (S3.2): twelve periods from Early Dynastic IIIb to Achaemenid, at most 3,000 tablets per period, five-fold cross-validation either random or with museums held out. This classifier gives the 57% of the main text. DINOv2 [@oquabDINOv2LearningRobust2023] is trained without any period labels.
 3. **Gradient-boosted trees on the damage-adjusted VAE codes**, as a check on the same split (Table S4) [script 18].
 
 **Table S3.** Period identification on the released test split. The ratio tree uses the height-to-width ratio alone; "majority" always answers Ur III [scripts 03, 12].
@@ -207,9 +207,9 @@ Three classifiers were used, for different questions.
 
 ![**Fig. S2.** Periods read from silhouettes (released ResNet50, test tablets). Rows sum to one; the diagonal is the share recognised. Outlined cells are confusions larger than the general pull of the assigned period on errors.](/mnt/project-files/ShapingHistory/figures/Fig2_confusion_chrono_draft.png)
 
-## S3.2 Museums before periods
+## S3.2 What the classifiers learn from the photographs
 
-The silhouettes reveal which museum holds a tablet. Within one period and findspot, a classifier on the VAE codes names the museum far above chance: among Ur III tablets from Umma, 74% against 20%; from Puzriš-Dagan and Girsu, 58% and 57%; among Old Babylonian tablets from Sippar, 95% against 50% (Table S5) [script 16]. The DINOv2 features give the same result (Umma 76%). Two histories lie behind this. CDLI's images were made over two decades by scanning, studio photography and museums' own photographs [@dahlLookingForwardBack2019; @chenClassificationPaleographic2024], and British Museum masks, for example, have about 20% fewer foreground pixels than others. And excavation, the antiquities market and dispersed archives sent the tablets of one period and city to a few museums [@charpinPublicationDocumentsArchives2026; @deboerDesertDesk2026]: 99% of Neo-Assyrian tablets are in the British Museum, 88% of Middle Assyrian ones in Berlin, 78% of Middle Babylonian ones in the Penn Museum and 57% of the Ebla tablets in Idlib.
+The silhouettes reveal which museum holds a tablet. Within one period and findspot, a classifier on the VAE codes names the museum far above chance: among Ur III tablets from Umma, 74% against 20%; from Puzriš-Dagan and Girsu, 58% and 57%; among Old Babylonian tablets from Sippar, 95% against 50% (Table S5) [script 16]. The DINOv2 features give the same result (Umma 76%). Most of this is the history of the collections: excavation, the antiquities market and the division of finds sent tablets to museums in lots, and the tablets of a lot differ in their measured dimensions as well as in their silhouettes (S11) [@charpinPublicationDocumentsArchives2026; @deboerDesertDesk2026]. Period and museum are also nearly the same thing for some periods: 99% of Neo-Assyrian tablets are in the British Museum, 88% of Middle Assyrian ones in Berlin, 78% of Middle Babylonian ones in the Penn Museum and 57% of the Ebla tablets in Idlib. A period classifier can therefore learn the photographs of a collection instead of the tablets. CDLI's images were made over two decades by scanning, studio photography and museums' own photographs [@dahlLookingForwardBack2019; @chenClassificationPaleographic2024]; British Museum masks, for example, show fewer faces of the tablet, have about a third fewer foreground pixels and more shadow holes than others (S11). The period classifiers are therefore tested with museums held out.
 
 **Table S5.** How well the VAE codes name the museum (or city) within one period and findspot [script 16].
 
@@ -247,7 +247,6 @@ Tested only on museums it never saw, the DINOv2 classifier falls from 57% to 30%
 | Achaemenid | 0.33 | 0.17 |
 
 
-The ranking of periods by uniformity survives the museum control. Measured after removing museum means from the codes, it agrees with the damage-adjusted ranking at Spearman 0.95, and measured within each period's largest museum at 0.91 [script 17].
 
 **Moved from the main text: two calibrations.** Achaemenid tablets from Persepolis are recognised 94% of the time, those from Babylonia only 33%, since most of the latter are assigned to Neo-Babylonian, six times more often than expected, in line with the continuity of Babylonian scribal practice under Persian rule [@waerzeggers_marduk-remanni_2014; @jursaDiplomaticsLateBabylonian2021]. In Early Old Babylonian only royal inscriptions and cones are recognised, not everyday documents, so the label marks a dynastic division [@charpinMesopotamienAltbabylonische2004] rather than a change in how ordinary tablets were made. Ebla is assigned to ED IIIb far more often than expected, in line with their shared square format (S5).
 
@@ -295,7 +294,7 @@ The counter-example is expenditure lists and summary accounts, which show no sha
 
 ## S4.2 Document forms across periods
 
-Within Babylonia, later letters and legal documents are as close to the Old Babylonian forms as any other tablets of their period once museum is controlled. Measured within museum on DINOv2 features, Old Assyrian letters gain nothing (+0.10 on the VAE without control, about 0 with it), and Neo-Assyrian, Neo-Babylonian and Achaemenid documents gain nothing. The only exceptions are small: Middle Babylonian letters (+0.04 to +0.05, one museum; e.g. the Kassite letters from Nippur in the Penn Museum, BE 17/1 and PBS 1/2) and Ur III legal documents with Old Babylonian loans (+0.06 to +0.11, two museums). Old Akkadian, Middle Assyrian and Hellenistic tablets could not be tested. We therefore make no claim of a genealogy of forms from period to period within Babylonia [script 22].
+Within Babylonia, later letters and legal documents are as close to the Old Babylonian forms as any other tablets of their period when tablets photographed in the same collection are compared, so that the photographs cannot create a resemblance. Measured so on DINOv2 features, Old Assyrian letters gain nothing (+0.10 on the VAE across collections, about 0 within one), and Neo-Assyrian, Neo-Babylonian and Achaemenid documents gain nothing. The only exceptions are small: Middle Babylonian letters (+0.04 to +0.05, one museum; e.g. the Kassite letters from Nippur in the Penn Museum, BE 17/1 and PBS 1/2) and Ur III legal documents with Old Babylonian loans (+0.06 to +0.11, two museums). Old Akkadian, Middle Assyrian and Hellenistic tablets could not be tested. We therefore make no claim of a genealogy of forms from period to period within Babylonia [script 22].
 
 ## S4.3 Regional lines
 
@@ -371,30 +370,30 @@ An earlier finding that Neo-Babylonian tablets are the most varied of all came f
 
 ## S5.2 Uniformity
 
-Uniformity is the median absolute deviation (MAD) of the log height-to-width ratio from the period median: 0.04 means that half the tablets lie within about 4% of the typical proportion. We report bootstrap 95% intervals (300 resamples) and recompute it within museum (the size-weighted mean of within-museum MADs, for museums with at least 20 tablets) and within damage tercile [script 31]. Unlike the coefficient of variation used in earlier drafts, the MAD is not driven by a few outliers. Table S9 gives the archival documents of each period.
+Uniformity is the median absolute deviation (MAD) of the log height-to-width ratio from the period median: 0.04 means that half the tablets lie within about 4% of the typical proportion. We report bootstrap 95% intervals (300 resamples) and recompute it within damage tercile [script 31]. Unlike the coefficient of variation used in earlier drafts, the MAD is not driven by a few outliers. Table S9 gives the archival documents of each period.
 
 **Table S9.** Proportions and uniformity of archival documents by period, from cleaned catalogue dimensions [script 31]. MAD = median absolute deviation of the log ratio from the period median.
 
-| Period | Documents | Median ratio | Share wide | Uniformity (MAD) | 95% low | 95% high | MAD within museum | MAD within damage tercile | Size vs ratio (ρ) | Width mm (10th to 90th pct) | Height mm (10th to 90th pct) |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Uruk IV | 1764 | 1.28 | 0.23 | 0.162 | 0.154 | 0.180 | 0.165 |  | 0.18 | 23-54 | 24-69 |
-| Uruk III | 3208 | 1.16 | 0.32 | 0.224 | 0.216 | 0.234 | 0.205 | 0.124 | 0.22 | 22-63 | 23-80 |
-| Proto-Elamite | 1316 | 1.33 | 0.18 | 0.149 | 0.137 | 0.163 | 0.155 |  | 0.09 | 28-60 | 33-75 |
-| ED IIIa | 126 | 1.00 | 0.44 | 0.038 | 0.031 | 0.051 | 0.033 |  | -0.05 | 32-84 | 33-85 |
-| ED IIIb | 1563 | 1.01 | 0.26 | 0.065 | 0.053 | 0.074 | 0.068 | 0.050 | -0.06 | 31-80 | 35-83 |
-| Ebla | 3051 | 1.02 | 0.44 | 0.186 | 0.172 | 0.202 | 0.191 | 0.132 | -0.13 | 23-87 | 28-91 |
-| Old Akkadian | 2501 | 1.21 | 0.15 | 0.139 | 0.131 | 0.146 | 0.128 | 0.140 | 0.34 | 25-51 | 27-73 |
-| Ur III | 21467 | 1.12 | 0.15 | 0.079 | 0.077 | 0.081 | 0.082 | 0.072 | 0.39 | 26-50 | 27-74 |
-| Early Old Babylonian | 1968 | 1.26 | 0.06 | 0.117 | 0.112 | 0.123 | 0.106 | 0.115 | 0.71 | 30-48 | 33-74 |
-| Old Babylonian | 11637 | 1.28 | 0.12 | 0.194 | 0.191 | 0.197 | 0.175 | 0.189 | 0.72 | 31-55 | 32-91 |
-| Old Assyrian | 678 | 1.02 | 0.47 | 0.144 | 0.133 | 0.154 | 0.140 |  | 0.61 | 36-55 | 32-67 |
-| Middle Assyrian | 173 | 1.02 | 0.46 | 0.212 | 0.179 | 0.237 | 0.222 |  | 0.24 | 40-82 | 35-80 |
-| Middle Babylonian | 2499 | 0.95 | 0.55 | 0.230 | 0.218 | 0.244 | 0.194 | 0.176 | 0.44 | 38-81 | 33-103 |
-| Middle Elamite | 428 | 0.77 | 0.74 | 0.195 | 0.161 | 0.233 | 0.195 |  | 0.08 | 25-84 | 21-70 |
-| Neo-Assyrian | 190 | 1.24 | 0.44 | 0.361 | 0.295 | 0.449 | 0.353 | 0.365 | 0.19 | 32-81 | 30-93 |
-| Neo-Babylonian | 6032 | 0.73 | 0.81 | 0.080 | 0.078 | 0.084 | 0.084 | 0.086 | 0.17 | 31-66 | 24-66 |
-| Achaemenid | 1262 | 0.77 | 0.88 | 0.067 | 0.060 | 0.071 | 0.063 | 0.095 | 0.16 | 40-77 | 32-76 |
-| Hellenistic | 344 | 0.89 | 0.76 | 0.056 | 0.050 | 0.064 | 0.042 | 0.043 | -0.08 | 69-110 | 61-102 |
+| Period | Documents | Median ratio | Share wide | Uniformity (MAD) | 95% low | 95% high | MAD within damage tercile | Size vs ratio (ρ) | Width mm (10th to 90th pct) | Height mm (10th to 90th pct) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Uruk IV | 1764 | 1.28 | 0.23 | 0.162 | 0.154 | 0.180 |  | 0.18 | 23-54 | 24-69 |
+| Uruk III | 3208 | 1.16 | 0.32 | 0.224 | 0.216 | 0.234 | 0.124 | 0.22 | 22-63 | 23-80 |
+| Proto-Elamite | 1316 | 1.33 | 0.18 | 0.149 | 0.137 | 0.163 |  | 0.09 | 28-60 | 33-75 |
+| ED IIIa | 126 | 1.00 | 0.44 | 0.038 | 0.031 | 0.051 |  | -0.05 | 32-84 | 33-85 |
+| ED IIIb | 1563 | 1.01 | 0.26 | 0.065 | 0.053 | 0.074 | 0.050 | -0.06 | 31-80 | 35-83 |
+| Ebla | 3051 | 1.02 | 0.44 | 0.186 | 0.172 | 0.202 | 0.132 | -0.13 | 23-87 | 28-91 |
+| Old Akkadian | 2501 | 1.21 | 0.15 | 0.139 | 0.131 | 0.146 | 0.140 | 0.34 | 25-51 | 27-73 |
+| Ur III | 21467 | 1.12 | 0.15 | 0.079 | 0.077 | 0.081 | 0.072 | 0.39 | 26-50 | 27-74 |
+| Early Old Babylonian | 1968 | 1.26 | 0.06 | 0.117 | 0.112 | 0.123 | 0.115 | 0.71 | 30-48 | 33-74 |
+| Old Babylonian | 11637 | 1.28 | 0.12 | 0.194 | 0.191 | 0.197 | 0.189 | 0.72 | 31-55 | 32-91 |
+| Old Assyrian | 678 | 1.02 | 0.47 | 0.144 | 0.133 | 0.154 |  | 0.61 | 36-55 | 32-67 |
+| Middle Assyrian | 173 | 1.02 | 0.46 | 0.212 | 0.179 | 0.237 |  | 0.24 | 40-82 | 35-80 |
+| Middle Babylonian | 2499 | 0.95 | 0.55 | 0.230 | 0.218 | 0.244 | 0.176 | 0.44 | 38-81 | 33-103 |
+| Middle Elamite | 428 | 0.77 | 0.74 | 0.195 | 0.161 | 0.233 |  | 0.08 | 25-84 | 21-70 |
+| Neo-Assyrian | 190 | 1.24 | 0.44 | 0.361 | 0.295 | 0.449 | 0.365 | 0.19 | 32-81 | 30-93 |
+| Neo-Babylonian | 6032 | 0.73 | 0.81 | 0.080 | 0.078 | 0.084 | 0.086 | 0.17 | 31-66 | 24-66 |
+| Achaemenid | 1262 | 0.77 | 0.88 | 0.067 | 0.060 | 0.071 | 0.095 | 0.16 | 40-77 | 32-76 |
+| Hellenistic | 344 | 0.89 | 0.76 | 0.056 | 0.050 | 0.064 | 0.043 | -0.08 | 69-110 | 61-102 |
 
 
 ![**Fig. S5.** Distribution of the height-to-width ratio of archival documents in each period, in date order (cleaned catalogue dimensions).](/mnt/project-files/ShapingHistory/figures/Fig5_optionC_ridgeline.png)
@@ -521,52 +520,60 @@ Text types come from BDTNS where available and otherwise from bookkeeping terms 
 
 ## S6.1 Group assignment: what each description adds
 
-For each case-study question, the same classifier was given four descriptions of the same tablets: the ratio; for Ur III, height and width in millimetres from the catalogue ("ruler"); twelve outline and thickness measurements computed from the six views ("outline"; S6.4); and the twelve VAE dimensions. The classifier is an L2-regularised logistic regression on standardised features, with equal numbers per group, repeated stratified five-fold cross-validation and balanced accuracy; the null comes from 200 label permutations. All comparisons are made within one museum [script 57]. Table S14 gives the results.
+For each case-study question, the same classifier was given four descriptions of the same tablets: the ratio; for Ur III, height and width in millimetres from the catalogue ("ruler"); twelve outline and thickness measurements computed from the six views ("outline"; S6.4); and the twelve VAE dimensions. The classifier is an L2-regularised logistic regression on standardised features, with equal numbers per group, repeated stratified five-fold cross-validation and balanced accuracy; the null comes from 200 label permutations. Tablets of all collections are compared together [script 57]. Table S14 gives the results.
 
 **Table S14.** Group assignment from four descriptions of the same tablets (ratio; ruler = catalogue height and width in mm; outline = twelve measured outline and thickness features; VAE = twelve VAE dimensions) [script 57].
 
 | Case | Question | Tablets per group | Description | Balanced accuracy | Chance | p |
 |---|---|---|---|---|---|---|
-| A Ur III | province: Messenger Text, Harvard HMANE | 137 | ratio | 0.83 | 0.51 | 0.010 |
-| A Ur III | province: Messenger Text, Harvard HMANE | 137 | ruler | 0.86 | 0.50 | 0.010 |
-| A Ur III | province: Messenger Text, Harvard HMANE | 137 | outline | 0.93 | 0.50 | 0.010 |
-| A Ur III | province: Messenger Text, Harvard HMANE | 137 | VAE | 0.93 | 0.50 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), Harvard HMANE | 45 | ratio | 0.45 | 0.51 | 0.822 |
-| A Ur III | province: receipt (šu ba-ti), Harvard HMANE | 45 | ruler | 0.64 | 0.51 | 0.020 |
-| A Ur III | province: receipt (šu ba-ti), Harvard HMANE | 45 | outline | 0.78 | 0.50 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), Harvard HMANE | 45 | VAE | 0.83 | 0.51 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), ISAC Chicago | 37 | ratio | 0.71 | 0.50 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), ISAC Chicago | 37 | ruler | 0.95 | 0.51 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), ISAC Chicago | 37 | outline | 0.80 | 0.51 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), ISAC Chicago | 37 | VAE | 0.79 | 0.51 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), New York Public Library | 25 | ratio | 0.45 | 0.49 | 0.723 |
-| A Ur III | province: receipt (šu ba-ti), New York Public Library | 25 | ruler | 0.64 | 0.50 | 0.099 |
-| A Ur III | province: receipt (šu ba-ti), New York Public Library | 25 | outline | 0.84 | 0.49 | 0.010 |
-| A Ur III | province: receipt (šu ba-ti), New York Public Library | 25 | VAE | 0.68 | 0.50 | 0.020 |
-| B Amarna | great kings vs vassals (Berlin) | 13 | ratio | 0.77 | 0.52 | 0.005 |
-| B Amarna | great kings vs vassals (Berlin) | 13 | outline | 0.62 | 0.51 | 0.149 |
-| B Amarna | great kings vs vassals (Berlin) | 13 | VAE | 0.65 | 0.51 | 0.100 |
-| B Amarna | Byblos vs other vassals (Berlin) | 38 | ratio | 0.67 | 0.50 | 0.005 |
-| B Amarna | Byblos vs other vassals (Berlin) | 38 | outline | 0.76 | 0.51 | 0.005 |
-| B Amarna | Byblos vs other vassals (Berlin) | 38 | VAE | 0.74 | 0.50 | 0.005 |
-| B Amarna | place of making, Goren et al. (Berlin) | 6 | ratio | 0.21 | 0.13 | 0.080 |
-| B Amarna | place of making, Goren et al. (Berlin) | 6 | outline | 0.22 | 0.12 | 0.085 |
-| B Amarna | place of making, Goren et al. (Berlin) | 6 | VAE | 0.15 | 0.13 | 0.338 |
-| C Eanna | Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 52 | ratio | 0.62 | 0.49 | 0.025 |
-| C Eanna | Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 52 | outline | 0.66 | 0.50 | 0.010 |
-| C Eanna | Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 52 | VAE | 0.66 | 0.50 | 0.005 |
-| C Eanna | List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 33 | ratio | 0.66 | 0.52 | 0.010 |
-| C Eanna | List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 33 | outline | 0.66 | 0.50 | 0.010 |
-| C Eanna | List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 33 | VAE | 0.70 | 0.50 | 0.005 |
-| C Eanna | Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 26 | ratio | 0.68 | 0.49 | 0.010 |
-| C Eanna | Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 26 | outline | 0.78 | 0.51 | 0.005 |
+| A Ur III | province: Messenger Text, all collections | 238 | ratio | 0.83 | 0.50 | 0.010 |
+| A Ur III | province: Messenger Text, all collections | 238 | ruler | 0.87 | 0.50 | 0.010 |
+| A Ur III | province: Messenger Text, all collections | 238 | outline | 0.90 | 0.50 | 0.010 |
+| A Ur III | province: Messenger Text, all collections | 238 | VAE | 0.91 | 0.50 | 0.010 |
+| A Ur III | province: balanced account, all collections | 23 | ratio | 0.38 | 0.35 | 0.356 |
+| A Ur III | province: balanced account, all collections | 23 | ruler | 0.46 | 0.33 | 0.020 |
+| A Ur III | province: balanced account, all collections | 23 | outline | 0.40 | 0.32 | 0.149 |
+| A Ur III | province: balanced account, all collections | 23 | VAE | 0.53 | 0.33 | 0.010 |
+| A Ur III | province: delivery (mu-DU), all collections | 22 | ratio | 0.24 | 0.34 | 0.911 |
+| A Ur III | province: delivery (mu-DU), all collections | 22 | ruler | 0.54 | 0.34 | 0.010 |
+| A Ur III | province: delivery (mu-DU), all collections | 22 | outline | 0.43 | 0.33 | 0.079 |
+| A Ur III | province: delivery (mu-DU), all collections | 22 | VAE | 0.42 | 0.33 | 0.079 |
+| A Ur III | province: expenditure (ba-zi), all collections | 8 | ratio | 0.21 | 0.32 | 0.842 |
+| A Ur III | province: expenditure (ba-zi), all collections | 8 | ruler | 0.31 | 0.32 | 0.515 |
+| A Ur III | province: expenditure (ba-zi), all collections | 8 | outline | 0.39 | 0.35 | 0.376 |
+| A Ur III | province: expenditure (ba-zi), all collections | 8 | VAE | 0.31 | 0.33 | 0.584 |
+| A Ur III | province: receipt (šu ba-ti), all collections | 147 | ratio | 0.47 | 0.32 | 0.010 |
+| A Ur III | province: receipt (šu ba-ti), all collections | 147 | ruler | 0.67 | 0.33 | 0.010 |
+| A Ur III | province: receipt (šu ba-ti), all collections | 147 | outline | 0.63 | 0.33 | 0.010 |
+| A Ur III | province: receipt (šu ba-ti), all collections | 147 | VAE | 0.59 | 0.33 | 0.010 |
+| A Ur III | province: transfer (i-dab), all collections | 55 | ratio | 0.40 | 0.32 | 0.010 |
+| A Ur III | province: transfer (i-dab), all collections | 55 | ruler | 0.57 | 0.33 | 0.010 |
+| A Ur III | province: transfer (i-dab), all collections | 55 | outline | 0.59 | 0.33 | 0.010 |
+| A Ur III | province: transfer (i-dab), all collections | 55 | VAE | 0.57 | 0.35 | 0.010 |
+| B Amarna | Byblos vs other vassals (all collections) | 39 | ratio | 0.66 | 0.51 | 0.010 |
+| B Amarna | Byblos vs other vassals (all collections) | 39 | outline | 0.70 | 0.50 | 0.005 |
+| B Amarna | Byblos vs other vassals (all collections) | 39 | VAE | 0.71 | 0.50 | 0.005 |
+| B Amarna | great kings vs vassals (all collections) | 13 | ratio | 0.80 | 0.51 | 0.005 |
+| B Amarna | great kings vs vassals (all collections) | 13 | outline | 0.58 | 0.47 | 0.209 |
+| B Amarna | great kings vs vassals (all collections) | 13 | VAE | 0.68 | 0.52 | 0.104 |
+| B Amarna | place of making, Goren et al. (all collections) | 6 | ratio | 0.21 | 0.13 | 0.090 |
+| B Amarna | place of making, Goren et al. (all collections) | 6 | outline | 0.20 | 0.13 | 0.149 |
+| B Amarna | place of making, Goren et al. (all collections) | 6 | VAE | 0.17 | 0.13 | 0.214 |
+| C Eanna | Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 26 | ratio | 0.68 | 0.49 | 0.015 |
+| C Eanna | Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 26 | outline | 0.78 | 0.50 | 0.005 |
 | C Eanna | Debt: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 26 | VAE | 0.82 | 0.49 | 0.005 |
-| C Eanna | List: Nbk to year 20 vs years 21-43 | 17 | ratio | 0.47 | 0.50 | 0.572 |
-| C Eanna | List: Nbk to year 20 vs years 21-43 | 17 | outline | 0.74 | 0.50 | 0.005 |
-| C Eanna | List: Nbk to year 20 vs years 21-43 | 17 | VAE | 0.56 | 0.49 | 0.318 |
+| C Eanna | List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 33 | ratio | 0.66 | 0.52 | 0.010 |
+| C Eanna | List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 33 | outline | 0.66 | 0.49 | 0.015 |
+| C Eanna | List: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 33 | VAE | 0.70 | 0.50 | 0.005 |
+| C Eanna | List: Nbk to year 20 vs years 21-43 | 17 | ratio | 0.47 | 0.50 | 0.602 |
+| C Eanna | List: Nbk to year 20 vs years 21-43 | 17 | outline | 0.74 | 0.48 | 0.015 |
+| C Eanna | List: Nbk to year 20 vs years 21-43 | 17 | VAE | 0.56 | 0.49 | 0.289 |
+| C Eanna | Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 52 | ratio | 0.62 | 0.49 | 0.010 |
+| C Eanna | Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 52 | outline | 0.66 | 0.50 | 0.015 |
+| C Eanna | Note: Nabopolassar-Nebuchadnezzar vs Nabonidus-Cambyses (all collections) | 52 | VAE | 0.66 | 0.50 | 0.005 |
 
 
-**Ur III, moved from the main text.** The Harvard messenger texts are separated by the VAE as well as by the outline measures (93%), better than by the ratio (83%). For Harvard receipts the ratio fails (45%) while the outline and the VAE succeed (78%, 83%): the difference is the corners. At ISAC Chicago size in millimetres separates Puzriš-Dagan from Girsu receipts best (95%), and in the New York Public Library the ratio fails and the VAE is weak (68%). Within the same text type, the VAE distance between Girsu and Umma is stable from Šulgi to Amar-Suen (1.79 to 1.94) and falls to 1.16 under Šū-Suen and 0.60 under Ibbi-Suen (Table S13) [script 49]. Example tablets: MVN 11, 109 (Girsu, late Šulgi, 44 × 32 mm) and Nisaba 27, 12 (Umma, Šū-Suen, 31 × 29 mm).
+**Ur III, moved from the main text.** Within the same text type, the province of a tablet is recognised from its shape. Messenger texts are separated best by the VAE (91%) and the outline measures (90%), better than by the ratio (83%) or by height and width in millimetres (87%). For receipts and transfers, size in millimetres does as well as or better than the outline and the VAE (receipts 67% against 59-63%; transfers 57-59%), and the ratio alone fails for receipts (48%); for balanced accounts the VAE does best (53%, chance 33%). Within the same text type, the VAE distance between Girsu and Umma is stable from Šulgi to Amar-Suen (1.79 to 1.94) and falls to 1.16 under Šū-Suen and 0.60 under Ibbi-Suen (Table S13) [script 49]. Example tablets: MVN 11, 109 (Girsu, late Šulgi, 44 × 32 mm) and Nisaba 27, 12 (Umma, Šū-Suen, 31 × 29 mm).
 
 ## S6.2 The Amarna letters
 
@@ -658,19 +665,7 @@ DigEanna text form, date and format were merged with the CDLI photographs (Datas
 | Storehouse management and allocation of staples | 40 | 0.74 | 57 | 1.33 |
 
 
-**Moved from the main text.** In Eanna, from about 584 BCE the temple was run by royal officials rather than priests, and the kings pressed Eanna to follow the procedures of Esangila, as Nabonidus did soon after his accession, ordering offerings "as in Esangila and Ezida" (YOS 6, 10) [@kleberTempelUnd2008; @jursaOustingNurSins2018; @jursaUrukeanPriestsNeoBabylonian2019]. Diplomatic studies of the archive have linked format to function [@kleberTabletFormatBookkeeping2021; @levaviDiplomaticsNeoBabylonian2021]; Quillien found a change of format and layout in the textile accounts of the Ebabbar of Sippar in the same years as Pirngruber's Eanna inventories [@quillienDiachronicChangeTablet2021; @pirngruberDiplomaticsApproachEanna2021]. The administrative notes, the commonest form of the archive, are identified as "Note" by their operative phrases, chiefly *ina pāni* "at the disposal of" (396 of 1,620), *maḫir* "received" (359) and *našû* "has taken" (328); the *taḫsistu* memorandum is a different form. The notes became less wide in each large collection (Goucher College 0.70 to 0.74, Yale 0.70 to 0.75, Newell 0.70 to 0.74, Nies 0.69 to 0.73; 819 notes before the 560s, 348 after). A typical pair from one collection is GCCI 2, 4 (Nabopolassar year 12, 26 × 38 mm) and GCCI 1, 280 (Nabonidus year 10, 33 × 44 mm). Within small collections the VAE adds nothing to the ratio (Table S20).
-
-**Table S20.** Eanna, before against after the 560s, within small collections: the VAE adds nothing to the ratio [script 58].
-
-| Text form | Collections (before + after) | Tablets | Description | Balanced accuracy | Chance | p |
-|---|---|---|---|---|---|---|
-| Note | Claremont School of Theology 7+7; Hearst Museum of Anthropology 8+8; Spurlock Museum 11+11 | 52 | ratio | 0.65 | 0.50 | 0.035 |
-| Note | Claremont School of Theology 7+7; Hearst Museum of Anthropology 8+8; Spurlock Museum 11+11 | 52 | outline | 0.61 | 0.48 | 0.080 |
-| Note | Claremont School of Theology 7+7; Hearst Museum of Anthropology 8+8; Spurlock Museum 11+11 | 52 | VAE | 0.62 | 0.50 | 0.100 |
-| List | Free Library of Philadelphia 4+4; Hearst Museum of Anthropology 6+6; Vorderasiatisches Museum 5+5 | 30 | ratio | 0.76 | 0.53 | 0.010 |
-| List | Free Library of Philadelphia 4+4; Hearst Museum of Anthropology 6+6; Vorderasiatisches Museum 5+5 | 30 | outline | 0.71 | 0.49 | 0.010 |
-| List | Free Library of Philadelphia 4+4; Hearst Museum of Anthropology 6+6; Vorderasiatisches Museum 5+5 | 30 | VAE | 0.69 | 0.45 | 0.015 |
-
+**Moved from the main text.** In Eanna, from about 584 BCE the temple was run by royal officials rather than priests, and the kings pressed Eanna to follow the procedures of Esangila, as Nabonidus did soon after his accession, ordering offerings "as in Esangila and Ezida" (YOS 6, 10) [@kleberTempelUnd2008; @jursaOustingNurSins2018; @jursaUrukeanPriestsNeoBabylonian2019]. Diplomatic studies of the archive have linked format to function [@kleberTabletFormatBookkeeping2021; @levaviDiplomaticsNeoBabylonian2021]; Quillien found a change of format and layout in the textile accounts of the Ebabbar of Sippar in the same years as Pirngruber's Eanna inventories [@quillienDiachronicChangeTablet2021; @pirngruberDiplomaticsApproachEanna2021]. The administrative notes, the commonest form of the archive, are identified as "Note" by their operative phrases, chiefly *ina pāni* "at the disposal of" (396 of 1,620), *maḫir* "received" (359) and *našû* "has taken" (328); the *taḫsistu* memorandum is a different form. The notes became less wide in each large collection (Goucher College 0.70 to 0.74, Yale 0.70 to 0.75, Newell 0.70 to 0.74, Nies 0.69 to 0.73; 819 notes before the 560s, 348 after). A typical pair from one collection is GCCI 2, 4 (Nabopolassar year 12, 26 × 38 mm) and GCCI 1, 280 (Nabonidus year 10, 33 × 44 mm).
 
 ## S6.4 The VAE and what its dimensions measure
 
