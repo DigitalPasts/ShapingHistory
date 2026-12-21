@@ -1,0 +1,332 @@
+T1 ladder Ur III Umma site {'n': 119, 'cells': 1, 'groups': 13, 'r2': 0.3658, 'null': np.float64(0.1028), 'excess': np.float64(0.263), 'p': np.float64(0.0033)}
+T1 ladder Ur III Umma + record type {'n': 119, 'cells': 3, 'groups': 13, 'r2': 0.3586, 'null': np.float64(0.1281), 'excess': np.float64(0.2305), 'p': np.float64(0.0033)}
+T1 ladder Ur III Umma + year {'n': 119, 'cells': 12, 'groups': 13, 'r2': 0.3498, 'null': np.float64(0.1671), 'excess': np.float64(0.1827), 'p': np.float64(0.0033)}
+T1 ladder Ur III Puzriš-Dagan site {'n': 1338, 'cells': 1, 'groups': 14, 'r2': 0.2425, 'null': np.float64(0.0096), 'excess': np.float64(0.2329), 'p': np.float64(0.0033)}
+T1 ladder Ur III Puzriš-Dagan + record type {'n': 1338, 'cells': 5, 'groups': 14, 'r2': 0.2758, 'null': np.float64(0.0275), 'excess': np.float64(0.2483), 'p': np.float64(0.0033)}
+T1 ladder Ur III Puzriš-Dagan + year {'n': 1338, 'cells': 47, 'groups': 14, 'r2': 0.3114, 'null': np.float64(0.0986), 'excess': np.float64(0.2128), 'p': np.float64(0.0033)}
+T1 ladder Ur III Girsu site {'n': 25, 'cells': 1, 'groups': 4, 'r2': 0.3258, 'null': np.float64(0.1264), 'excess': np.float64(0.1994), 'p': np.float64(0.0033)}
+T1 ladder Ur III Girsu + record type {'n': 25, 'cells': 3, 'groups': 4, 'r2': 0.1312, 'null': np.float64(0.1424), 'excess': np.float64(-0.0112), 'p': np.float64(0.5648)}
+T1 ladder Ur III Girsu + year {'n': 25, 'cells': 3, 'groups': 4, 'r2': 0.1312, 'null': np.float64(0.1397), 'excess': np.float64(-0.0085), 'p': np.float64(0.515)}
+T1 ladder Ur III all site {'n': 1482, 'cells': 3, 'groups': 18, 'r2': 0.2612, 'null': np.float64(0.0207), 'excess': np.float64(0.2404), 'p': np.float64(0.0033)}
+T1 ladder Ur III all + record type {'n': 1482, 'cells': 11, 'groups': 18, 'r2': 0.2871, 'null': np.float64(0.0385), 'excess': np.float64(0.2486), 'p': np.float64(0.0033)}
+T1 ladder Ur III all + year {'n': 1482, 'cells': 62, 'groups': 18, 'r2': 0.3176, 'null': np.float64(0.1051), 'excess': np.float64(0.2126), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Umma site {'n': 629, 'cells': 1, 'groups': 20, 'r2': 0.2811, 'null': np.float64(0.0308), 'excess': np.float64(0.2503), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Umma + year {'n': 629, 'cells': 17, 'groups': 20, 'r2': 0.3397, 'null': np.float64(0.115), 'excess': np.float64(0.2247), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Umma + month {'n': 629, 'cells': 59, 'groups': 20, 'r2': 0.3782, 'null': np.float64(0.1831), 'excess': np.float64(0.1951), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Puzriš-Dagan site {'n': 2449, 'cells': 1, 'groups': 24, 'r2': 0.1846, 'null': np.float64(0.0095), 'excess': np.float64(0.1751), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Puzriš-Dagan + year {'n': 2449, 'cells': 23, 'groups': 24, 'r2': 0.2316, 'null': np.float64(0.0566), 'excess': np.float64(0.175), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Puzriš-Dagan + month {'n': 2449, 'cells': 138, 'groups': 24, 'r2': 0.2939, 'null': np.float64(0.1504), 'excess': np.float64(0.1434), 'p': np.float64(0.0033)}
+T1b ladder (no type) Ur III Girsu site {'n': 6, 'cells': 1, 'groups': 2, 'r2': 0.0601, 'null': np.float64(0.1992), 'excess': np.float64(-0.1391), 'p': np.float64(0.8106)}
+T1b ladder (no type) Ur III Girsu + year {'n': 6, 'cells': 1, 'groups': 2, 'r2': 0.0601, 'null': np.float64(0.198), 'excess': np.float64(-0.138), 'p': np.float64(0.7907)}
+T1b ladder (no type) Ur III Girsu + month {'n': 6, 'cells': 1, 'groups': 2, 'r2': 0.0601, 'null': np.float64(0.2076), 'excess': np.float64(-0.1475), 'p': np.float64(0.8206)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.063, 'null': np.float64(0.015), 'excess': np.float64(0.048), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.0868, 'null': np.float64(0.0143), 'excess': np.float64(0.0725), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.0966, 'null': np.float64(0.0145), 'excess': np.float64(0.0821), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.1179, 'null': np.float64(0.0127), 'excess': np.float64(0.1052), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.1583, 'null': np.float64(0.0129), 'excess': np.float64(0.1454), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.1909, 'null': np.float64(0.014), 'excess': np.float64(0.1769), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site {'n': 8550, 'cells': 7, 'groups': 45, 'r2': 0.2049, 'null': np.float64(0.0142), 'excess': np.float64(0.1907), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.1301, 'null': np.float64(0.0904), 'excess': np.float64(0.0397), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.146, 'null': np.float64(0.0896), 'excess': np.float64(0.0565), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.1446, 'null': np.float64(0.08), 'excess': np.float64(0.0647), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.2039, 'null': np.float64(0.0813), 'excess': np.float64(0.1226), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.2281, 'null': np.float64(0.0833), 'excess': np.float64(0.1448), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.2699, 'null': np.float64(0.0906), 'excess': np.float64(0.1793), 'p': np.float64(0.0033)}
+T2/T3 Ur III admin with mm site + year {'n': 4282, 'cells': 86, 'groups': 24, 'r2': 0.2834, 'null': np.float64(0.0912), 'excess': np.float64(0.1921), 'p': np.float64(0.0033)}
+Ur III museum medians, deviations from site median (log units):
+                                                                                           log_cat_hw  log_photo_hw  hw_gap  log_px_mm
+site         museum                                                                                                                  
+Girsu        Ashmolean Museum                                                                  0.033        -0.013   0.012     -0.258
+             Bible Lands Museum                                                                0.049         0.069   0.007      0.370
+             Birmingham Museums and Art Gallery                                                0.000         0.021   0.004     -0.091
+             Chester Beatty Library                                                           -0.069        -0.245  -0.041      0.211
+             College de France                                                                -0.015         0.000  -0.005     -0.009
+             Harvard Museum of the Ancient Near East                                          -0.004         0.004   0.000      0.000
+             Hearst Museum of Anthropology                                                     0.024         0.097   0.005     -0.303
+             Institute for the Study of Ancient Cultures West Asia & North Africa Museum       0.047         0.038  -0.008     -0.164
+             John Rylands Library                                                             -0.054        -0.037  -0.002      0.003
+             Kalamazoo Valley Museum                                                           0.000        -0.013   0.016      0.084
+             Kelsey Museum of Archaeology                                                     -0.034        -0.013  -0.009      0.006
+             Louvre Museum                                                                    -0.020        -0.075  -0.038      0.134
+             Montserrat Museum                                                                -0.131        -0.094   0.027     -0.012
+             Musées royaux d’Art et d’Histoire                                                 0.013         0.046   0.009      0.000
+             National Museums Scotland                                                        -0.039        -0.039  -0.014      0.297
+             New York Public Library                                                           0.065         0.096   0.023     -0.148
+             Special Collections and Archives                                                  0.364         0.415  -0.006     -0.265
+Irisagrig    New York Public Library                                                           0.039         0.050   0.010     -0.119
+             anonymous                                                                        -0.039        -0.050  -0.010      0.119
+Nippur       Ashmolean Museum                                                                  0.000         0.000   0.001      0.135
+             Department of Near Eastern Studies                                               -0.017        -0.026  -0.007     -0.019
+             Harvard Museum of the Ancient Near East                                           0.040         0.050   0.000     -0.043
+             Hearst Museum of Anthropology                                                     0.097         0.112   0.021      0.000
+             Kelsey Museum of Archaeology                                                     -0.056        -0.107  -0.010      0.215
+Puzriš-Dagan American University of Beirut Archaeological Museum                               0.162         0.154  -0.020     -0.216
+             Archaeological Research Collection                                                0.014        -0.009  -0.015     -0.033
+             Ashmolean Museum                                                                  0.002         0.000   0.007     -0.011
+             Bible Lands Museum                                                                0.002         0.009  -0.006      0.003
+             California Museum of Ancient Art                                                 -0.020        -0.018  -0.006      0.064
+             College de France                                                                -0.025        -0.009  -0.002      0.049
+             Fitzwilliam Museum                                                                0.127         0.227   0.044     -0.280
+             Harvard Museum of the Ancient Near East                                          -0.002         0.009   0.005      0.007
+             Hearst Museum of Anthropology                                                    -0.032        -0.040  -0.015      0.096
+             Institut Catholique                                                               0.004         0.009   0.004     -0.180
+             Institute for the Study of Ancient Cultures West Asia & North Africa Museum      -0.002        -0.018  -0.013      0.104
+             John Rylands Library                                                             -0.007        -0.018  -0.007      0.048
+             Johns Hopkins University                                                          0.057         0.034   0.011     -0.214
+             Kalamazoo Valley Museum                                                           0.141         0.150   0.012     -0.194
+             Kelsey Museum of Archaeology                                                      0.040         0.026  -0.006     -0.102
+             Laurent Hebenstreit collection                                                   -0.025        -0.027   0.012     -0.024
+             Library of Congress                                                               0.258         0.448   0.072     -0.341
+             Los Angeles Unified School District                                               0.024         0.004   0.059     -0.051
+             Montserrat Museum                                                                 0.027         0.017  -0.000     -0.090
+             Museo di Antichità di Torino                                                     -0.007        -0.027  -0.015      0.180
+             Museum of Art and Archaeology                                                     0.007         0.000  -0.013     -0.089
+             Musées royaux d’Art et d’Histoire                                                 0.000        -0.009  -0.006      0.029
+             National Museums Scotland                                                        -0.034        -0.082  -0.043      0.267
+             New York Public Library                                                          -0.002         0.009   0.005      0.000
+             Peabody Essex Museum                                                             -0.014        -0.027   0.000      0.060
+             Special Collections                                                              -0.025        -0.009   0.009      0.058
+             Special Collections and Archives                                                  0.062         0.034   0.004     -0.113
+             Williams College Museum of Art                                                   -0.011         0.376   0.110      0.493
+             anonymous                                                                        -0.030        -0.036   0.000      0.667
+Umma         ?                                                                                -0.032        -0.002   0.032      0.969
+             American University of Beirut Archaeological Museum                              -0.041        -0.049  -0.008      0.001
+             Archaeological Research Collection                                                0.004         0.011   0.004     -0.100
+             Ashmolean Museum                                                                  0.015         0.020   0.008     -0.001
+             Badè Museum of Biblical Archaeology                                              -0.031        -0.044  -0.016      0.055
+             Bible Lands Museum                                                                0.011         0.098   0.005      0.055
+             Birmingham Museums and Art Gallery                                                0.036         0.029  -0.002     -0.029
+             Clinton Historical Society                                                        0.066         0.064   0.017     -0.139
+             Colgate University Libraries                                                     -0.020        -0.063  -0.032      0.290
+             College de France                                                                 0.162         0.177   0.007     -0.329
+             Department of Near Eastern Studies                                                0.042         0.011   0.008     -0.151
+             Fitzwilliam Museum                                                                0.042         0.055   0.008     -0.075
+             Fowler Museum of Cultural History                                                -0.066        -0.054  -0.009     -0.034
+             Harvard Art Museum / Arthur M. Sackler Museum                                    -0.046        -0.044  -0.011     -0.029
+             Harvard Museum of the Ancient Near East                                           0.035         0.047   0.007      0.267
+             Hearst Museum of Anthropology                                                    -0.009        -0.007  -0.006      0.024
+             Institut Catholique                                                              -0.062        -0.063  -0.000     -0.096
+             Institute for the Study of Ancient Cultures West Asia & North Africa Museum      -0.065        -0.044   0.003      0.028
+             Institute of Oriental Studies                                                     0.115         0.106   0.001     -0.123
+             John Rylands Library                                                             -0.021        -0.035  -0.010      0.155
+             Johns Hopkins University                                                         -0.009        -0.011  -0.017      0.167
+             Kalamazoo Valley Museum                                                           0.059         0.098   0.001      0.013
+             Kelsey Museum of Archaeology                                                     -0.015        -0.011  -0.001     -0.006
+             Land Berlin                                                                       0.526         0.468  -0.015     -0.779
+             Laurent Hebenstreit collection                                                   -0.011        -0.012  -0.007     -0.153
+             Library of Congress                                                               0.366        -0.007  -0.036     -0.587
+             Los Angeles Unified School District                                              -0.091        -0.021   0.035      0.033
+             Montserrat Museum                                                                -0.039        -0.035   0.006     -0.015
+             Museo di Antichità di Torino                                                     -0.004        -0.007   0.000      0.091
+             Museum of Art and Archaeology                                                    -0.032        -0.016  -0.005      0.076
+             Musées royaux d’Art et d’Histoire                                                 0.058         0.072   0.000     -0.054
+             National Museums Scotland                                                         0.007        -0.007  -0.018      0.158
+             New York Public Library                                                          -0.004        -0.007   0.007     -0.012
+             Peabody Essex Museum                                                              0.042         0.042   0.014     -0.033
+             Schøyen Collection                                                                0.207         0.240   0.030     -0.522
+             Special Collections                                                               0.006         0.057   0.015     -0.090
+             Special Collections and Archives                                                  0.046         0.029  -0.004      0.174
+             University of Mississippi Museum                                                  0.055         0.038  -0.001      0.065
+             Università Pontificia Salesiana                                                  -0.041        -0.063  -0.003      0.087
+             Williams College Museum of Art                                                   -0.062         0.597   0.646      1.001
+             World Museum Liverpool                                                            0.063         0.055  -0.012      0.339
+             anonymous                                                                        -0.024         0.002  -0.036      0.349
+uncertain    Archaeological Research Collection                                               -0.088        -0.111   0.001     -0.123
+             Ashmolean Museum                                                                  0.121         0.124   0.010     -0.077
+             Birmingham Museums and Art Gallery                                                0.079         0.043  -0.006     -0.082
+             College de France                                                                 0.071         0.060  -0.003     -0.012
+             Department of Near Eastern Studies                                                0.066         0.060  -0.005      0.042
+             Harvard Museum of the Ancient Near East                                          -0.007        -0.017   0.002      0.115
+             Institut Catholique                                                               0.004        -0.026  -0.011     -0.209
+             John Rylands Library                                                             -0.021         0.017  -0.001      0.038
+             Kelsey Museum of Archaeology                                                      0.051         0.026   0.003     -0.045
+             Montserrat Museum                                                                -0.121        -0.121   0.025      0.036
+             Musées royaux d’Art et d’Histoire                                                -0.027        -0.050  -0.009      0.012
+             Peabody Essex Museum                                                             -0.004        -0.026   0.002      0.096
+             Schøyen Collection                                                                0.208         0.227   0.010     -0.236
+             Special Collections                                                              -0.008        -0.026  -0.007      0.319
+unknown      Department of Near Eastern Studies                                               -0.005        -0.031  -0.003     -0.042
+             Fowler Museum of Cultural History                                                -0.051        -0.139  -0.005     -0.054
+             Harvard Museum of the Ancient Near East                                           0.005        -0.048   0.009      0.011
+             Hearst Museum of Anthropology                                                     0.062         0.043   0.003     -0.092
+             John Rylands Library                                                              0.023         0.031   0.028      0.527
+             Kelsey Museum of Archaeology                                                     -0.108         0.269  -0.008      0.617
+             National Museums Scotland                                                         0.029        -0.031  -0.005      0.164
+             anonymous                                                                        -0.037         0.147   0.025     -0.011
+weighted SD of museum medians around site median log_cat_hw 0.0397
+weighted SD of museum medians around site median log_photo_hw 0.0484
+weighted SD of museum medians around site median hw_gap 0.0174
+weighted corr cat vs photo museum deviations 0.77
+corr(museum dev catalogue h/w, museum dev photo h/w)= 0.618  SD cat 0.091  SD gap 0.063
+T3b resolution vs VAE inside museum x site x year (after mm h/w and size) mean |r| over 12 codes {'n': 3416, 'r2': 0.0114, 'excess': nan}
+T3c imaging covariates Ur III admin site x year {'n': 13106, 'cells': 128, 'groups': 58, 'r2': 0.2376, 'null': np.float64(0.0785), 'excess': np.float64(0.1591), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site x year {'n': 13106, 'cells': 128, 'groups': 58, 'r2': 0.2556, 'null': np.float64(0.0839), 'excess': np.float64(0.1718), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site x year {'n': 13106, 'cells': 128, 'groups': 58, 'r2': 0.2317, 'null': np.float64(0.0842), 'excess': np.float64(0.1475), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site x year {'n': 13105, 'cells': 128, 'groups': 58, 'r2': 0.2359, 'null': np.float64(0.0842), 'excess': np.float64(0.1518), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site {'n': 25758, 'cells': 9, 'groups': 111, 'r2': 0.1885, 'null': np.float64(0.0113), 'excess': np.float64(0.1772), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site {'n': 25758, 'cells': 9, 'groups': 111, 'r2': 0.1709, 'null': np.float64(0.012), 'excess': np.float64(0.1588), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site {'n': 25758, 'cells': 9, 'groups': 111, 'r2': 0.151, 'null': np.float64(0.012), 'excess': np.float64(0.1389), 'p': np.float64(0.0033)}
+T3c imaging covariates Ur III admin site {'n': 25757, 'cells': 9, 'groups': 111, 'r2': 0.1476, 'null': np.float64(0.0119), 'excess': np.float64(0.1358), 'p': np.float64(0.0033)}
+T3c imaging covariates Old Babylonian site x genre {'n': 13915, 'cells': 55, 'groups': 58, 'r2': 0.1245, 'null': np.float64(0.0175), 'excess': np.float64(0.107), 'p': np.float64(0.0033)}
+T3c imaging covariates Old Babylonian site x genre {'n': 13915, 'cells': 55, 'groups': 58, 'r2': 0.1056, 'null': np.float64(0.0152), 'excess': np.float64(0.0905), 'p': np.float64(0.0033)}
+T3c imaging covariates Old Babylonian site x genre {'n': 13915, 'cells': 55, 'groups': 58, 'r2': 0.0747, 'null': np.float64(0.015), 'excess': np.float64(0.0597), 'p': np.float64(0.0033)}
+T3c imaging covariates Old Babylonian site x genre {'n': 13911, 'cells': 55, 'groups': 58, 'r2': 0.0658, 'null': np.float64(0.0148), 'excess': np.float64(0.051), 'p': np.float64(0.0033)}
+T3c imaging covariates Neo-Babylonian site x genre {'n': 3364, 'cells': 19, 'groups': 30, 'r2': 0.2035, 'null': np.float64(0.0173), 'excess': np.float64(0.1862), 'p': np.float64(0.0033)}
+T3c imaging covariates Neo-Babylonian site x genre {'n': 3364, 'cells': 19, 'groups': 30, 'r2': 0.1254, 'null': np.float64(0.0165), 'excess': np.float64(0.1089), 'p': np.float64(0.0033)}
+T3c imaging covariates Neo-Babylonian site x genre {'n': 3364, 'cells': 19, 'groups': 30, 'r2': 0.0802, 'null': np.float64(0.0166), 'excess': np.float64(0.0636), 'p': np.float64(0.0033)}
+T3c imaging covariates Neo-Babylonian site x genre {'n': 3317, 'cells': 19, 'groups': 30, 'r2': 0.0719, 'null': np.float64(0.0167), 'excess': np.float64(0.0552), 'p': np.float64(0.0033)}
+T4 lots inside one museum Neo-Assyrian Nineveh British Museum (cells: genre) {'n': 21265, 'cells': 11, 'groups': 21, 'r2': 0.0603, 'null': np.float64(0.0055), 'excess': np.float64(0.0548), 'p': np.float64(0.0033)}
+T4 lots inside one museum Neo-Assyrian Nineveh British Museum (cells: genre, damage tertile) {'n': 21053, 'cells': 33, 'groups': 20, 'r2': 0.064, 'null': np.float64(0.0096), 'excess': np.float64(0.0544), 'p': np.float64(0.0033)}
+T4 lots inside one museum Old Babylonian Nippur Penn Museum (cells: genre) {'n': 6095, 'cells': 12, 'groups': 10, 'r2': 0.0334, 'null': np.float64(0.0088), 'excess': np.float64(0.0246), 'p': np.float64(0.0033)}
+T4 lots inside one museum Old Babylonian Nippur Penn Museum (cells: genre, damage tertile) {'n': 6017, 'cells': 31, 'groups': 10, 'r2': 0.0395, 'null': np.float64(0.0185), 'excess': np.float64(0.021), 'p': np.float64(0.0033)}
+T4 lots inside one museum Ur III Nippur Penn Museum (cells: genre) {'n': 1084, 'cells': 4, 'groups': 7, 'r2': 0.0692, 'null': np.float64(0.0105), 'excess': np.float64(0.0587), 'p': np.float64(0.0033)}
+T4 lots inside one museum Ur III Nippur Penn Museum (cells: genre, damage tertile) {'n': 1062, 'cells': 7, 'groups': 7, 'r2': 0.0615, 'null': np.float64(0.021), 'excess': np.float64(0.0405), 'p': np.float64(0.0033)}
+T4 lots inside one museum Old Babylonian Sippar-Yahrurum British Museum (cells: genre) {'n': 27, 'cells': 1, 'groups': 6, 'r2': 0.178, 'null': np.float64(0.1924), 'excess': np.float64(-0.0144), 'p': np.float64(0.6445)}
+T4 lots inside one museum Old Babylonian Sippar-Yahrurum British Museum (cells: genre, damage tertile) {'n': 9, 'cells': 1, 'groups': 3, 'r2': 0.2236, 'null': np.float64(0.2488), 'excess': np.float64(-0.0252), 'p': np.float64(0.588)}
+T4 lots inside one museum Middle Babylonian Nippur Penn Museum (cells: genre) {'n': 4485, 'cells': 6, 'groups': 6, 'r2': 0.0248, 'null': np.float64(0.0051), 'excess': np.float64(0.0197), 'p': np.float64(0.0033)}
+T4 lots inside one museum Middle Babylonian Nippur Penn Museum (cells: genre, damage tertile) {'n': 4435, 'cells': 18, 'groups': 6, 'r2': 0.0261, 'null': np.float64(0.0079), 'excess': np.float64(0.0182), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III State Hermitage Museum (cells: site x year) {'n': 738, 'cells': 34, 'groups': 7, 'r2': 0.29, 'null': np.float64(0.0973), 'excess': np.float64(0.1927), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III State Hermitage Museum (cells: site x year) {'n': 738, 'cells': 34, 'groups': 7, 'r2': 0.1047, 'null': np.float64(0.0784), 'excess': np.float64(0.0262), 'p': np.float64(0.0166)}
+T4 inventory blocks inside one museum Ur III State Hermitage Museum (cells: site x year) {'n': 738, 'cells': 34, 'groups': 7, 'r2': 0.2857, 'null': np.float64(0.0983), 'excess': np.float64(0.1873), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III State Hermitage Museum (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Siegfried H. Horn Museum (cells: site x year) {'n': 952, 'cells': 27, 'groups': 6, 'r2': 0.2, 'null': np.float64(0.0862), 'excess': np.float64(0.1138), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Siegfried H. Horn Museum (cells: site x year) {'n': 952, 'cells': 27, 'groups': 6, 'r2': 0.2531, 'null': np.float64(0.0809), 'excess': np.float64(0.1721), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Siegfried H. Horn Museum (cells: site x year) {'n': 952, 'cells': 27, 'groups': 6, 'r2': 0.1562, 'null': np.float64(0.0844), 'excess': np.float64(0.0718), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Siegfried H. Horn Museum (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Harvard Museum of the Ancient Near East (cells: site x year) {'n': 776, 'cells': 37, 'groups': 9, 'r2': 0.0819, 'null': np.float64(0.0525), 'excess': np.float64(0.0294), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Harvard Museum of the Ancient Near East (cells: site x year) {'n': 776, 'cells': 37, 'groups': 9, 'r2': 0.1124, 'null': np.float64(0.0581), 'excess': np.float64(0.0543), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Harvard Museum of the Ancient Near East (cells: site x year) {'n': 776, 'cells': 37, 'groups': 9, 'r2': 0.0794, 'null': np.float64(0.0545), 'excess': np.float64(0.0249), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Harvard Museum of the Ancient Near East (cells: site x year) {'n': 757, 'cells': 37, 'groups': 9, 'r2': 0.0778, 'null': np.float64(0.0496), 'excess': np.float64(0.0282), 'p': np.float64(0.0465)}
+T4 inventory blocks inside one museum Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year) {'n': 837, 'cells': 19, 'groups': 8, 'r2': 0.1433, 'null': np.float64(0.0813), 'excess': np.float64(0.062), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year) {'n': 837, 'cells': 19, 'groups': 8, 'r2': 0.1446, 'null': np.float64(0.0719), 'excess': np.float64(0.0727), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year) {'n': 837, 'cells': 19, 'groups': 8, 'r2': 0.1304, 'null': np.float64(0.0825), 'excess': np.float64(0.0479), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year) {'n': 823, 'cells': 18, 'groups': 8, 'r2': 0.1134, 'null': np.float64(0.0835), 'excess': np.float64(0.0299), 'p': np.float64(0.0266)}
+T4 inventory blocks inside one museum Ur III Princeton Theological Seminary (cells: site x year) {'n': 475, 'cells': 25, 'groups': 3, 'r2': 0.1543, 'null': np.float64(0.0807), 'excess': np.float64(0.0736), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Princeton Theological Seminary (cells: site x year) {'n': 475, 'cells': 25, 'groups': 3, 'r2': 0.1636, 'null': np.float64(0.0833), 'excess': np.float64(0.0803), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Princeton Theological Seminary (cells: site x year) {'n': 475, 'cells': 25, 'groups': 3, 'r2': 0.1126, 'null': np.float64(0.0771), 'excess': np.float64(0.0355), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III Princeton Theological Seminary (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Spurlock Museum (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Spurlock Museum (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Spurlock Museum (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Spurlock Museum (cells: site x year) {'n': 0}
+T4 inventory blocks inside one museum Ur III Ashmolean Museum (cells: site x year) {'n': 79, 'cells': 8, 'groups': 6, 'r2': 0.2096, 'null': np.float64(0.1565), 'excess': np.float64(0.0531), 'p': np.float64(0.0598)}
+T4 inventory blocks inside one museum Ur III Ashmolean Museum (cells: site x year) {'n': 79, 'cells': 8, 'groups': 6, 'r2': 0.203, 'null': np.float64(0.1535), 'excess': np.float64(0.0496), 'p': np.float64(0.0797)}
+T4 inventory blocks inside one museum Ur III Ashmolean Museum (cells: site x year) {'n': 79, 'cells': 8, 'groups': 6, 'r2': 0.1881, 'null': np.float64(0.1574), 'excess': np.float64(0.0306), 'p': np.float64(0.1395)}
+T4 inventory blocks inside one museum Ur III Ashmolean Museum (cells: site x year) {'n': 44, 'cells': 5, 'groups': 4, 'r2': 0.3068, 'null': np.float64(0.1334), 'excess': np.float64(0.1734), 'p': np.float64(0.0365)}
+T4 inventory blocks inside one museum Ur III John Rylands Library (cells: site x year) {'n': 24, 'cells': 1, 'groups': 2, 'r2': 0.0683, 'null': np.float64(0.0444), 'excess': np.float64(0.0239), 'p': np.float64(0.1329)}
+T4 inventory blocks inside one museum Ur III John Rylands Library (cells: site x year) {'n': 24, 'cells': 1, 'groups': 2, 'r2': nan, 'null': np.float64(nan), 'excess': np.float64(nan), 'p': np.float64(0.0033)}
+T4 inventory blocks inside one museum Ur III John Rylands Library (cells: site x year) {'n': 24, 'cells': 1, 'groups': 2, 'r2': 0.0764, 'null': np.float64(0.0431), 'excess': np.float64(0.0333), 'p': np.float64(0.103)}
+T4 inventory blocks inside one museum Ur III John Rylands Library (cells: site x year) {'n': 0}
+T4 yardstick: museums Ur III Umma (cells: genre) {'n': 9636, 'cells': 4, 'groups': 93, 'r2': 0.2179, 'null': np.float64(0.0111), 'excess': np.float64(0.2068), 'p': np.float64(0.0033)}
+T4 yardstick: museums Ur III Puzriš-Dagan (cells: genre) {'n': 8245, 'cells': 2, 'groups': 77, 'r2': 0.1956, 'null': np.float64(0.0094), 'excess': np.float64(0.1863), 'p': np.float64(0.0033)}
+T4 yardstick: museums Old Babylonian Nippur (cells: genre) {'n': 6286, 'cells': 8, 'groups': 8, 'r2': 0.0569, 'null': np.float64(0.0036), 'excess': np.float64(0.0533), 'p': np.float64(0.0033)}
+T4 yardstick: museums Old Babylonian Sippar-Yahrurum (cells: genre) {'n': 447, 'cells': 3, 'groups': 10, 'r2': 0.0896, 'null': np.float64(0.0299), 'excess': np.float64(0.0597), 'p': np.float64(0.0033)}
+T5 OB Archibab archives site {'n': 134, 'cells': 3, 'groups': 5, 'r2': 0.1815, 'null': np.float64(0.042), 'excess': np.float64(0.1394), 'p': np.float64(0.0033)}
+T5 OB Archibab archives + document type {'n': 134, 'cells': 6, 'groups': 5, 'r2': 0.1851, 'null': np.float64(0.0958), 'excess': np.float64(0.0894), 'p': np.float64(0.0033)}
+T5 OB Archibab archives + archive {'n': 134, 'cells': 6, 'groups': 5, 'r2': 0.1851, 'null': np.float64(0.0969), 'excess': np.float64(0.0882), 'p': np.float64(0.0033)}
+T5b OB Archibab all typed site {'n': 1237, 'cells': 9, 'groups': 21, 'r2': 0.1836, 'null': np.float64(0.029), 'excess': np.float64(0.1546), 'p': np.float64(0.0033)}
+T5b OB Archibab all typed + document type {'n': 1237, 'cells': 43, 'groups': 21, 'r2': 0.2124, 'null': np.float64(0.0729), 'excess': np.float64(0.1395), 'p': np.float64(0.0033)}
+                                                                          test                                                                                                    level      n  cells  groups      r2    null  excess       p                                  feature
+0                                                        T1 ladder Ur III Umma                                                                                                     site    119    1.0    13.0  0.3658  0.1028  0.2630  0.0033                                      NaN
+1                                                        T1 ladder Ur III Umma                                                                                            + record type    119    3.0    13.0  0.3586  0.1281  0.2305  0.0033                                      NaN
+2                                                        T1 ladder Ur III Umma                                                                                                   + year    119   12.0    13.0  0.3498  0.1671  0.1827  0.0033                                      NaN
+3                                                T1 ladder Ur III Puzriš-Dagan                                                                                                     site   1338    1.0    14.0  0.2425  0.0096  0.2329  0.0033                                      NaN
+4                                                T1 ladder Ur III Puzriš-Dagan                                                                                            + record type   1338    5.0    14.0  0.2758  0.0275  0.2483  0.0033                                      NaN
+5                                                T1 ladder Ur III Puzriš-Dagan                                                                                                   + year   1338   47.0    14.0  0.3114  0.0986  0.2128  0.0033                                      NaN
+6                                                       T1 ladder Ur III Girsu                                                                                                     site     25    1.0     4.0  0.3258  0.1264  0.1994  0.0033                                      NaN
+7                                                       T1 ladder Ur III Girsu                                                                                            + record type     25    3.0     4.0  0.1312  0.1424 -0.0112  0.5648                                      NaN
+8                                                       T1 ladder Ur III Girsu                                                                                                   + year     25    3.0     4.0  0.1312  0.1397 -0.0085  0.5150                                      NaN
+9                                                         T1 ladder Ur III all                                                                                                     site   1482    3.0    18.0  0.2612  0.0207  0.2404  0.0033                                      NaN
+10                                                        T1 ladder Ur III all                                                                                            + record type   1482   11.0    18.0  0.2871  0.0385  0.2486  0.0033                                      NaN
+11                                                        T1 ladder Ur III all                                                                                                   + year   1482   62.0    18.0  0.3176  0.1051  0.2126  0.0033                                      NaN
+12                                            T1b ladder (no type) Ur III Umma                                                                                                     site    629    1.0    20.0  0.2811  0.0308  0.2503  0.0033                                      NaN
+13                                            T1b ladder (no type) Ur III Umma                                                                                                   + year    629   17.0    20.0  0.3397  0.1150  0.2247  0.0033                                      NaN
+14                                            T1b ladder (no type) Ur III Umma                                                                                                  + month    629   59.0    20.0  0.3782  0.1831  0.1951  0.0033                                      NaN
+15                                    T1b ladder (no type) Ur III Puzriš-Dagan                                                                                                     site   2449    1.0    24.0  0.1846  0.0095  0.1751  0.0033                                      NaN
+16                                    T1b ladder (no type) Ur III Puzriš-Dagan                                                                                                   + year   2449   23.0    24.0  0.2316  0.0566  0.1750  0.0033                                      NaN
+17                                    T1b ladder (no type) Ur III Puzriš-Dagan                                                                                                  + month   2449  138.0    24.0  0.2939  0.1504  0.1434  0.0033                                      NaN
+18                                           T1b ladder (no type) Ur III Girsu                                                                                                     site      6    1.0     2.0  0.0601  0.1992 -0.1391  0.8106                                      NaN
+19                                           T1b ladder (no type) Ur III Girsu                                                                                                   + year      6    1.0     2.0  0.0601  0.1980 -0.1380  0.7907                                      NaN
+20                                           T1b ladder (no type) Ur III Girsu                                                                                                  + month      6    1.0     2.0  0.0601  0.2076 -0.1475  0.8206                                      NaN
+21                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.0630  0.0150  0.0480  0.0033             catalogue h/w (mm, no photo)
+22                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.0868  0.0143  0.0725  0.0033                                photo h/w
+23                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.0966  0.0145  0.0821  0.0033      photo minus catalogue h/w (imaging)
+24                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.1179  0.0127  0.1052  0.0033                      catalogue size (mm)
+25                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.1583  0.0129  0.1454  0.0033                  pixels per mm (imaging)
+26                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.1909  0.0140  0.1769  0.0033                                VAE codes
+27                                                  T2/T3 Ur III admin with mm                                                                                                     site   8550    7.0    45.0  0.2049  0.0142  0.1907  0.0033             VAE codes adjusted for px/mm
+28                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.1301  0.0904  0.0397  0.0033             catalogue h/w (mm, no photo)
+29                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.1460  0.0896  0.0565  0.0033                                photo h/w
+30                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.1446  0.0800  0.0647  0.0033      photo minus catalogue h/w (imaging)
+31                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.2039  0.0813  0.1226  0.0033                      catalogue size (mm)
+32                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.2281  0.0833  0.1448  0.0033                  pixels per mm (imaging)
+33                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.2699  0.0906  0.1793  0.0033                                VAE codes
+34                                                  T2/T3 Ur III admin with mm                                                                                              site + year   4282   86.0    24.0  0.2834  0.0912  0.1921  0.0033             VAE codes adjusted for px/mm
+35   T3b resolution vs VAE inside museum x site x year (after mm h/w and size)                                                                                   mean |r| over 12 codes   3416    NaN     NaN  0.0114     NaN     NaN     NaN                            max |r| 0.177
+36                                         T3c imaging covariates Ur III admin                                                                                              site x year  13106  128.0    58.0  0.2376  0.0785  0.1591  0.0033            imaging covariates themselves
+37                                         T3c imaging covariates Ur III admin                                                                                              site x year  13106  128.0    58.0  0.2556  0.0839  0.1718  0.0033                                VAE codes
+38                                         T3c imaging covariates Ur III admin                                                                                              site x year  13106  128.0    58.0  0.2317  0.0842  0.1475  0.0033           VAE codes adjusted for imaging
+39                                         T3c imaging covariates Ur III admin                                                                                              site x year  13105  128.0    58.0  0.2359  0.0842  0.1518  0.0033  VAE codes adjusted for imaging + damage
+40                                         T3c imaging covariates Ur III admin                                                                                                     site  25758    9.0   111.0  0.1885  0.0113  0.1772  0.0033            imaging covariates themselves
+41                                         T3c imaging covariates Ur III admin                                                                                                     site  25758    9.0   111.0  0.1709  0.0120  0.1588  0.0033                                VAE codes
+42                                         T3c imaging covariates Ur III admin                                                                                                     site  25758    9.0   111.0  0.1510  0.0120  0.1389  0.0033           VAE codes adjusted for imaging
+43                                         T3c imaging covariates Ur III admin                                                                                                     site  25757    9.0   111.0  0.1476  0.0119  0.1358  0.0033  VAE codes adjusted for imaging + damage
+44                                       T3c imaging covariates Old Babylonian                                                                                             site x genre  13915   55.0    58.0  0.1245  0.0175  0.1070  0.0033            imaging covariates themselves
+45                                       T3c imaging covariates Old Babylonian                                                                                             site x genre  13915   55.0    58.0  0.1056  0.0152  0.0905  0.0033                                VAE codes
+46                                       T3c imaging covariates Old Babylonian                                                                                             site x genre  13915   55.0    58.0  0.0747  0.0150  0.0597  0.0033           VAE codes adjusted for imaging
+47                                       T3c imaging covariates Old Babylonian                                                                                             site x genre  13911   55.0    58.0  0.0658  0.0148  0.0510  0.0033  VAE codes adjusted for imaging + damage
+48                                       T3c imaging covariates Neo-Babylonian                                                                                             site x genre   3364   19.0    30.0  0.2035  0.0173  0.1862  0.0033            imaging covariates themselves
+49                                       T3c imaging covariates Neo-Babylonian                                                                                             site x genre   3364   19.0    30.0  0.1254  0.0165  0.1089  0.0033                                VAE codes
+50                                       T3c imaging covariates Neo-Babylonian                                                                                             site x genre   3364   19.0    30.0  0.0802  0.0166  0.0636  0.0033           VAE codes adjusted for imaging
+51                                       T3c imaging covariates Neo-Babylonian                                                                                             site x genre   3317   19.0    30.0  0.0719  0.0167  0.0552  0.0033  VAE codes adjusted for imaging + damage
+52                                                   T4 lots inside one museum                                                       Neo-Assyrian Nineveh British Museum (cells: genre)  21265   11.0    21.0  0.0603  0.0055  0.0548  0.0033                                      NaN
+53                                                   T4 lots inside one museum                                       Neo-Assyrian Nineveh British Museum (cells: genre, damage tertile)  21053   33.0    20.0  0.0640  0.0096  0.0544  0.0033                                      NaN
+54                                                   T4 lots inside one museum                                                         Old Babylonian Nippur Penn Museum (cells: genre)   6095   12.0    10.0  0.0334  0.0088  0.0246  0.0033                                      NaN
+55                                                   T4 lots inside one museum                                         Old Babylonian Nippur Penn Museum (cells: genre, damage tertile)   6017   31.0    10.0  0.0395  0.0185  0.0210  0.0033                                      NaN
+56                                                   T4 lots inside one museum                                                                 Ur III Nippur Penn Museum (cells: genre)   1084    4.0     7.0  0.0692  0.0105  0.0587  0.0033                                      NaN
+57                                                   T4 lots inside one museum                                                 Ur III Nippur Penn Museum (cells: genre, damage tertile)   1062    7.0     7.0  0.0615  0.0210  0.0405  0.0033                                      NaN
+58                                                   T4 lots inside one museum                                             Old Babylonian Sippar-Yahrurum British Museum (cells: genre)     27    1.0     6.0  0.1780  0.1924 -0.0144  0.6445                                      NaN
+59                                                   T4 lots inside one museum                             Old Babylonian Sippar-Yahrurum British Museum (cells: genre, damage tertile)      9    1.0     3.0  0.2236  0.2488 -0.0252  0.5880                                      NaN
+60                                                   T4 lots inside one museum                                                      Middle Babylonian Nippur Penn Museum (cells: genre)   4485    6.0     6.0  0.0248  0.0051  0.0197  0.0033                                      NaN
+61                                                   T4 lots inside one museum                                      Middle Babylonian Nippur Penn Museum (cells: genre, damage tertile)   4435   18.0     6.0  0.0261  0.0079  0.0182  0.0033                                      NaN
+62                                       T4 inventory blocks inside one museum                                                       Ur III State Hermitage Museum (cells: site x year)    738   34.0     7.0  0.2900  0.0973  0.1927  0.0033                                VAE codes
+63                                       T4 inventory blocks inside one museum                                                       Ur III State Hermitage Museum (cells: site x year)    738   34.0     7.0  0.1047  0.0784  0.0262  0.0166                       imaging covariates
+64                                       T4 inventory blocks inside one museum                                                       Ur III State Hermitage Museum (cells: site x year)    738   34.0     7.0  0.2857  0.0983  0.1873  0.0033                 VAE adjusted for imaging
+65                                       T4 inventory blocks inside one museum                                                       Ur III State Hermitage Museum (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                       catalogue h/w (mm)
+66                                       T4 inventory blocks inside one museum                                                     Ur III Siegfried H. Horn Museum (cells: site x year)    952   27.0     6.0  0.2000  0.0862  0.1138  0.0033                                VAE codes
+67                                       T4 inventory blocks inside one museum                                                     Ur III Siegfried H. Horn Museum (cells: site x year)    952   27.0     6.0  0.2531  0.0809  0.1721  0.0033                       imaging covariates
+68                                       T4 inventory blocks inside one museum                                                     Ur III Siegfried H. Horn Museum (cells: site x year)    952   27.0     6.0  0.1562  0.0844  0.0718  0.0033                 VAE adjusted for imaging
+69                                       T4 inventory blocks inside one museum                                                     Ur III Siegfried H. Horn Museum (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                       catalogue h/w (mm)
+70                                       T4 inventory blocks inside one museum                                      Ur III Harvard Museum of the Ancient Near East (cells: site x year)    776   37.0     9.0  0.0819  0.0525  0.0294  0.0033                                VAE codes
+71                                       T4 inventory blocks inside one museum                                      Ur III Harvard Museum of the Ancient Near East (cells: site x year)    776   37.0     9.0  0.1124  0.0581  0.0543  0.0033                       imaging covariates
+72                                       T4 inventory blocks inside one museum                                      Ur III Harvard Museum of the Ancient Near East (cells: site x year)    776   37.0     9.0  0.0794  0.0545  0.0249  0.0033                 VAE adjusted for imaging
+73                                       T4 inventory blocks inside one museum                                      Ur III Harvard Museum of the Ancient Near East (cells: site x year)    757   37.0     9.0  0.0778  0.0496  0.0282  0.0465                       catalogue h/w (mm)
+74                                       T4 inventory blocks inside one museum  Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year)    837   19.0     8.0  0.1433  0.0813  0.0620  0.0033                                VAE codes
+75                                       T4 inventory blocks inside one museum  Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year)    837   19.0     8.0  0.1446  0.0719  0.0727  0.0033                       imaging covariates
+76                                       T4 inventory blocks inside one museum  Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year)    837   19.0     8.0  0.1304  0.0825  0.0479  0.0033                 VAE adjusted for imaging
+77                                       T4 inventory blocks inside one museum  Ur III Institute for the Study of Ancient Cultures West Asia & North Africa Museum (cells: site x year)    823   18.0     8.0  0.1134  0.0835  0.0299  0.0266                       catalogue h/w (mm)
+78                                       T4 inventory blocks inside one museum                                               Ur III Princeton Theological Seminary (cells: site x year)    475   25.0     3.0  0.1543  0.0807  0.0736  0.0033                                VAE codes
+79                                       T4 inventory blocks inside one museum                                               Ur III Princeton Theological Seminary (cells: site x year)    475   25.0     3.0  0.1636  0.0833  0.0803  0.0033                       imaging covariates
+80                                       T4 inventory blocks inside one museum                                               Ur III Princeton Theological Seminary (cells: site x year)    475   25.0     3.0  0.1126  0.0771  0.0355  0.0033                 VAE adjusted for imaging
+81                                       T4 inventory blocks inside one museum                                               Ur III Princeton Theological Seminary (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                       catalogue h/w (mm)
+82                                       T4 inventory blocks inside one museum                                                              Ur III Spurlock Museum (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                                VAE codes
+83                                       T4 inventory blocks inside one museum                                                              Ur III Spurlock Museum (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                       imaging covariates
+84                                       T4 inventory blocks inside one museum                                                              Ur III Spurlock Museum (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                 VAE adjusted for imaging
+85                                       T4 inventory blocks inside one museum                                                              Ur III Spurlock Museum (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                       catalogue h/w (mm)
+86                                       T4 inventory blocks inside one museum                                                             Ur III Ashmolean Museum (cells: site x year)     79    8.0     6.0  0.2096  0.1565  0.0531  0.0598                                VAE codes
+87                                       T4 inventory blocks inside one museum                                                             Ur III Ashmolean Museum (cells: site x year)     79    8.0     6.0  0.2030  0.1535  0.0496  0.0797                       imaging covariates
+88                                       T4 inventory blocks inside one museum                                                             Ur III Ashmolean Museum (cells: site x year)     79    8.0     6.0  0.1881  0.1574  0.0306  0.1395                 VAE adjusted for imaging
+89                                       T4 inventory blocks inside one museum                                                             Ur III Ashmolean Museum (cells: site x year)     44    5.0     4.0  0.3068  0.1334  0.1734  0.0365                       catalogue h/w (mm)
+90                                       T4 inventory blocks inside one museum                                                         Ur III John Rylands Library (cells: site x year)     24    1.0     2.0  0.0683  0.0444  0.0239  0.1329                                VAE codes
+91                                       T4 inventory blocks inside one museum                                                         Ur III John Rylands Library (cells: site x year)     24    1.0     2.0     NaN     NaN     NaN  0.0033                       imaging covariates
+92                                       T4 inventory blocks inside one museum                                                         Ur III John Rylands Library (cells: site x year)     24    1.0     2.0  0.0764  0.0431  0.0333  0.1030                 VAE adjusted for imaging
+93                                       T4 inventory blocks inside one museum                                                         Ur III John Rylands Library (cells: site x year)      0    NaN     NaN     NaN     NaN     NaN     NaN                       catalogue h/w (mm)
+94                                                       T4 yardstick: museums                                                                               Ur III Umma (cells: genre)   9636    4.0    93.0  0.2179  0.0111  0.2068  0.0033                                      NaN
+95                                                       T4 yardstick: museums                                                                       Ur III Puzriš-Dagan (cells: genre)   8245    2.0    77.0  0.1956  0.0094  0.1863  0.0033                                      NaN
+96                                                       T4 yardstick: museums                                                                     Old Babylonian Nippur (cells: genre)   6286    8.0     8.0  0.0569  0.0036  0.0533  0.0033                                      NaN
+97                                                       T4 yardstick: museums                                                            Old Babylonian Sippar-Yahrurum (cells: genre)    447    3.0    10.0  0.0896  0.0299  0.0597  0.0033                                      NaN
+98                                                     T5 OB Archibab archives                                                                                                     site    134    3.0     5.0  0.1815  0.0420  0.1394  0.0033                                      NaN
+99                                                     T5 OB Archibab archives                                                                                          + document type    134    6.0     5.0  0.1851  0.0958  0.0894  0.0033                                      NaN
+100                                                    T5 OB Archibab archives                                                                                                + archive    134    6.0     5.0  0.1851  0.0969  0.0882  0.0033                                      NaN
+101                                                  T5b OB Archibab all typed                                                                                                     site   1237    9.0    21.0  0.1836  0.0290  0.1546  0.0033                                      NaN
+102                                                  T5b OB Archibab all typed                                                                                          + document type   1237   43.0    21.0  0.2124  0.0729  0.1395  0.0033                                      NaN

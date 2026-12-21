@@ -15,6 +15,19 @@ MAIN=['ED IIIa','ED IIIb','Ebla','Old Akkadian','Ur III','Early Old Babylonian',
 d=pd.read_parquet(f'{R}/master_tablets.parquet')
 d=d[d.period.isin(MAIN)&d.photo_hw.between(1/3,3)&~d.site.isin(['unknown','uncertain'])&(d.genre!='unknown')].copy()
 FE=[f'X{i}' for i in range(1,13)]+['loghw']; d=d.dropna(subset=FE)
+import os
+SUF=''
+if os.environ.get('SH_IMAGING'):
+    # ShG 21 Dec 2026: replace the museum control by an imaging control (script 141). Every feature is residualised,
+    # inside each period, on damage and on how the silhouette was photographed (views, mask fill, mask holes).
+    mq=pd.read_csv(os.environ.get('SH_MASKQ',f'{R}/mask_quality.csv')).rename(columns={'CDLI_id':'id'})
+    d=d.merge(mq[['id','n_big_parts','hole_frac','fg_px']],on='id',how='left')
+    Z=['img_views','img_fill','img_holes','damage']
+    d['img_views']=d.n_big_parts.clip(upper=6); d['img_fill']=np.log(d.fg_px); d['img_holes']=np.log1p(1000*d.hole_frac)
+    d=d.dropna(subset=Z).reset_index(drop=True); SUF='_imaging'
+    for per,ix in d.groupby('period').groups.items():
+        A=np.c_[np.ones(len(ix)),d.loc[ix,Z].values,d.loc[ix,'damage'].values**2]
+        Y=d.loc[ix,FE].values; b=np.linalg.lstsq(A,Y,rcond=None)[0]; d.loc[ix,FE]=Y-A@b+np.median(Y,0)
 def mad(a,ax=0): return np.median(np.abs(a-np.median(a,axis=ax)),axis=ax)*1.4826
 def stat(G,Rst,s): return float(np.sqrt(np.mean(((np.median(G,0)-np.median(Rst,0))/s)**2)))
 rows=[]
@@ -46,9 +59,9 @@ def bh(p):
     q[o]=np.minimum.accumulate((p[o]*n/np.arange(1,n+1))[::-1])[::-1]; return np.minimum(q,1)
 r['q']=bh(r.p); ok=r.p_in_museum.notna(); r.loc[ok,'q_in_museum']=bh(r.loc[ok,'p_in_museum'])
 r['is_distinct']=r.q<0.05; r['distinct_after_museum']=r.q_in_museum<0.05
-r.sort_values(['period','distinct'],ascending=[True,False]).to_csv(f'{R}/turning/group_scan.csv',index=False)
+r.sort_values(['period','distinct'],ascending=[True,False]).to_csv(f'{R}/turning/group_scan{SUF}.csv',index=False)
 S=r.groupby('period').agg(groups=('n','size'),tablets=('n','sum'),distinct=('is_distinct','sum'),
     testable_in_museum=('p_in_museum',lambda x:x.notna().sum()),distinct_after_museum=('distinct_after_museum','sum'),
     more_uniform=('variety',lambda v:(v<0.8).sum()),more_varied=('variety',lambda v:(v>1.2).sum())).reindex(MAIN).fillna(0).astype(int)
-S.to_csv(f'{R}/turning/group_scan_period.csv'); print(S.to_string())
+S.to_csv(f'{R}/turning/group_scan_period{SUF}.csv'); print(S.to_string())
 print(r[r.is_distinct].sort_values('distinct',ascending=False).head(25)[['period','site','genre','n','distinct','museum','museum_share','distinct_after_museum','variety']].to_string())

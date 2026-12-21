@@ -29,9 +29,19 @@ R = WORK; O = f'{R}/turning'; rng = np.random.default_rng(10)
 NPERM = int(os.environ.get('SH_NPERM', 2000))
 REP = os.environ.get('SH_REP', 'vae')   # 'vae' (main) or 'dinov2' (confirmation: first 12 DINOv2 principal components, script 103)
 SUF = '' if REP == 'vae' else '_dinov2'
+if os.environ.get('SH_IMAGING'): SUF += '_imaging'
 d = pd.read_parquet(f'{R}/master_tablets.parquet')
 D = pd.read_csv(f'{O}/tablet_dates_consolidated.csv')[['id', 'king_final', 'bce', 'year_known']]
 d = d.merge(D, on='id', how='left')
+# imaging / documentation properties of each silhouette (script 141): number of views photographed, mask foreground
+# pixels, enclosed mask holes. Used by the 'imaging' control, which adjusts for how a tablet was photographed instead of
+# splitting the strata by holding museum (ShG, 21 Dec 2026: museum = collection history, not a bias to remove).
+MQ = os.environ.get('SH_MASKQ', f'{R}/mask_quality.csv')
+if os.path.exists(MQ):
+    mq = pd.read_csv(MQ).rename(columns={'CDLI_id': 'id'})
+    d = d.merge(mq[['id', 'n_big_parts', 'hole_frac', 'fg_px']], on='id', how='left')
+    d['img_views'] = d.n_big_parts.clip(upper=6); d['img_fill'] = np.log(d.fg_px); d['img_holes'] = np.log1p(1000 * d.hole_frac)
+IMG = ['img_views', 'img_fill', 'img_holes']
 if REP == 'signs':   # sign use (script 134): the 12 principal components of the reading profile replace the VAE numbers
     P = pd.read_parquet(f'{R}/signs/sign_profile_pca.parquet')[['id'] + [f'S{i}' for i in range(1, 13)]]
     d = d.drop(columns=[f'X{i}' for i in range(1, 13)]).merge(P.rename(columns={f'S{i}': f'X{i}' for i in range(1, 13)}), on='id', how='inner')
@@ -86,6 +96,16 @@ def resid_damage(X, dam):
         X[np.where(ok)[0][k], j] = y[k] - A[k] @ b + np.nanmedian(y)
     return X
 
+def resid_cov(X, Z):
+    """residualise every column linearly on the imaging covariates Z (rows with missing Z keep their value)"""
+    X = X.copy(); ok = ~np.isnan(Z).any(1); A = np.c_[np.ones(ok.sum()), Z[ok]]
+    for j in range(X.shape[1]):
+        y = X[ok, j]; k = ~np.isnan(y)
+        if k.sum() < 10: continue
+        b, *_ = np.linalg.lstsq(A[k], y[k], rcond=None)
+        X[np.where(ok)[0][k], j] = y[k] - A[k] @ b + np.nanmedian(y)
+    return X
+
 def stats(X, post, idx):
     """weighted stratum shift and log-dispersion ratio for every column; a stratum counts for a column only where both
     sides have >= 3 measured tablets (the hand measures exist for about a quarter of the tablets)"""
@@ -110,6 +130,7 @@ def run(h, keys, label):
     h = h[h.stratum.isin(ok[ok].index)]
     if h.post.sum() < 15 or (1 - h.post).sum() < 15: return None, None
     X = h[FE].to_numpy(float); X = resid_damage(X, h.damage.to_numpy(float))
+    if 'imaging' in label: X = resid_cov(X, h[IMG].to_numpy(float))
     s = 1.4826 * mad(X); s[s == 0] = np.nanstd(X, 0)[s == 0]; X = X / s
     post = h.post.to_numpy(); idx = [np.where(h.stratum.to_numpy() == k)[0] for k in h.stratum.unique()]
     sh, dp = stats(X, post, idx)
@@ -142,12 +163,14 @@ for name, short, typ, pers, fb, fa, yr in EV:
     b = g[fb(g)].assign(post=0); a = g[fa(g)].assign(post=1)
     h = pd.concat([b, a])
     C.append(h.groupby(['site', 'genre', 'post']).size().rename('n').reset_index().assign(event=short))
-    for keys, label in [(['site', 'genre'], 'site x type, damage'), (['site', 'genre', 'museum'], 'site x type x museum, damage')]:
+    CTRL = [(['site', 'genre'], 'site x type, damage'), (['site', 'genre', 'museum'], 'site x type x museum, damage')]
+    if os.environ.get('SH_IMAGING') and 'img_views' in d: CTRL.append((['site', 'genre'], 'site x type, damage + imaging'))
+    for keys, label in CTRL:
         ev, ft = run(h, keys, label)
         if ev is None:
             E.append(dict(event=short, name=name, type=typ, year=yr, control=label, note='too few in shared strata')); continue
         E.append(dict(event=short, name=name, type=typ, year=yr, **ev)); F.append(ft.assign(event=short, type=typ, year=yr))
-    print(short, E[-2].get('vae_shift'), E[-2].get('p_vae_shift'), '| museum:', E[-1].get('vae_shift'), E[-1].get('p_vae_shift'))
+    print(short, *[(e.get('control'), e.get('vae_shift'), e.get('p_vae_shift')) for e in E[-len(CTRL):]])
 E = pd.DataFrame(E); F = pd.concat(F)
 for lab in E.control.unique():
     k = E.control.eq(lab) & E.p_vae_shift.notna()
