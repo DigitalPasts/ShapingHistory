@@ -77,6 +77,9 @@ Topics agree with the specialists&rsquo; text types: NMI {G.nmi.get('BDTNS text 
 <li>Most lemmas are machine output. Sumerian Ur III has no out-of-training check, because the Sumerian model was trained on ED, OAkk, Lagaš II, Ebla and OB administrative texts, not Ur III.</li>
 <li>The Ur III corpus dominates the topic model. The shape&ndash;topic links within other periods are in section 5 and the per-period files.</li>
 <li>Concept = English guide word. Different senses that share one guide word count as one concept.</li>
+<li>BabyLemmatizer agreement with eBL lemmas is good for first-millennium Babylonian, moderate for Neo-Assyrian, and not established for the second-millennium Babylonian model (only about 1,300 test words in eBL), which lemmatized about 4,800 OB/OA/MB texts. Concept agreement (same English guide word) is lower than lemma agreement, at about 0.6.</li>
+<li>The prediction tests used 5 permutations per model (slow step), so per-topic p-values cannot go below 0.17. The macro-AUC null is clear-cut. The per-topic marks are indicative. Set ST_NPERM_PRED higher for a final run.</li>
+<li>Controls nest period, not the year inside a period. In Ur III, shape and text canonical variates drift together year by year (section 5), so part of the link may be shared chronology within the period.</li>
 </ul>
 <p class="small">Code: branch claude/project-thread-aie4ip, folder shape_topics/ (run_all.sh). Each step has hard checks (WORK/checks_*.jsonl) and a manifest of inputs (md5) and row counts.</p>
 '''
