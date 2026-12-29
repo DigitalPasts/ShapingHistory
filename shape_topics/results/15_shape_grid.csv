@@ -1,0 +1,129 @@
+concept,period,n,sig,measure,effect_sd
+scribe,ED IIIb,77,False,height_to_width,-0.3693526479939619
+scribe,Old Akkadian,104,False,height_to_width,0.1949830612770717
+scribe,Ur III,2118,True,thickness,-0.377101488172105
+scribe,Early Old Babylonian,49,False,height_to_width,0.48892010627465987
+scribe,Old Babylonian,208,True,corner_fullness,0.1336114765108042
+scribe,Middle Babylonian,31,False,corner_fullness,0.22840139444317542
+scribe,Middle Assyrian,171,True,height_to_width,0.5548311861107944
+scribe,Neo-Assyrian,301,False,corner_fullness,0.14635047506905033
+scribe,Neo-Babylonian,30,False,height_to_width,-0.46880377047296573
+scribe,Achaemenid,440,False,corner_fullness,0.25474539820222375
+son,ED IIIb,30,False,height_to_width,0.1585093554356368
+son,Old Akkadian,54,False,height_to_width,-0.22627342078483767
+son,Ur III,29,True,thickness,-1.0247939924472707
+son,Early Old Babylonian,86,False,thickness,0.17365032000743702
+son,Old Assyrian,361,False,height_to_width,0.04083499004879286
+son,Old Babylonian,442,True,corner_fullness,0.13641479494604433
+son,Middle Babylonian,114,False,corner_fullness,0.15815595700146173
+son,Middle Assyrian,389,True,height_to_width,0.37213331991554577
+son,Neo-Assyrian,1375,False,corner_fullness,0.05104049053096182
+son,Neo-Babylonian,160,False,height_to_width,-0.21667665098052633
+son,Achaemenid,478,False,,
+seal,Ur III,4950,True,thickness,-0.48396545844534333
+seal,Early Old Babylonian,53,False,corner_fullness,0.18614670688212442
+seal,Old Assyrian,26,False,height_to_width,-0.11312237591067731
+seal,Old Babylonian,68,False,corner_fullness,0.11821360213795197
+seal,Middle Assyrian,196,True,height_to_width,0.5129803921769623
+seal,Neo-Assyrian,226,True,height_to_width,0.2875292620284881
+seal,Achaemenid,268,False,height_to_width,-0.3720722078204739
+hand,ED IIIb,108,False,corner_fullness,-0.10510189360624397
+hand,Old Akkadian,167,False,corner_fullness,-0.09616143676465888
+hand,Ur III,5208,True,height_to_width,-0.19900474449328698
+hand,Early Old Babylonian,149,False,height_to_width,0.12572801297247668
+hand,Old Assyrian,209,False,corner_fullness,0.06278720368797744
+hand,Old Babylonian,764,True,corner_fullness,0.12140253603438458
+hand,Middle Babylonian,74,False,thickness,-0.16659166024849023
+hand,Middle Assyrian,182,False,height_to_width,-0.2414506250034702
+hand,Neo-Assyrian,850,False,thickness,-0.041920785755500393
+hand,Neo-Babylonian,69,False,height_to_width,0.2098297532600117
+hand,Achaemenid,216,False,height_to_width,-0.2808499331623469
+house,ED IIIb,136,False,thickness,0.015893640388069865
+house,Old Akkadian,136,False,corner_fullness,-0.04010372199817377
+house,Ur III,1427,True,thickness,-0.17682826750904937
+house,Early Old Babylonian,80,False,height_to_width,-0.214910700280863
+house,Old Assyrian,138,False,corner_fullness,0.0789793562255501
+house,Old Babylonian,648,False,corner_fullness,0.04034601088056708
+house,Middle Babylonian,70,False,thickness,0.08244039438191758
+house,Middle Assyrian,184,True,height_to_width,0.28522765401662237
+house,Neo-Assyrian,1261,False,height_to_width,0.0919405996165871
+house,Neo-Babylonian,66,False,thickness,0.21361087698459388
+house,Achaemenid,294,False,thickness,0.22164282457671114
+barley,ED IIIb,271,False,corner_fullness,0.0826823462062544
+barley,Old Akkadian,396,False,thickness,-0.06215880796555548
+barley,Ur III,4006,True,corner_fullness,0.05000958509686599
+barley,Early Old Babylonian,111,False,thickness,0.185005121023866
+barley,Old Assyrian,42,False,corner_fullness,-0.23428994762059951
+barley,Old Babylonian,453,True,corner_fullness,0.1449285312165039
+barley,Middle Babylonian,38,False,height_to_width,0.09254320610847366
+barley,Middle Assyrian,199,False,corner_fullness,0.1666856129106387
+barley,Neo-Assyrian,220,False,thickness,-0.13745375762670603
+barley,Neo-Babylonian,49,False,height_to_width,-0.20959877750103856
+king,ED IIIb,122,False,corner_fullness,-0.09927517084816762
+king,Old Akkadian,102,False,height_to_width,0.1400597993099233
+king,Ur III,3917,True,thickness,-0.1041096890321155
+king,Early Old Babylonian,226,True,thickness,-0.1780224460510494
+king,Old Babylonian,468,False,corner_fullness,0.020971446385746446
+king,Middle Babylonian,189,False,thickness,-0.1504578751293374
+king,Middle Assyrian,127,False,thickness,-0.14977404225721144
+king,Neo-Assyrian,2755,False,corner_fullness,0.06487005333884749
+king,Neo-Babylonian,169,False,height_to_width,-0.17039055707912104
+king,Achaemenid,361,False,corner_fullness,-0.10896905711117336
+sheep,ED IIIb,154,False,thickness,-0.08684894765058687
+sheep,Old Akkadian,115,False,height_to_width,-0.05452584365050617
+sheep,Ur III,5312,True,thickness,0.06354160381279875
+sheep,Early Old Babylonian,56,False,height_to_width,-0.4898491648268484
+sheep,Old Babylonian,215,True,corner_fullness,-0.27572765287335554
+sheep,Middle Assyrian,86,False,height_to_width,-0.3178356628548445
+sheep,Neo-Assyrian,286,False,thickness,0.1650093133667293
+sheep,Neo-Babylonian,39,False,height_to_width,0.4336238967847014
+sheep,Achaemenid,42,False,thickness,-0.45278057451868753
+silver,Old Akkadian,67,False,corner_fullness,0.2659979290843259
+silver,Ur III,752,True,corner_fullness,0.1607412603405808
+silver,Early Old Babylonian,37,False,height_to_width,0.5405926203358559
+silver,Old Assyrian,677,False,thickness,0.14015031298624428
+silver,Old Babylonian,467,True,corner_fullness,0.1582270231704021
+silver,Neo-Assyrian,494,False,thickness,0.11536076760540495
+silver,Neo-Babylonian,56,False,height_to_width,-0.34343964226049173
+silver,Achaemenid,177,False,height_to_width,-0.0899484248835259
+sun,ED IIIb,49,True,thickness,-0.350805219449858
+sun,Old Akkadian,83,False,thickness,0.20858371590727365
+sun,Ur III,3109,True,corner_fullness,-0.08763725539127012
+sun,Early Old Babylonian,64,False,height_to_width,0.21318925304801328
+sun,Old Assyrian,26,False,height_to_width,0.16505035435499232
+sun,Old Babylonian,454,False,thickness,-0.10092222285388698
+sun,Neo-Assyrian,187,False,corner_fullness,0.127921242464831
+field,Old Akkadian,31,False,thickness,-0.5032238382323979
+field,Ur III,1753,True,thickness,-0.17912437616427934
+field,Old Babylonian,247,False,corner_fullness,0.0842793296584426
+field,Middle Assyrian,103,True,thickness,0.4387575218050602
+field,Neo-Assyrian,288,False,height_to_width,-0.04235271502687878
+field,Achaemenid,206,False,corner_fullness,0.09111837583804036
+male,ED IIIb,103,False,corner_fullness,0.10563668822207922
+male,Old Akkadian,50,False,thickness,-0.28159504214141245
+male,Ur III,2135,True,thickness,-0.37959903470854567
+male,Early Old Babylonian,162,True,thickness,-0.230572461127419
+male,Old Babylonian,67,False,corner_fullness,0.10277432293457733
+male,Neo-Assyrian,75,False,thickness,-0.19096016673489893
+fish,ED IIIb,38,True,thickness,-0.36294823199210496
+fish,Ur III,517,True,thickness,0.3268607513029176
+fish,Old Babylonian,54,False,height_to_width,0.27224625493733834
+fish,Neo-Assyrian,107,False,thickness,-0.24628173547369542
+old one,Early Old Babylonian,90,False,thickness,0.16807289010513432
+old one,Old Assyrian,282,False,corner_fullness,-0.08340931087340028
+old one,Old Babylonian,374,True,corner_fullness,0.22424187751605376
+old one,Middle Babylonian,31,False,corner_fullness,0.12521110338600386
+old one,Middle Assyrian,181,True,height_to_width,0.5730236931197868
+witness,Old Akkadian,36,False,height_to_width,0.16738543494259345
+witness,Ur III,135,False,height_to_width,0.36930407479397914
+witness,Neo-Assyrian,854,False,height_to_width,0.1165065588087924
+witness,Neo-Babylonian,40,True,height_to_width,-0.6658278080669782
+witness,Achaemenid,423,True,corner_fullness,0.33181705594228167
+ram,Old Akkadian,26,False,corner_fullness,-0.2890638762934287
+ram,Ur III,207,True,height_to_width,0.6557218996331853
+ram,Old Babylonian,123,True,corner_fullness,-0.4087471029450317
+ram,Neo-Assyrian,98,False,height_to_width,0.1940172067071918
+root,Old Akkadian,30,True,thickness,-0.8014708936378192
+root,Ur III,439,True,thickness,-0.25711738573128406
+root,Old Babylonian,102,False,thickness,0.10848523395681756
+root,Neo-Assyrian,42,False,thickness,-0.20435389847467492

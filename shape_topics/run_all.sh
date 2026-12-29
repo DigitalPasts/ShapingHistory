@@ -28,5 +28,8 @@ $PY 09_shape_text_association.py
 $PY 09b_keywords.py
 $PY 10_predictive_models.py
 $PY 11_chronology_politics.py
+$PY 13_period_keywords.py
+$PY 14_mask_canvases.py   # needs Zenodo 12787746 images_b_w_tablets.zip unzipped in $DL/masks and opencv-python-headless
+$PY 15_period_figures.py
 $PY 12_report.py
 $PY -m pytest -q ../tests

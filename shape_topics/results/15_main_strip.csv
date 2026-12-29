@@ -1,0 +1,7 @@
+from_,to,similarity_corrected,events
+Old Akkadian,Ur III,0.24779670972696569,Šulgi 21
+Ur III,Early Old Babylonian,0.01986343052622687,Ibbi-Suen 3
+Early Old Babylonian,Old Babylonian,0.5589366059189625,
+Old Babylonian,Middle Assyrian,0.6384231506766392,
+Middle Assyrian,Neo-Assyrian,0.3721408068021531,
+Neo-Assyrian,Neo-Babylonian,-0.052210770888795756,Nabopolassar 626; Šamaš-šuma-ukīn 652; Fall of Nineveh 612; Nebuchadnezzar II 605

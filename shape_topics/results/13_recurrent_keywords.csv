@@ -1,0 +1,839 @@
+concept,domain,periods_tested,periods_sig,sig_periods,thickness_sig_pos,thickness_sig_neg,height_to_width_sig_pos,height_to_width_sig_neg,corner_fullness_sig_pos,corner_fullness_sig_neg,recurrent
+scribe,speech_writing,10,3,Middle Assyrian; Old Babylonian; Ur III,1,1,1,0,1,1,True
+son,kinship_household,10,3,Middle Assyrian; Old Babylonian; Ur III,0,1,1,0,2,0,True
+seal,speech_writing,7,3,Middle Assyrian; Neo-Assyrian; Ur III,1,1,2,0,0,1,True
+hand,transfer_possession,11,2,Old Babylonian; Ur III,1,0,0,1,2,0,True
+house,kinship_household,11,2,Middle Assyrian; Ur III,0,1,1,0,0,0,True
+barley,cereals,10,2,Old Babylonian; Ur III,0,0,0,0,2,0,True
+king,rulership_admin,10,2,Early Old Babylonian; Ur III,0,2,0,0,0,1,True
+sheep,animals,9,2,Old Babylonian; Ur III,1,0,0,0,1,1,True
+silver,metals_stones,8,2,Old Babylonian; Ur III,1,0,0,0,2,0,True
+sun,divination_astral,7,2,ED IIIb; Ur III,0,1,0,0,0,1,True
+field,land_agriculture,6,2,Middle Assyrian; Ur III,1,1,0,0,0,1,True
+male,people_occupations,6,2,Early Old Babylonian; Ur III,0,2,0,0,0,1,True
+fish,animals,5,2,ED IIIb; Ur III,1,1,0,1,0,0,True
+old one,people_occupations,5,2,Middle Assyrian; Old Babylonian,2,0,1,0,1,0,True
+witness,people_occupations,5,2,Achaemenid; Neo-Babylonian,0,0,0,1,1,0,True
+ram,animals,4,2,Old Babylonian; Ur III,0,0,1,0,0,1,True
+root,plants_wood,4,2,Old Akkadian; Ur III,0,2,0,0,0,0,True
+regular contribution,cult_divinity,2,2,Middle Assyrian; Neo-Assyrian,1,0,0,0,1,0,False
+palace,buildings,9,1,Early Old Babylonian,0,1,0,0,0,0,False
+land,land_agriculture,8,1,Neo-Assyrian,0,1,0,0,0,0,False
+place,land_agriculture,8,1,Ur III,0,1,0,1,0,0,False
+brother,kinship_household,7,1,Ur III,0,1,0,0,0,0,False
+moon,divination_astral,7,1,Old Akkadian,1,0,0,0,0,0,False
+oil,oils_substances,7,1,Ur III,1,0,0,1,1,0,False
+people,people_occupations,7,1,Ur III,0,1,0,0,0,0,False
+tablet,speech_writing,7,1,Middle Assyrian,0,0,1,0,0,0,False
+water,water_boats,7,1,Ur III,0,1,0,0,0,0,False
+beer,food_drink,6,1,Ur III,1,0,0,1,1,0,False
+child,people_occupations,6,1,Ur III,0,1,0,0,0,1,False
+city,people_occupations,6,1,Middle Assyrian,1,0,0,0,0,0,False
+goat,animals,6,1,Ur III,0,0,0,0,1,0,False
+god,cult_divinity,6,1,Neo-Assyrian,0,1,0,0,0,0,False
+interest,trade_finance,6,1,Middle Assyrian,1,0,1,0,0,0,False
+ox,animals,6,1,Old Babylonian,0,0,0,0,0,1,False
+ration,food_drink,6,1,Ur III,0,0,1,0,0,0,False
+slave,people_occupations,6,1,Neo-Assyrian,0,0,1,0,0,0,False
+bread,cereals,5,1,Ur III,1,0,0,1,1,0,False
+earth,land_agriculture,5,1,Old Babylonian,1,0,0,0,1,0,False
+foot,transfer_possession,5,1,Ur III,0,0,0,0,1,0,False
+metal,metals_stones,5,1,Ur III,0,0,0,0,1,0,False
+offering,cult_divinity,5,1,Ur III,0,1,0,0,0,0,False
+person,people_occupations,5,1,Ur III,0,0,1,0,0,0,False
+pot,objects_tools,5,1,Ur III,1,0,0,0,0,0,False
+priest,people_occupations,5,1,Ur III,1,0,0,1,1,0,False
+shepherd,people_occupations,5,1,Ur III,0,1,0,0,0,0,False
+skin,textiles,5,1,Ur III,0,1,0,0,0,0,False
+stone,metals_stones,5,1,Middle Assyrian,1,0,1,0,0,0,False
+textile,textiles,5,1,Ur III,0,0,0,0,1,0,False
+tree,plants_wood,5,1,Ur III,0,1,0,0,0,0,False
+brewer,people_occupations,4,1,Ur III,0,1,0,0,0,0,False
+cup-bearer,people_occupations,4,1,Ur III,0,1,0,0,0,0,False
+equid,animals,4,1,Old Babylonian,0,0,0,0,0,1,False
+lamb,animals,4,1,Ur III,1,0,0,0,0,0,False
+legal decision,law,4,1,Neo-Assyrian,1,0,0,0,0,0,False
+overseer,people_occupations,4,1,Ur III,0,1,1,0,0,1,False
+pig,animals,4,1,Old Babylonian,0,0,0,0,0,1,False
+reed,plants_wood,4,1,Ur III,0,1,0,0,0,1,False
+river,water_boats,4,1,Ur III,0,1,0,0,0,1,False
+ruler,rulership_admin,4,1,Ur III,0,1,0,0,0,0,False
+ship,water_boats,4,1,Ur III,0,1,0,0,0,0,False
+way,motion_travel,4,1,Ur III,1,0,0,0,0,0,False
+woman,people_occupations,4,1,Ur III,0,1,0,0,0,0,False
+worker,people_occupations,4,1,Ur III,0,1,0,0,0,0,False
+account,speech_writing,3,1,Ur III,0,1,1,0,0,0,False
+bundle,objects_tools,3,1,Ur III,0,0,0,1,0,0,False
+chair,buildings,3,1,Ur III,0,1,0,0,0,0,False
+chest,body_medicine,3,1,Ur III,1,0,0,1,1,0,False
+clay,oils_substances,3,1,Ur III,0,1,0,0,0,0,False
+deity,cult_divinity,3,1,Ur III,0,1,0,0,0,0,False
+farmer,people_occupations,3,1,Ur III,0,1,0,0,0,0,False
+festival,time,3,1,Old Babylonian,0,0,0,0,0,1,False
+flesh,body_medicine,3,1,Ur III,0,1,0,0,0,0,False
+food,food_drink,3,1,Ur III,0,0,0,1,0,0,False
+forest,people_occupations,3,1,Ur III,0,1,0,0,0,0,False
+garden,land_agriculture,3,1,Ur III,0,1,0,0,0,1,False
+gardener,people_occupations,3,1,Ur III,0,1,0,0,0,0,False
+kingship,rulership_admin,3,1,Early Old Babylonian,0,1,0,0,0,0,False
+load,objects_tools,3,1,Middle Assyrian,0,0,1,0,0,0,False
+milk,food_drink,3,1,Ur III,1,0,0,1,1,0,False
+offerings,cult_divinity,3,1,Ur III,0,0,0,0,1,0,False
+plant,plants_wood,3,1,Ur III,0,1,0,0,0,0,False
+sea,water_boats,3,1,Ur III,0,1,0,0,0,0,False
+secretary,rulership_admin,3,1,Ur III,1,0,0,0,0,0,False
+singer,people_occupations,3,1,Ur III,0,1,0,0,0,0,False
+tin,metals_stones,3,1,Middle Assyrian,1,0,1,0,0,0,False
+village,people_occupations,3,1,Ur III,0,1,0,0,0,0,False
+wall,buildings,3,1,Ur III,0,0,1,0,0,0,False
+weaver,people_occupations,3,1,Ur III,0,0,0,0,1,0,False
+arrears,trade_finance,2,1,Ur III,0,1,1,0,0,0,False
+bitumen,oils_substances,2,1,Ur III,0,1,0,0,0,0,False
+brick,buildings,2,1,Ur III,1,0,1,0,0,1,False
+builder,people_occupations,2,1,Ur III,0,0,1,0,0,1,False
+cheese,food_drink,2,1,ED IIIb,0,1,0,0,0,0,False
+cook,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+driver,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+expenditure,trade_finance,2,1,Ur III,1,0,1,0,0,0,False
+fattener,people_occupations,2,1,Ur III,0,1,0,0,0,1,False
+fisherman,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+fixed time,time,2,1,Middle Assyrian,1,0,1,0,0,0,False
+garlic,plants_wood,2,1,Ur III,1,0,0,1,1,0,False
+heavy,people_occupations,2,1,Neo-Babylonian,0,1,0,0,0,0,False
+inspection,rulership_admin,2,1,Ur III,0,0,1,0,0,0,False
+leatherworker,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+locus,land_agriculture,2,1,Ur III,0,1,0,0,0,0,False
+menial,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+miller,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+month,time,2,1,Middle Assyrian,1,0,0,0,0,0,False
+potash,oils_substances,2,1,Ur III,1,0,0,1,1,0,False
+potter,people_occupations,2,1,Ur III,0,1,0,0,0,0,False
+reservoir,water_boats,2,1,Ur III,0,1,0,0,0,0,False
+soil,body_medicine,2,1,Ur III,0,1,0,0,0,1,False
+store,buildings,2,1,Ur III,0,1,0,0,0,0,False
+tamarisk,plants_wood,2,1,Ur III,0,1,0,1,0,0,False
+wood,plants_wood,2,1,Ur III,0,1,0,0,0,1,False
+wool,textiles,2,1,Ur III,0,0,0,0,1,0,False
+acacia,plants_wood,1,1,Ur III,0,0,1,0,0,0,False
+administration,making_work,1,1,Ur III,0,1,0,0,0,1,False
+archivist,people_occupations,1,1,Ur III,0,1,0,0,0,0,False
+attendant,people_occupations,1,1,Ur III,0,1,0,0,0,0,False
+bale,objects_tools,1,1,Ur III,0,1,0,0,0,1,False
+boat,water_boats,1,1,Ur III,0,1,0,0,0,0,False
+bran,food_drink,1,1,Ur III,1,0,0,1,1,0,False
+container,objects_tools,1,1,Ur III,0,1,0,0,0,0,False
+design,making_work,1,1,Neo-Assyrian,1,0,0,0,0,0,False
+divination,divination_astral,1,1,Neo-Assyrian,1,0,0,0,0,0,False
+divinity,cult_divinity,1,1,Neo-Assyrian,1,0,0,1,0,0,False
+doorkeeper,people_occupations,1,1,Ur III,0,1,0,0,0,0,False
+drover,people_occupations,1,1,Ur III,0,1,0,0,0,0,False
+expert,people_occupations,1,1,Ur III,0,0,1,0,0,1,False
+firmness,emotion_character,1,1,Neo-Assyrian,1,0,0,0,0,0,False
+foreigner,people_occupations,1,1,Ur III,0,0,0,1,0,0,False
+hearer,people_occupations,1,1,Neo-Assyrian,1,0,0,0,0,0,False
+highland,land_agriculture,1,1,Ur III,1,0,0,0,0,0,False
+imprisonment,making_work,1,1,Ur III,0,0,1,0,0,1,False
+ladle,objects_tools,1,1,Ur III,1,0,1,0,0,0,False
+letter,speech_writing,1,1,Ur III,0,0,0,0,1,0,False
+loan,trade_finance,1,1,Ur III,0,0,0,0,1,0,False
+mat,buildings,1,1,Ur III,0,1,0,0,0,1,False
+one who touches,making_work,1,1,Neo-Assyrian,1,0,0,0,0,0,False
+pledge,people_occupations,1,1,Middle Assyrian,1,0,1,0,0,0,False
+recorder,rulership_admin,1,1,Ur III,0,1,0,0,0,0,False
+seer,people_occupations,1,1,Ur III,1,0,0,0,1,0,False
+sheaf,objects_tools,1,1,Ur III,0,1,0,0,0,0,False
+shipyard,objects_tools,1,1,Ur III,0,1,0,0,0,0,False
+stag,animals,1,1,Old Babylonian,0,0,0,0,0,1,False
+stele,metals_stones,1,1,Ur III,0,1,0,0,0,0,False
+supervisor,people_occupations,1,1,Ur III,0,1,0,0,0,0,False
+that sees,land_agriculture,1,1,Neo-Assyrian,1,0,0,0,0,0,False
+weir,buildings,1,1,Ur III,0,1,0,0,0,0,False
+wort,plants_wood,1,1,Ur III,1,0,0,1,1,0,False
+lord,rulership_admin,10,0,,0,0,0,0,0,0,False
+father,kinship_household,9,0,,0,0,0,0,0,0,False
+word,speech_writing,8,0,,0,0,0,0,0,0,False
+year,time,8,0,,0,0,0,0,0,0,False
+day,time,7,0,,0,0,0,0,0,0,False
+gate,buildings,7,0,,0,0,0,0,0,0,False
+good,emotion_character,7,0,,0,0,0,0,0,0,False
+date,food_drink,6,0,,0,0,0,0,0,0,False
+daughter,kinship_household,6,0,,0,0,0,0,0,0,False
+flour,cereals,6,0,,0,0,0,0,0,0,False
+merchant,people_occupations,6,0,,0,0,0,0,0,0,False
+name,speech_writing,6,0,,0,0,0,0,0,0,False
+back,body_medicine,5,0,,0,0,0,0,0,0,False
+emmer,cereals,5,0,,0,0,0,0,0,0,False
+hair,body_medicine,5,0,,0,0,0,0,0,0,False
+man,people_occupations,5,0,,0,0,0,0,0,0,False
+mother,kinship_household,5,0,,0,0,0,0,0,0,False
+official,rulership_admin,5,0,,0,0,0,0,0,0,False
+outside,land_agriculture,5,0,,0,0,0,0,0,0,False
+seed,plants_wood,5,0,,0,0,0,0,0,0,False
+side,land_agriculture,5,0,,0,0,0,0,0,0,False
+trampled down,animals,5,0,,0,0,0,0,0,0,False
+bull,animals,4,0,,0,0,0,0,0,0,False
+copper,metals_stones,4,0,,0,0,0,0,0,0,False
+copy,speech_writing,4,0,,0,0,0,0,0,0,False
+donkey,animals,4,0,,0,0,0,0,0,0,False
+ewe,animals,4,0,,0,0,0,0,0,0,False
+face,body_medicine,4,0,,0,0,0,0,0,0,False
+garment,textiles,4,0,,0,0,0,0,0,0,False
+gold,metals_stones,4,0,,0,0,0,0,0,0,False
+harvest,plants_wood,4,0,,0,0,0,0,0,0,False
+hero,people_occupations,4,0,,0,0,0,0,0,0,False
+life,body_medicine,4,0,,0,0,0,0,0,0,False
+mountain,land_agriculture,4,0,,0,0,0,0,0,0,False
+nail,body_medicine,4,0,,0,0,0,0,0,0,False
+price,trade_finance,4,0,,0,0,0,0,0,0,False
+property,trade_finance,4,0,,0,0,0,0,0,0,False
+sending,transfer_possession,4,0,,0,0,0,0,0,0,False
+sky,divination_astral,4,0,,0,0,0,0,0,0,False
+spouse,kinship_household,4,0,,0,0,0,0,0,0,False
+wife,kinship_household,4,0,,0,0,0,0,0,0,False
+young,animals,4,0,,0,0,0,0,0,0,False
+arm,body_medicine,3,0,,0,0,0,0,0,0,False
+bird,animals,3,0,,0,0,0,0,0,0,False
+border,land_agriculture,3,0,,0,0,0,0,0,0,False
+bowl,objects_tools,3,0,,0,0,0,0,0,0,False
+branch,people_occupations,3,0,,0,0,0,0,0,0,False
+bronze,metals_stones,3,0,,0,0,0,0,0,0,False
+carpenter,people_occupations,3,0,,0,0,0,0,0,0,False
+chariot,military,3,0,,0,0,0,0,0,0,False
+cow,animals,3,0,,0,0,0,0,0,0,False
+delivery,transfer_possession,3,0,,0,0,0,0,0,0,False
+dog,animals,3,0,,0,0,0,0,0,0,False
+door,buildings,3,0,,0,0,0,0,0,0,False
+evil,emotion_character,3,0,,0,0,0,0,0,0,False
+eye,body_medicine,3,0,,0,0,0,0,0,0,False
+fate,making_work,3,0,,0,0,0,0,0,0,False
+forehead,body_medicine,3,0,,0,0,0,0,0,0,False
+gazelle,animals,3,0,,0,0,0,0,0,0,False
+gift,transfer_possession,3,0,,0,0,0,0,0,0,False
+heaven,divination_astral,3,0,,0,0,0,0,0,0,False
+horn,objects_tools,3,0,,0,0,0,0,0,0,False
+incantation,speech_writing,3,0,,0,0,0,0,0,0,False
+judge,rulership_admin,3,0,,0,0,0,0,0,0,False
+lady,people_occupations,3,0,,0,0,0,0,0,0,False
+mayor,rulership_admin,3,0,,0,0,0,0,0,0,False
+meadow,land_agriculture,3,0,,0,0,0,0,0,0,False
+mound,objects_tools,3,0,,0,0,0,0,0,0,False
+night,time,3,0,,0,0,0,0,0,0,False
+orchard,land_agriculture,3,0,,0,0,0,0,0,0,False
+payment,trade_finance,3,0,,0,0,0,0,0,0,False
+praise,speech_writing,3,0,,0,0,0,0,0,0,False
+prayer,making_work,3,0,,0,0,0,0,0,0,False
+prince,people_occupations,3,0,,0,0,0,0,0,0,False
+ring,metals_stones,3,0,,0,0,0,0,0,0,False
+sesame,plants_wood,3,0,,0,0,0,0,0,0,False
+share,trade_finance,3,0,,0,0,0,0,0,0,False
+sheepfold,buildings,3,0,,0,0,0,0,0,0,False
+smith,people_occupations,3,0,,0,0,0,0,0,0,False
+soldier,military,3,0,,0,0,0,0,0,0,False
+steadiness,emotion_character,3,0,,0,0,0,0,0,0,False
+tongue,military,3,0,,0,0,0,0,0,0,False
+tooth,body_medicine,3,0,,0,0,0,0,0,0,False
+vessel,objects_tools,3,0,,0,0,0,0,0,0,False
+vine,plants_wood,3,0,,0,0,0,0,0,0,False
+weapon,military,3,0,,0,0,0,0,0,0,False
+wheat,cereals,3,0,,0,0,0,0,0,0,False
+work,making_work,3,0,,0,0,0,0,0,0,False
+abuse,speech_writing,2,0,,0,0,0,0,0,0,False
+administrator,rulership_admin,2,0,,0,0,0,0,0,0,False
+animal,animals,2,0,,0,0,0,0,0,0,False
+apple,food_drink,2,0,,0,0,0,0,0,0,False
+ax,objects_tools,2,0,,0,0,0,0,0,0,False
+bag,objects_tools,2,0,,0,0,0,0,0,0,False
+barber,people_occupations,2,0,,0,0,0,0,0,0,False
+basket,objects_tools,2,0,,0,0,0,0,0,0,False
+battle,military,2,0,,0,0,0,0,0,0,False
+bed,buildings,2,0,,0,0,0,0,0,0,False
+belt,textiles,2,0,,0,0,0,0,0,0,False
+big one,people_occupations,2,0,,0,0,0,0,0,0,False
+binding,emotion_character,2,0,,0,0,0,0,0,0,False
+blood,body_medicine,2,0,,0,0,0,0,0,0,False
+bolt,objects_tools,2,0,,0,0,0,0,0,0,False
+bow,objects_tools,2,0,,0,0,0,0,0,0,False
+boy,people_occupations,2,0,,0,0,0,0,0,0,False
+cedar,plants_wood,2,0,,0,0,0,0,0,0,False
+centre,land_agriculture,2,0,,0,0,0,0,0,0,False
+cleansing,making_work,2,0,,0,0,0,0,0,0,False
+companion,people_occupations,2,0,,0,0,0,0,0,0,False
+courtyard,buildings,2,0,,0,0,0,0,0,0,False
+cowherd,people_occupations,2,0,,0,0,0,0,0,0,False
+dwelling,buildings,2,0,,0,0,0,0,0,0,False
+ear,body_medicine,2,0,,0,0,0,0,0,0,False
+emblem,objects_tools,2,0,,0,0,0,0,0,0,False
+encirclement,military,2,0,,0,0,0,0,0,0,False
+enemy,military,2,0,,0,0,0,0,0,0,False
+enmity,body_medicine,2,0,,0,0,0,0,0,0,False
+eponym,time,2,0,,0,0,0,0,0,0,False
+evening,time,2,0,,0,0,0,0,0,0,False
+exit,objects_tools,2,0,,0,0,0,0,0,0,False
+fair,emotion_character,2,0,,0,0,0,0,0,0,False
+fat,body_medicine,2,0,,0,0,0,0,0,0,False
+fear,emotion_character,2,0,,0,0,0,0,0,0,False
+felter,people_occupations,2,0,,0,0,0,0,0,0,False
+fig,plants_wood,2,0,,0,0,0,0,0,0,False
+flax,textiles,2,0,,0,0,0,0,0,0,False
+fox,divination_astral,2,0,,0,0,0,0,0,0,False
+fruit,plants_wood,2,0,,0,0,0,0,0,0,False
+full,time,2,0,,0,0,0,0,0,0,False
+fuller,people_occupations,2,0,,0,0,0,0,0,0,False
+ghost,people_occupations,2,0,,0,0,0,0,0,0,False
+goddess,cult_divinity,2,0,,0,0,0,0,0,0,False
+grain,cereals,2,0,,0,0,0,0,0,0,False
+grass,plants_wood,2,0,,0,0,0,0,0,0,False
+greatness,emotion_character,2,0,,0,0,0,0,0,0,False
+groats,cereals,2,0,,0,0,0,0,0,0,False
+happiness,emotion_character,2,0,,0,0,0,0,0,0,False
+harbor,buildings,2,0,,0,0,0,0,0,0,False
+heir,people_occupations,2,0,,0,0,0,0,0,0,False
+herdsman,people_occupations,2,0,,0,0,0,0,0,0,False
+hoe,objects_tools,2,0,,0,0,0,0,0,0,False
+hole,land_agriculture,2,0,,0,0,0,0,0,0,False
+honey,food_drink,2,0,,0,0,0,0,0,0,False
+humanity,emotion_character,2,0,,0,0,0,0,0,0,False
+inner body,body_medicine,2,0,,0,0,0,0,0,0,False
+instrument,objects_tools,2,0,,0,0,0,0,0,0,False
+joy,emotion_character,2,0,,0,0,0,0,0,0,False
+juniper,plants_wood,2,0,,0,0,0,0,0,0,False
+knee,body_medicine,2,0,,0,0,0,0,0,0,False
+knot,objects_tools,2,0,,0,0,0,0,0,0,False
+lawsuit,making_work,2,0,,0,0,0,0,0,0,False
+levee,people_occupations,2,0,,0,0,0,0,0,0,False
+lion,animals,2,0,,0,0,0,0,0,0,False
+maid,kinship_household,2,0,,0,0,0,0,0,0,False
+malt,food_drink,2,0,,0,0,0,0,0,0,False
+meal,food_drink,2,0,,0,0,0,0,0,0,False
+message,speech_writing,2,0,,0,0,0,0,0,0,False
+musician,people_occupations,2,0,,0,0,0,0,0,0,False
+net,objects_tools,2,0,,0,0,0,0,0,0,False
+nisan,time,2,0,,0,0,0,0,0,0,False
+nose,body_medicine,2,0,,0,0,0,0,0,0,False
+oath,law,2,0,,0,0,0,0,0,0,False
+observation,divination_astral,2,0,,0,0,0,0,0,0,False
+peace,body_medicine,2,0,,0,0,0,0,0,0,False
+plenty,emotion_character,2,0,,0,0,0,0,0,0,False
+plow,objects_tools,2,0,,0,0,0,0,0,0,False
+priestess,people_occupations,2,0,,0,0,0,0,0,0,False
+profession,people_occupations,2,0,,0,0,0,0,0,0,False
+quay,objects_tools,2,0,,0,0,0,0,0,0,False
+right side,land_agriculture,2,0,,0,0,0,0,0,0,False
+rope,body_medicine,2,0,,0,0,0,0,0,0,False
+sack,objects_tools,2,0,,0,0,0,0,0,0,False
+sailor,people_occupations,2,0,,0,0,0,0,0,0,False
+salt,food_drink,2,0,,0,0,0,0,0,0,False
+sanctum,land_agriculture,2,0,,0,0,0,0,0,0,False
+second,time,2,0,,0,0,0,0,0,0,False
+semolina,cereals,2,0,,0,0,0,0,0,0,False
+shoulder,body_medicine,2,0,,0,0,0,0,0,0,False
+shrine,buildings,2,0,,0,0,0,0,0,0,False
+sister,kinship_household,2,0,,0,0,0,0,0,0,False
+snake,animals,2,0,,0,0,0,0,0,0,False
+so,speech_writing,2,0,,0,0,0,0,0,0,False
+star,divination_astral,2,0,,0,0,0,0,0,0,False
+steward,rulership_admin,2,0,,0,0,0,0,0,0,False
+stick,objects_tools,2,0,,0,0,0,0,0,0,False
+stone-cutter,people_occupations,2,0,,0,0,0,0,0,0,False
+storehouse,buildings,2,0,,0,0,0,0,0,0,False
+straw,textiles,2,0,,0,0,0,0,0,0,False
+street,objects_tools,2,0,,0,0,0,0,0,0,False
+strength,emotion_character,2,0,,0,0,0,0,0,0,False
+supplication,speech_writing,2,0,,0,0,0,0,0,0,False
+sword,military,2,0,,0,0,0,0,0,0,False
+syrup,food_drink,2,0,,0,0,0,0,0,0,False
+table,buildings,2,0,,0,0,0,0,0,0,False
+tail,body_medicine,2,0,,0,0,0,0,0,0,False
+tammuz,time,2,0,,0,0,0,0,0,0,False
+thicket,people_occupations,2,0,,0,0,0,0,0,0,False
+thigh,body_medicine,2,0,,0,0,0,0,0,0,False
+threshing floor,buildings,2,0,,0,0,0,0,0,0,False
+throat,body_medicine,2,0,,0,0,0,0,0,0,False
+tiara,textiles,2,0,,0,0,0,0,0,0,False
+tower,buildings,2,0,,0,0,0,0,0,0,False
+vegetable,food_drink,2,0,,0,0,0,0,0,0,False
+voice,emotion_character,2,0,,0,0,0,0,0,0,False
+water channel,speech_writing,2,0,,0,0,0,0,0,0,False
+wish,emotion_character,2,0,,0,0,0,0,0,0,False
+womb,body_medicine,2,0,,0,0,0,0,0,0,False
+work assignment,speech_writing,2,0,,0,0,0,0,0,0,False
+workshop,buildings,2,0,,0,0,0,0,0,0,False
+yoke,textiles,2,0,,0,0,0,0,0,0,False
+*abu* festival,time,1,0,,0,0,0,0,0,0,False
+above,speech_writing,1,0,,0,0,0,0,0,0,False
+abundance,emotion_character,1,0,,0,0,0,0,0,0,False
+act of putting,making_work,1,0,,0,0,0,0,0,0,False
+adad,cult_divinity,1,0,,0,0,0,0,0,0,False
+advice,speech_writing,1,0,,0,0,0,0,0,0,False
+adviser,people_occupations,1,0,,0,0,0,0,0,0,False
+agate,metals_stones,1,0,,0,0,0,0,0,0,False
+agreement,speech_writing,1,0,,0,0,0,0,0,0,False
+allocation,trade_finance,1,0,,0,0,0,0,0,0,False
+alum,metals_stones,1,0,,0,0,0,0,0,0,False
+amurru,land_agriculture,1,0,,0,0,0,0,0,0,False
+an,speech_writing,1,0,,0,0,0,0,0,0,False
+anger,emotion_character,1,0,,0,0,0,0,0,0,False
+animal stall,buildings,1,0,,0,0,0,0,0,0,False
+animals,animals,1,0,,0,0,0,0,0,0,False
+apotropaic ritual,making_work,1,0,,0,0,0,0,0,0,False
+appeal,speech_writing,1,0,,0,0,0,0,0,0,False
+appeasement,making_work,1,0,,0,0,0,0,0,0,False
+appointee,rulership_admin,1,0,,0,0,0,0,0,0,False
+appropriate symbol,speech_writing,1,0,,0,0,0,0,0,0,False
+appropriate thing,body_medicine,1,0,,0,0,0,0,0,0,False
+archers,people_occupations,1,0,,0,0,0,0,0,0,False
+area,land_agriculture,1,0,,0,0,0,0,0,0,False
+army,military,1,0,,0,0,0,0,0,0,False
+arousal,making_work,1,0,,0,0,0,0,0,0,False
+arrow,military,1,0,,0,0,0,0,0,0,False
+artaxerxes,rulership_admin,1,0,,0,0,0,0,0,0,False
+assembly,objects_tools,1,0,,0,0,0,0,0,0,False
+assurbanipal,rulership_admin,1,0,,0,0,0,0,0,0,False
+attractiveness,emotion_character,1,0,,0,0,0,0,0,0,False
+audience gift,trade_finance,1,0,,0,0,0,0,0,0,False
+babylon,land_agriculture,1,0,,0,0,0,0,0,0,False
+bad,emotion_character,1,0,,0,0,0,0,0,0,False
+bailiff,rulership_admin,1,0,,0,0,0,0,0,0,False
+bank,land_agriculture,1,0,,0,0,0,0,0,0,False
+banquet,food_drink,1,0,,0,0,0,0,0,0,False
+barge,water_boats,1,0,,0,0,0,0,0,0,False
+bath,objects_tools,1,0,,0,0,0,0,0,0,False
+bead,metals_stones,1,0,,0,0,0,0,0,0,False
+beam,objects_tools,1,0,,0,0,0,0,0,0,False
+bear,animals,1,0,,0,0,0,0,0,0,False
+bedroom,buildings,1,0,,0,0,0,0,0,0,False
+beginning,making_work,1,0,,0,0,0,0,0,0,False
+being,body_medicine,1,0,,0,0,0,0,0,0,False
+being in opposition,making_work,1,0,,0,0,0,0,0,0,False
+beloved,people_occupations,1,0,,0,0,0,0,0,0,False
+best oil,oils_substances,1,0,,0,0,0,0,0,0,False
+binding document,speech_writing,1,0,,0,0,0,0,0,0,False
+birth,time,1,0,,0,0,0,0,0,0,False
+black,emotion_character,1,0,,0,0,0,0,0,0,False
+blanket,objects_tools,1,0,,0,0,0,0,0,0,False
+blind,people_occupations,1,0,,0,0,0,0,0,0,False
+blow,making_work,1,0,,0,0,0,0,0,0,False
+board,objects_tools,1,0,,0,0,0,0,0,0,False
+body,body_medicine,1,0,,0,0,0,0,0,0,False
+boots,buildings,1,0,,0,0,0,0,0,0,False
+boundary,land_agriculture,1,0,,0,0,0,0,0,0,False
+box,objects_tools,1,0,,0,0,0,0,0,0,False
+brazier,objects_tools,1,0,,0,0,0,0,0,0,False
+breach,making_work,1,0,,0,0,0,0,0,0,False
+breast,body_medicine,1,0,,0,0,0,0,0,0,False
+breeder,people_occupations,1,0,,0,0,0,0,0,0,False
+brewery,buildings,1,0,,0,0,0,0,0,0,False
+bridle,objects_tools,1,0,,0,0,0,0,0,0,False
+bright light,objects_tools,1,0,,0,0,0,0,0,0,False
+brightness,emotion_character,1,0,,0,0,0,0,0,0,False
+brilliance,emotion_character,1,0,,0,0,0,0,0,0,False
+bringing,making_work,1,0,,0,0,0,0,0,0,False
+building,buildings,1,0,,0,0,0,0,0,0,False
+burning,making_work,1,0,,0,0,0,0,0,0,False
+butler,people_occupations,1,0,,0,0,0,0,0,0,False
+butter,food_drink,1,0,,0,0,0,0,0,0,False
+buttocks,body_medicine,1,0,,0,0,0,0,0,0,False
+cake,food_drink,1,0,,0,0,0,0,0,0,False
+calf,kinship_household,1,0,,0,0,0,0,0,0,False
+calm,emotion_character,1,0,,0,0,0,0,0,0,False
+camp,buildings,1,0,,0,0,0,0,0,0,False
+canal inspector,people_occupations,1,0,,0,0,0,0,0,0,False
+carnelian,metals_stones,1,0,,0,0,0,0,0,0,False
+censer,objects_tools,1,0,,0,0,0,0,0,0,False
+chapel,buildings,1,0,,0,0,0,0,0,0,False
+charcoal,objects_tools,1,0,,0,0,0,0,0,0,False
+cheek,body_medicine,1,0,,0,0,0,0,0,0,False
+chickpea,plants_wood,1,0,,0,0,0,0,0,0,False
+cistern,body_medicine,1,0,,0,0,0,0,0,0,False
+clamp,objects_tools,1,0,,0,0,0,0,0,0,False
+cleaner,people_occupations,1,0,,0,0,0,0,0,0,False
+cloak,textiles,1,0,,0,0,0,0,0,0,False
+close follower,people_occupations,1,0,,0,0,0,0,0,0,False
+clothing,textiles,1,0,,0,0,0,0,0,0,False
+coils,buildings,1,0,,0,0,0,0,0,0,False
+cold,body_medicine,1,0,,0,0,0,0,0,0,False
+colleague,people_occupations,1,0,,0,0,0,0,0,0,False
+comb,objects_tools,1,0,,0,0,0,0,0,0,False
+command,military,1,0,,0,0,0,0,0,0,False
+condiment,food_drink,1,0,,0,0,0,0,0,0,False
+confusion,body_medicine,1,0,,0,0,0,0,0,0,False
+consent,speech_writing,1,0,,0,0,0,0,0,0,False
+coriander,plants_wood,1,0,,0,0,0,0,0,0,False
+cover,objects_tools,1,0,,0,0,0,0,0,0,False
+cream,food_drink,1,0,,0,0,0,0,0,0,False
+creation,making_work,1,0,,0,0,0,0,0,0,False
+creator,cult_divinity,1,0,,0,0,0,0,0,0,False
+credit,speech_writing,1,0,,0,0,0,0,0,0,False
+cress,plants_wood,1,0,,0,0,0,0,0,0,False
+criminal,rulership_admin,1,0,,0,0,0,0,0,0,False
+crossing,water_boats,1,0,,0,0,0,0,0,0,False
+cult dais,objects_tools,1,0,,0,0,0,0,0,0,False
+cultivated land,land_agriculture,1,0,,0,0,0,0,0,0,False
+cumin,plants_wood,1,0,,0,0,0,0,0,0,False
+curse,law,1,0,,0,0,0,0,0,0,False
+cut,speech_writing,1,0,,0,0,0,0,0,0,False
+cypress,plants_wood,1,0,,0,0,0,0,0,0,False
+dark,body_medicine,1,0,,0,0,0,0,0,0,False
+darkness,body_medicine,1,0,,0,0,0,0,0,0,False
+date palm,plants_wood,1,0,,0,0,0,0,0,0,False
+daytime,time,1,0,,0,0,0,0,0,0,False
+dead,body_medicine,1,0,,0,0,0,0,0,0,False
+death,body_medicine,1,0,,0,0,0,0,0,0,False
+decision,making_work,1,0,,0,0,0,0,0,0,False
+deed,speech_writing,1,0,,0,0,0,0,0,0,False
+defeat,making_work,1,0,,0,0,0,0,0,0,False
+demon,cult_divinity,1,0,,0,0,0,0,0,0,False
+depression,body_medicine,1,0,,0,0,0,0,0,0,False
+descendant,kinship_household,1,0,,0,0,0,0,0,0,False
+desolation,body_medicine,1,0,,0,0,0,0,0,0,False
+destruction,making_work,1,0,,0,0,0,0,0,0,False
+dignity,emotion_character,1,0,,0,0,0,0,0,0,False
+dirt,oils_substances,1,0,,0,0,0,0,0,0,False
+distant time,time,1,0,,0,0,0,0,0,0,False
+ditch,water_boats,1,0,,0,0,0,0,0,0,False
+diviner,people_occupations,1,0,,0,0,0,0,0,0,False
+doctor,people_occupations,1,0,,0,0,0,0,0,0,False
+doer,people_occupations,1,0,,0,0,0,0,0,0,False
+double hour,time,1,0,,0,0,0,0,0,0,False
+dove,animals,1,0,,0,0,0,0,0,0,False
+drawing,speech_writing,1,0,,0,0,0,0,0,0,False
+drum,objects_tools,1,0,,0,0,0,0,0,0,False
+ea,cult_divinity,1,0,,0,0,0,0,0,0,False
+earlier time,time,1,0,,0,0,0,0,0,0,False
+earthquake,making_work,1,0,,0,0,0,0,0,0,False
+eclipse,divination_astral,1,0,,0,0,0,0,0,0,False
+effigy,objects_tools,1,0,,0,0,0,0,0,0,False
+elam,land_agriculture,1,0,,0,0,0,0,0,0,False
+elul,time,1,0,,0,0,0,0,0,0,False
+empty,objects_tools,1,0,,0,0,0,0,0,0,False
+end,land_agriculture,1,0,,0,0,0,0,0,0,False
+entrance,objects_tools,1,0,,0,0,0,0,0,0,False
+envoy,rulership_admin,1,0,,0,0,0,0,0,0,False
+epidemic,making_work,1,0,,0,0,0,0,0,0,False
+epilepsy,body_medicine,1,0,,0,0,0,0,0,0,False
+error,emotion_character,1,0,,0,0,0,0,0,0,False
+eunuch,people_occupations,1,0,,0,0,0,0,0,0,False
+exchange rate,trade_finance,1,0,,0,0,0,0,0,0,False
+excrement,oils_substances,1,0,,0,0,0,0,0,0,False
+exercise of power,emotion_character,1,0,,0,0,0,0,0,0,False
+extent,body_medicine,1,0,,0,0,0,0,0,0,False
+extra,people_occupations,1,0,,0,0,0,0,0,0,False
+extract,speech_writing,1,0,,0,0,0,0,0,0,False
+exudation,oils_substances,1,0,,0,0,0,0,0,0,False
+fall,time,1,0,,0,0,0,0,0,0,False
+falsehood,speech_writing,1,0,,0,0,0,0,0,0,False
+family,people_occupations,1,0,,0,0,0,0,0,0,False
+famine,body_medicine,1,0,,0,0,0,0,0,0,False
+fatherhood,kinship_household,1,0,,0,0,0,0,0,0,False
+female kid,people_occupations,1,0,,0,0,0,0,0,0,False
+few,people_occupations,1,0,,0,0,0,0,0,0,False
+fibers,textiles,1,0,,0,0,0,0,0,0,False
+fighting,making_work,1,0,,0,0,0,0,0,0,False
+finger,body_medicine,1,0,,0,0,0,0,0,0,False
+first and foremost,emotion_character,1,0,,0,0,0,0,0,0,False
+fixed date,time,1,0,,0,0,0,0,0,0,False
+flash,making_work,1,0,,0,0,0,0,0,0,False
+flashing,making_work,1,0,,0,0,0,0,0,0,False
+flock,people_occupations,1,0,,0,0,0,0,0,0,False
+fluid,oils_substances,1,0,,0,0,0,0,0,0,False
+form,speech_writing,1,0,,0,0,0,0,0,0,False
+formula,speech_writing,1,0,,0,0,0,0,0,0,False
+fort,buildings,1,0,,0,0,0,0,0,0,False
+fountain,buildings,1,0,,0,0,0,0,0,0,False
+friend,people_occupations,1,0,,0,0,0,0,0,0,False
+frost,oils_substances,1,0,,0,0,0,0,0,0,False
+fullness,body_medicine,1,0,,0,0,0,0,0,0,False
+gall bladder,body_medicine,1,0,,0,0,0,0,0,0,False
+gatekeeper,people_occupations,1,0,,0,0,0,0,0,0,False
+general,people_occupations,1,0,,0,0,0,0,0,0,False
+ghee,food_drink,1,0,,0,0,0,0,0,0,False
+girl,people_occupations,1,0,,0,0,0,0,0,0,False
+god enlil,cult_divinity,1,0,,0,0,0,0,0,0,False
+godhead,cult_divinity,1,0,,0,0,0,0,0,0,False
+goldsmith,people_occupations,1,0,,0,0,0,0,0,0,False
+goodness,emotion_character,1,0,,0,0,0,0,0,0,False
+goods,emotion_character,1,0,,0,0,0,0,0,0,False
+goose,animals,1,0,,0,0,0,0,0,0,False
+granary,objects_tools,1,0,,0,0,0,0,0,0,False
+grave,time,1,0,,0,0,0,0,0,0,False
+green,land_agriculture,1,0,,0,0,0,0,0,0,False
+ground,land_agriculture,1,0,,0,0,0,0,0,0,False
+guard,people_occupations,1,0,,0,0,0,0,0,0,False
+guilt,body_medicine,1,0,,0,0,0,0,0,0,False
+gur,speech_writing,1,0,,0,0,0,0,0,0,False
+gypsum,oils_substances,1,0,,0,0,0,0,0,0,False
+hate,emotion_character,1,0,,0,0,0,0,0,0,False
+have,people_occupations,1,0,,0,0,0,0,0,0,False
+height,emotion_character,1,0,,0,0,0,0,0,0,False
+help,people_occupations,1,0,,0,0,0,0,0,0,False
+herder,people_occupations,1,0,,0,0,0,0,0,0,False
+high,emotion_character,1,0,,0,0,0,0,0,0,False
+high water,making_work,1,0,,0,0,0,0,0,0,False
+hips,body_medicine,1,0,,0,0,0,0,0,0,False
+holder,people_occupations,1,0,,0,0,0,0,0,0,False
+horse,animals,1,0,,0,0,0,0,0,0,False
+hostage,people_occupations,1,0,,0,0,0,0,0,0,False
+hostile,people_occupations,1,0,,0,0,0,0,0,0,False
+household,people_occupations,1,0,,0,0,0,0,0,0,False
+humankind,animals,1,0,,0,0,0,0,0,0,False
+hunger,body_medicine,1,0,,0,0,0,0,0,0,False
+illness,body_medicine,1,0,,0,0,0,0,0,0,False
+incense,oils_substances,1,0,,0,0,0,0,0,0,False
+income,trade_finance,1,0,,0,0,0,0,0,0,False
+ingredients,objects_tools,1,0,,0,0,0,0,0,0,False
+inscribed tablet,speech_writing,1,0,,0,0,0,0,0,0,False
+institution,buildings,1,0,,0,0,0,0,0,0,False
+instruction,speech_writing,1,0,,0,0,0,0,0,0,False
+intercalation,time,1,0,,0,0,0,0,0,0,False
+iron,metals_stones,1,0,,0,0,0,0,0,0,False
+jamb,objects_tools,1,0,,0,0,0,0,0,0,False
+jump,making_work,1,0,,0,0,0,0,0,0,False
+justice,emotion_character,1,0,,0,0,0,0,0,0,False
+kid,animals,1,0,,0,0,0,0,0,0,False
+kidney,body_medicine,1,0,,0,0,0,0,0,0,False
+kiln,buildings,1,0,,0,0,0,0,0,0,False
+kitchen,buildings,1,0,,0,0,0,0,0,0,False
+lament,speech_writing,1,0,,0,0,0,0,0,0,False
+lamentation,speech_writing,1,0,,0,0,0,0,0,0,False
+lapis lazuli,metals_stones,1,0,,0,0,0,0,0,0,False
+lard,food_drink,1,0,,0,0,0,0,0,0,False
+large bowl,objects_tools,1,0,,0,0,0,0,0,0,False
+left,land_agriculture,1,0,,0,0,0,0,0,0,False
+left side,land_agriculture,1,0,,0,0,0,0,0,0,False
+lentil,food_drink,1,0,,0,0,0,0,0,0,False
+let it be,metals_stones,1,0,,0,0,0,0,0,0,False
+libation,food_drink,1,0,,0,0,0,0,0,0,False
+lid,body_medicine,1,0,,0,0,0,0,0,0,False
+light,objects_tools,1,0,,0,0,0,0,0,0,False
+lighting,body_medicine,1,0,,0,0,0,0,0,0,False
+limbs,body_medicine,1,0,,0,0,0,0,0,0,False
+lip,body_medicine,1,0,,0,0,0,0,0,0,False
+liquorice,plants_wood,1,0,,0,0,0,0,0,0,False
+listening,making_work,1,0,,0,0,0,0,0,0,False
+liver,body_medicine,1,0,,0,0,0,0,0,0,False
+living in the steppe,land_agriculture,1,0,,0,0,0,0,0,0,False
+locust,animals,1,0,,0,0,0,0,0,0,False
+lost,people_occupations,1,0,,0,0,0,0,0,0,False
+lot,land_agriculture,1,0,,0,0,0,0,0,0,False
+loved one,people_occupations,1,0,,0,0,0,0,0,0,False
+lumber,objects_tools,1,0,,0,0,0,0,0,0,False
+lump,people_occupations,1,0,,0,0,0,0,0,0,False
+lung,body_medicine,1,0,,0,0,0,0,0,0,False
+luxuriance,emotion_character,1,0,,0,0,0,0,0,0,False
+lyre,objects_tools,1,0,,0,0,0,0,0,0,False
+magnificence,emotion_character,1,0,,0,0,0,0,0,0,False
+male goat,animals,1,0,,0,0,0,0,0,0,False
+marduk,cult_divinity,1,0,,0,0,0,0,0,0,False
+mark on skin,body_medicine,1,0,,0,0,0,0,0,0,False
+market price,trade_finance,1,0,,0,0,0,0,0,0,False
+measure,making_work,1,0,,0,0,0,0,0,0,False
+messenger,people_occupations,1,0,,0,0,0,0,0,0,False
+middle,land_agriculture,1,0,,0,0,0,0,0,0,False
+midrib,plants_wood,1,0,,0,0,0,0,0,0,False
+military,people_occupations,1,0,,0,0,0,0,0,0,False
+military camp,buildings,1,0,,0,0,0,0,0,0,False
+mill,buildings,1,0,,0,0,0,0,0,0,False
+mint,plants_wood,1,0,,0,0,0,0,0,0,False
+mixture,food_drink,1,0,,0,0,0,0,0,0,False
+morning,time,1,0,,0,0,0,0,0,0,False
+mule,animals,1,0,,0,0,0,0,0,0,False
+multicoloured cloth,textiles,1,0,,0,0,0,0,0,0,False
+mustard,plants_wood,1,0,,0,0,0,0,0,0,False
+nabu,cult_divinity,1,0,,0,0,0,0,0,0,False
+neck ring,emotion_character,1,0,,0,0,0,0,0,0,False
+nergal,cult_divinity,1,0,,0,0,0,0,0,0,False
+nest,land_agriculture,1,0,,0,0,0,0,0,0,False
+new year,time,1,0,,0,0,0,0,0,0,False
+north,motion_travel,1,0,,0,0,0,0,0,0,False
+notation,speech_writing,1,0,,0,0,0,0,0,0,False
+nourishment,food_drink,1,0,,0,0,0,0,0,0,False
+nut,cult_divinity,1,0,,0,0,0,0,0,0,False
+obsidian,oils_substances,1,0,,0,0,0,0,0,0,False
+occasion,making_work,1,0,,0,0,0,0,0,0,False
+office,buildings,1,0,,0,0,0,0,0,0,False
+old age,time,1,0,,0,0,0,0,0,0,False
+one who reveres,people_occupations,1,0,,0,0,0,0,0,0,False
+open,land_agriculture,1,0,,0,0,0,0,0,0,False
+open chariot,objects_tools,1,0,,0,0,0,0,0,0,False
+opponent,people_occupations,1,0,,0,0,0,0,0,0,False
+or,buildings,1,0,,0,0,0,0,0,0,False
+ornament,objects_tools,1,0,,0,0,0,0,0,0,False
+orphan,people_occupations,1,0,,0,0,0,0,0,0,False
+outrider,military,1,0,,0,0,0,0,0,0,False
+oven,objects_tools,1,0,,0,0,0,0,0,0,False
+palm,body_medicine,1,0,,0,0,0,0,0,0,False
+papyrus,plants_wood,1,0,,0,0,0,0,0,0,False
+paralysis,body_medicine,1,0,,0,0,0,0,0,0,False
+parched grain,cereals,1,0,,0,0,0,0,0,0,False
+peg,objects_tools,1,0,,0,0,0,0,0,0,False
+performer,people_occupations,1,0,,0,0,0,0,0,0,False
+period of office,rulership_admin,1,0,,0,0,0,0,0,0,False
+personal guard,people_occupations,1,0,,0,0,0,0,0,0,False
+physician,people_occupations,1,0,,0,0,0,0,0,0,False
+pile of brushwood,plants_wood,1,0,,0,0,0,0,0,0,False
+place of putting,making_work,1,0,,0,0,0,0,0,0,False
+placed in order,speech_writing,1,0,,0,0,0,0,0,0,False
+plain,land_agriculture,1,0,,0,0,0,0,0,0,False
+plank,oils_substances,1,0,,0,0,0,0,0,0,False
+plantation,trade_finance,1,0,,0,0,0,0,0,0,False
+platform,speech_writing,1,0,,0,0,0,0,0,0,False
+plough,cult_divinity,1,0,,0,0,0,0,0,0,False
+plowman,people_occupations,1,0,,0,0,0,0,0,0,False
+poison,oils_substances,1,0,,0,0,0,0,0,0,False
+pole,objects_tools,1,0,,0,0,0,0,0,0,False
+policeman,people_occupations,1,0,,0,0,0,0,0,0,False
+pomegranate,plants_wood,1,0,,0,0,0,0,0,0,False
+poplar,plants_wood,1,0,,0,0,0,0,0,0,False
+porridge,food_drink,1,0,,0,0,0,0,0,0,False
+portable altar,buildings,1,0,,0,0,0,0,0,0,False
+position,land_agriculture,1,0,,0,0,0,0,0,0,False
+possessions,making_work,1,0,,0,0,0,0,0,0,False
+posterity,people_occupations,1,0,,0,0,0,0,0,0,False
+power,emotion_character,1,0,,0,0,0,0,0,0,False
+pre-eminence,emotion_character,1,0,,0,0,0,0,0,0,False
+priesthood,people_occupations,1,0,,0,0,0,0,0,0,False
+profit,trade_finance,1,0,,0,0,0,0,0,0,False
+protection,making_work,1,0,,0,0,0,0,0,0,False
+protective deity,cult_divinity,1,0,,0,0,0,0,0,0,False
+province,land_agriculture,1,0,,0,0,0,0,0,0,False
+provisioner,people_occupations,1,0,,0,0,0,0,0,0,False
+puppy,animals,1,0,,0,0,0,0,0,0,False
+purchase,emotion_character,1,0,,0,0,0,0,0,0,False
+put down,animals,1,0,,0,0,0,0,0,0,False
+queen,animals,1,0,,0,0,0,0,0,0,False
+rage,emotion_character,1,0,,0,0,0,0,0,0,False
+razor,objects_tools,1,0,,0,0,0,0,0,0,False
+rebellion,making_work,1,0,,0,0,0,0,0,0,False
+recipient,people_occupations,1,0,,0,0,0,0,0,0,False
+red wool,textiles,1,0,,0,0,0,0,0,0,False
+redness,body_medicine,1,0,,0,0,0,0,0,0,False
+region,body_medicine,1,0,,0,0,0,0,0,0,False
+reins,objects_tools,1,0,,0,0,0,0,0,0,False
+release,objects_tools,1,0,,0,0,0,0,0,0,False
+remnant,textiles,1,0,,0,0,0,0,0,0,False
+representative,people_occupations,1,0,,0,0,0,0,0,0,False
+requisitions,speech_writing,1,0,,0,0,0,0,0,0,False
+responsibility,rulership_admin,1,0,,0,0,0,0,0,0,False
+revolt,making_work,1,0,,0,0,0,0,0,0,False
+rich,people_occupations,1,0,,0,0,0,0,0,0,False
+rider,people_occupations,1,0,,0,0,0,0,0,0,False
+riding horse,animals,1,0,,0,0,0,0,0,0,False
+right,motion_travel,1,0,,0,0,0,0,0,0,False
+rise,making_work,1,0,,0,0,0,0,0,0,False
+rites,cult_divinity,1,0,,0,0,0,0,0,0,False
+robbery,law,1,0,,0,0,0,0,0,0,False
+rolling,motion_travel,1,0,,0,0,0,0,0,0,False
+roof,objects_tools,1,0,,0,0,0,0,0,0,False
+ruination,body_medicine,1,0,,0,0,0,0,0,0,False
+rushes,making_work,1,0,,0,0,0,0,0,0,False
+scholar,people_occupations,1,0,,0,0,0,0,0,0,False
+scholarly commentary,speech_writing,1,0,,0,0,0,0,0,0,False
+scorpion,people_occupations,1,0,,0,0,0,0,0,0,False
+scribal art,objects_tools,1,0,,0,0,0,0,0,0,False
+seat,body_medicine,1,0,,0,0,0,0,0,0,False
+second in command,military,1,0,,0,0,0,0,0,0,False
+secret,speech_writing,1,0,,0,0,0,0,0,0,False
+see,land_agriculture,1,0,,0,0,0,0,0,0,False
+seizure,body_medicine,1,0,,0,0,0,0,0,0,False
+senior,people_occupations,1,0,,0,0,0,0,0,0,False
+service,making_work,1,0,,0,0,0,0,0,0,False
+set,people_occupations,1,0,,0,0,0,0,0,0,False
+setting,land_agriculture,1,0,,0,0,0,0,0,0,False
+shaft,speech_writing,1,0,,0,0,0,0,0,0,False
+shortfall,emotion_character,1,0,,0,0,0,0,0,0,False
+shout,speech_writing,1,0,,0,0,0,0,0,0,False
+sick,body_medicine,1,0,,0,0,0,0,0,0,False
+sickle,objects_tools,1,0,,0,0,0,0,0,0,False
+sieve,objects_tools,1,0,,0,0,0,0,0,0,False
+sign,oils_substances,1,0,,0,0,0,0,0,0,False
+silence,body_medicine,1,0,,0,0,0,0,0,0,False
+silt,oils_substances,1,0,,0,0,0,0,0,0,False
+sin,law,1,0,,0,0,0,0,0,0,False
+sinew,body_medicine,1,0,,0,0,0,0,0,0,False
+slab,buildings,1,0,,0,0,0,0,0,0,False
+slaughter,making_work,1,0,,0,0,0,0,0,0,False
+sleep,body_medicine,1,0,,0,0,0,0,0,0,False
+sleeve,objects_tools,1,0,,0,0,0,0,0,0,False
+song,speech_writing,1,0,,0,0,0,0,0,0,False
+sorcerer,people_occupations,1,0,,0,0,0,0,0,0,False
+sorceress,people_occupations,1,0,,0,0,0,0,0,0,False
+soup,food_drink,1,0,,0,0,0,0,0,0,False
+south,land_agriculture,1,0,,0,0,0,0,0,0,False
+spare,objects_tools,1,0,,0,0,0,0,0,0,False
+speak,speech_writing,1,0,,0,0,0,0,0,0,False
+speech,speech_writing,1,0,,0,0,0,0,0,0,False
+splendor,emotion_character,1,0,,0,0,0,0,0,0,False
+spot,speech_writing,1,0,,0,0,0,0,0,0,False
+spurge,plants_wood,1,0,,0,0,0,0,0,0,False
+squatting,making_work,1,0,,0,0,0,0,0,0,False
+stalk,oils_substances,1,0,,0,0,0,0,0,0,False
+stall,buildings,1,0,,0,0,0,0,0,0,False
+stand,objects_tools,1,0,,0,0,0,0,0,0,False
+standing,speech_writing,1,0,,0,0,0,0,0,0,False
+state service,making_work,1,0,,0,0,0,0,0,0,False
+stomach,body_medicine,1,0,,0,0,0,0,0,0,False
+storeroom,buildings,1,0,,0,0,0,0,0,0,False
+straight,people_occupations,1,0,,0,0,0,0,0,0,False
+string,textiles,1,0,,0,0,0,0,0,0,False
+stroking of the nose,body_medicine,1,0,,0,0,0,0,0,0,False
+substitution,making_work,1,0,,0,0,0,0,0,0,False
+sunset,time,1,0,,0,0,0,0,0,0,False
+support,making_work,1,0,,0,0,0,0,0,0,False
+surveyor,people_occupations,1,0,,0,0,0,0,0,0,False
+sweet,people_occupations,1,0,,0,0,0,0,0,0,False
+taken care of,motion_travel,1,0,,0,0,0,0,0,0,False
+talk,speech_writing,1,0,,0,0,0,0,0,0,False
+tanning fluid,oils_substances,1,0,,0,0,0,0,0,0,False
+tax-collector,rulership_admin,1,0,,0,0,0,0,0,0,False
+team,people_occupations,1,0,,0,0,0,0,0,0,False
+tear,body_medicine,1,0,,0,0,0,0,0,0,False
+tears,making_work,1,0,,0,0,0,0,0,0,False
+temple,cult_divinity,1,0,,0,0,0,0,0,0,False
+terror,people_occupations,1,0,,0,0,0,0,0,0,False
+that eats,food_drink,1,0,,0,0,0,0,0,0,False
+that which is above,speech_writing,1,0,,0,0,0,0,0,0,False
+thick,land_agriculture,1,0,,0,0,0,0,0,0,False
+third man on chariot,military,1,0,,0,0,0,0,0,0,False
+tiller,people_occupations,1,0,,0,0,0,0,0,0,False
+tishri,time,1,0,,0,0,0,0,0,0,False
+tomorrow,time,1,0,,0,0,0,0,0,0,False
+tools,objects_tools,1,0,,0,0,0,0,0,0,False
+torch,objects_tools,1,0,,0,0,0,0,0,0,False
+track,land_agriculture,1,0,,0,0,0,0,0,0,False
+tray,objects_tools,1,0,,0,0,0,0,0,0,False
+treasure,trade_finance,1,0,,0,0,0,0,0,0,False
+tree-trunk,plants_wood,1,0,,0,0,0,0,0,0,False
+trust,trade_finance,1,0,,0,0,0,0,0,0,False
+turban,textiles,1,0,,0,0,0,0,0,0,False
+tureen,objects_tools,1,0,,0,0,0,0,0,0,False
+turning,making_work,1,0,,0,0,0,0,0,0,False
+tutelary deity,cult_divinity,1,0,,0,0,0,0,0,0,False
+underground water,water_boats,1,0,,0,0,0,0,0,0,False
+underside,land_agriculture,1,0,,0,0,0,0,0,0,False
+universe,land_agriculture,1,0,,0,0,0,0,0,0,False
+utensils,objects_tools,1,0,,0,0,0,0,0,0,False
+utterance,speech_writing,1,0,,0,0,0,0,0,0,False
+vagrant,people_occupations,1,0,,0,0,0,0,0,0,False
+vat,trade_finance,1,0,,0,0,0,0,0,0,False
+vein,body_medicine,1,0,,0,0,0,0,0,0,False
+very great,emotion_character,1,0,,0,0,0,0,0,0,False
+wailing,making_work,1,0,,0,0,0,0,0,0,False
+walkway,objects_tools,1,0,,0,0,0,0,0,0,False
+warrior,people_occupations,1,0,,0,0,0,0,0,0,False
+water drawer,objects_tools,1,0,,0,0,0,0,0,0,False
+wax,oils_substances,1,0,,0,0,0,0,0,0,False
+week,time,1,0,,0,0,0,0,0,0,False
+west,land_agriculture,1,0,,0,0,0,0,0,0,False
+westerner,people_occupations,1,0,,0,0,0,0,0,0,False
+width,emotion_character,1,0,,0,0,0,0,0,0,False
+wild bull,animals,1,0,,0,0,0,0,0,0,False
+window,buildings,1,0,,0,0,0,0,0,0,False
+wine,food_drink,1,0,,0,0,0,0,0,0,False
+wing,body_medicine,1,0,,0,0,0,0,0,0,False
+wise,people_occupations,1,0,,0,0,0,0,0,0,False
+wise man,people_occupations,1,0,,0,0,0,0,0,0,False
+wolf,animals,1,0,,0,0,0,0,0,0,False
+words,speech_writing,1,0,,0,0,0,0,0,0,False
+yellow,emotion_character,1,0,,0,0,0,0,0,0,False
+young animal,animals,1,0,,0,0,0,0,0,0,False
+young man,people_occupations,1,0,,0,0,0,0,0,0,False

@@ -10,6 +10,10 @@ src = r('05_sources_by_period.csv').set_index('period'); tiers = r('07_tiers_by_
 k = r('08_k_selection.csv'); TP = r('08_topics.csv'); G = r('08_genre_checks.csv').set_index('label')
 cca = r('09_cca.csv'); TC = r('09_topic_clusters.csv'); KW = r('09b_keywords.csv')
 LM = r('10_logistic_models.csv').set_index('model'); AG = r('10_auc_gain_by_topic.csv'); NB = r('10_naive_bayes_by_period.csv'); RR = r('10_reverse_r2.csv')
+HAS15 = os.path.exists(f'{RES}/15_transitions.csv')
+if HAS15:
+    SU13 = r('13_period_summary.csv'); SU13 = SU13[SU13.level == 'keyword']; TR = r('15_transitions.csv'); CARDS = r('15_period_cards.csv')
+    clear13 = SU13[SU13.reliability >= .4].period.tolist()
 PR = pd.read_csv(f'{RES}/11_coupling_by_period.csv', index_col=0); SPC = r('11_coupling_vs_centralization.csv').iloc[0]
 val = r('04c_bl_validation.csv') if os.path.exists(f'{RES}/04c_bl_validation.csv') else None
 PCm = pd.read_csv(f'{RES}/09_partial_corr_topics_main.csv', index_col=0); Q = pd.read_csv(f'{RES}/09_partial_corr_topics_main_q.csv', index_col=0)
@@ -70,6 +74,15 @@ Topics agree with the specialists&rsquo; text types: NMI {G.nmi.get('BDTNS text 
 {fig('11_dated_periods.png', 'Within dated periods: topic clusters and canonical variates per time bin; red lines = turning-point candidates.')}
 {fig('11_coupling_vs_centralization.png', 'Coupling vs centralization scores, per period.')}
 {table(PR.reset_index(), ['period', 'n', 'r1', 'null95', 'coupling', 'centralization_mean', 'STD'], {'n': str})}
+{(f"""<h2>6. Period by period: shapes, keywords and turning points</h2>
+<p>Each period was analysed on its own with one rule. Keywords are glossed nouns, chosen by the data. Domains &lsquo;other&rsquo;, names and numbers are left out, and a keyword must appear on at least 25 tablets of the period. Shape is three readable measures: thickness, height-to-width, and corner fullness. Every comparison is made with tablets of the same site and genre. A period&rsquo;s profile counts as clear when two random halves of its tablets give similar results (split-half reliability &ge; 0.4). Clear periods: {', '.join(clear13)}. Not clear: {', '.join(p for p in SU13.period if p not in clear13)}.</p>
+{fig('15_main_strip.png', 'Main figure. The clear periods in time order, their three strongest keyword links (average outline vs comparable tablets) with the closest real tablet, and the similarity between neighbouring periods with the turning point at the boundary.')}
+{fig('15_cross_millennia.png', 'Across the millennia: do successive periods keep the same keyword-shape links? Similarity corrected for each period’s reliability; right, all pairs of clear periods.')}
+{table(TR[['line', 'from_', 'to', 'r', 'r_corrected', 'lo_corrected', 'hi_corrected', 'shared_keywords', 'events']], fmt={'shared_keywords': str})}
+{fig('15_period_cards.png', 'Series: every period on its own, its strongest links (max 6) and the closest real tablet for each.')}
+{table(SU13[['period', 'n', 'units_tested', 'reliability', 'thr_fwer', 'n_sig_fwer']], fmt={'n': str, 'units_tested': str, 'n_sig_fwer': str})}
+{fig('15_shape_grid.png', 'Recurrent keywords (tested in at least 4 periods and passing in at least 2) across all periods. Bold frame = passes in that period.')}
+{fig('15_keyword_timelines.png', 'Recurrent keywords through time on the measure where they pass most often; turning points by type.')}""" if HAS15 else '')}
 <h2>Caveats</h2>
 <ul>
 <li>The VAE was trained with an auxiliary period loss, so every test controls period (inside site &times; genre).</li>
