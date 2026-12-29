@@ -1,0 +1,49 @@
+sample,level,group,outcome,slope,se,n
+better-preserved outline,period,Achaemenid,hw,-0.015117063385892157,0.0022430979602872363,234
+better-preserved outline,period,ED IIIb,H,0.38678673685745363,0.020790663710974634,73
+better-preserved outline,period,ED IIIb,W,0.3878521083734327,0.020688112254417978,73
+better-preserved outline,period,ED IIIb,hw,-0.00028831550234483335,0.00947175943525716,420
+better-preserved outline,period,Early Old Babylonian,H,0.3665979453670989,0.02644799650449216,71
+better-preserved outline,period,Early Old Babylonian,W,0.21450530107380314,0.016698139963677788,71
+better-preserved outline,period,Early Old Babylonian,hw,0.09748197202077584,0.05309467990409855,237
+better-preserved outline,period,Ebla,H,0.34324297707468027,0.013300313844207963,89
+better-preserved outline,period,Ebla,W,0.3824063933792355,0.03013847238343915,89
+better-preserved outline,period,Ebla,hw,-0.03363689015058281,8.017246948149691e-18,44
+better-preserved outline,period,Hellenistic,H,0.13511315306543772,0.01657403851885178,53
+better-preserved outline,period,Hellenistic,W,0.25878853901354254,0.015511903755135774,53
+better-preserved outline,period,Hellenistic,hw,0.01990728054357037,0.02358715648638523,73
+better-preserved outline,period,Middle Assyrian,H,0.2517312097769462,0.02968970689123865,145
+better-preserved outline,period,Middle Assyrian,W,0.238437671444796,0.012932446764707341,145
+better-preserved outline,period,Middle Assyrian,hw,0.13349913698341873,0.033484613552484915,385
+better-preserved outline,period,Middle Babylonian,H,0.401537692380436,0.008273926373910065,82
+better-preserved outline,period,Middle Babylonian,W,0.26432046383965174,0.008480837894200049,82
+better-preserved outline,period,Middle Babylonian,hw,0.1742769413343659,0.01740310109408794,213
+better-preserved outline,period,Neo-Assyrian,H,0.3113770880524928,0.040241104668068385,281
+better-preserved outline,period,Neo-Assyrian,W,0.2874774940414934,0.05633609458009811,281
+better-preserved outline,period,Neo-Assyrian,hw,0.11773498756116685,0.021329390372559355,4837
+better-preserved outline,period,Neo-Babylonian,H,0.27805500288727797,0.025942411589264913,121
+better-preserved outline,period,Neo-Babylonian,W,0.1531051546903895,0.006883918951676328,121
+better-preserved outline,period,Neo-Babylonian,hw,0.15683000773461886,0.02430970605912622,186
+better-preserved outline,period,Old Akkadian,H,0.4112663790796559,0.03792595791943315,131
+better-preserved outline,period,Old Akkadian,W,0.2001794426193194,0.039345707965121345,131
+better-preserved outline,period,Old Akkadian,hw,0.17402406953712699,0.020580681126746134,588
+better-preserved outline,period,Old Assyrian,hw,0.16609435513718146,0.024071145045027997,596
+better-preserved outline,period,Old Babylonian,H,0.2521495343589087,0.06050251441406087,227
+better-preserved outline,period,Old Babylonian,W,0.08987631818829388,0.04673151335194564,227
+better-preserved outline,period,Old Babylonian,hw,0.1581297101750298,0.012069610887391839,1542
+better-preserved outline,period,Ur III,H,0.2940979768243284,0.012980920277274032,3665
+better-preserved outline,period,Ur III,W,0.17131842529945782,0.01472206514919758,3665
+better-preserved outline,period,Ur III,hw,0.11683222578455985,0.006442721085145565,10217
+better-preserved outline,Ur III type,Loan Document,hw,0.0593494171551509,0.027997169397147352,210
+better-preserved outline,Ur III type,Messenger Text,H,0.2086287078000932,0.06108757069444598,216
+better-preserved outline,Ur III type,Messenger Text,W,0.06579841757836762,0.011153327638819219,216
+better-preserved outline,Ur III type,Messenger Text,hw,0.09612231949962323,0.03167953340965998,638
+better-preserved outline,Ur III type,no BDTNS label,H,0.32448925263636147,0.010142828743181124,3349
+better-preserved outline,Ur III type,no BDTNS label,W,0.19809369236115235,0.014906190147805322,3349
+better-preserved outline,Ur III type,no BDTNS label,hw,0.128705789175672,0.005289629061232671,9054
+catalogued complete,period,Ur III,H,0.22982235229857165,0.004660722165345233,629
+catalogued complete,period,Ur III,W,0.10341672588702297,0.004697561871141631,629
+catalogued complete,period,Ur III,hw,0.12848163723717845,0.005378834573170839,600
+catalogued complete,Ur III type,no BDTNS label,H,0.23235456473191723,0.003097195454033245,606
+catalogued complete,Ur III type,no BDTNS label,W,0.10544795643824158,0.005506734102309642,606
+catalogued complete,Ur III type,no BDTNS label,hw,0.12870933755578487,0.005337756806785322,580

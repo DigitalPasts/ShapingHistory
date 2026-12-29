@@ -31,5 +31,9 @@ $PY 11_chronology_politics.py
 $PY 13_period_keywords.py
 $PY 14_mask_canvases.py   # needs Zenodo 12787746 images_b_w_tablets.zip unzipped in $DL/masks and opencv-python-headless
 $PY 15_period_figures.py
+for p in links growth events sim; do $PY 16_b1_checks.py $p; done
+for p in events growth; do $PY 16b_b1_followup.py $p; done
+for p in events sites; do $PY 16c_b1_confirm.py $p; done
+$PY 17_b1_figure.py
 $PY 12_report.py
 $PY -m pytest -q ../tests

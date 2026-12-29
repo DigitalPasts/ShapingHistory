@@ -35,7 +35,7 @@ cl = TC.groupby('cluster').topic.apply(lambda s: '; '.join(s)).reset_index()
 gain_sig = AG[AG.gain > AG.null95]
 kw_neg = ', '.join(KW.sort_values('shape_cv1').head(12).concept); kw_pos = ', '.join(KW.sort_values('shape_cv1').tail(12).concept[::-1])
 body = f'''
-<header><h1>Tablet shape tracks what the text is about, beyond genre</h1>
+<header><h1>Tablet shape and what the text is about</h1>
 <p class="lede">Shape and topic are linked in {n_an:,} lemmatized tablets, after the controls (site &times; genre, text length, damage). The first canonical correlation between the 24 shape measures and the {len(TP)} text topics is <b>{cca.r[0]:.2f}</b>; shuffling shapes within period &times; genre gives at most {cca.null95[0]:.2f}.
 The topics split into {TC.cluster.nunique()} groups by their shape profile. On the keyword map, words of one kind sit at one end of the shape axis ({e(kw_neg)}) and words of another kind at the other ({e(kw_pos)}).</p>
 <div class="kpis">
@@ -45,6 +45,28 @@ The topics split into {TC.cluster.nunique()} groups by their shape profile. On t
 <div><b>{cca.r[0]:.2f}</b><span>shape&ndash;topic canonical r (null 95%: {cca.null95[0]:.2f})</span></div>
 </div></header>
 {fig('09_shape_x_topics.png', 'Partial correlations of each shape feature (rows) with each topic (columns), after the controls. ** family-wise 5% (permutation max-|r|), * FDR 5%. Rows and columns are clustered.')}
+<h2>What this can add to the ERC B1 (29 Dec, exploratory)</h2>
+<p>These checks were designed after the first results were seen. They use the B1&rsquo;s own standard where possible: same site, same document type, same museum.</p>
+{fig('17_b1_length_and_events.png', 'Top: average obverse outline of short (up to 20 words) and long (60 words or more) administrative tablets, scaled to one width (in ED IIIb the two coincide; most ED IIIb tablets are from Girsu). Bottom left: height/width by text length. Bottom right: change at two turning points, within site, document type and museum, before and after holding text length constant.')}
+<h3>1. Urukagina: the change in form is mostly a change in text length</h3>
+<p>Tablets dated to Urukagina carry longer texts. At equal length, 58&ndash;90% of the shift disappears, depending on the image representation and the museum control, and what is left is borderline. Puzri&scaron;-Dagan keeps 83&ndash;95% of its shift under the same test.</p>
+{table(r('16c_events.csv'), ['event', 'strata', 'rep', 'control', 'before', 'after', 'shift', 'null', 'excess', 'p'], {'before': str, 'after': str})}
+<p><b>Draft wording.</b> &ldquo;At Laga&scaron;, Urukagina&rsquo;s reorganised household wrote longer accounts, and most of the change in tablet form follows from their length; at Puzri&scaron;-Dagan the form itself changed, for texts of the same length and content.&rdquo;</p>
+<h3>2. &ldquo;Width fixed, height grows&rdquo;</h3>
+<p>From the Sargonic to the Old Babylonian period, height grows about twice as fast as width as texts get longer, but width does grow. In ED IIIb both grow equally. Slopes are for measured tablets (mm) within site and genre; 0.28 means that doubling the words adds about 21% to the height.</p>
+{table(r('16b_growth.csv').query("strata == 'site x genre'"), ['period', 'n', 'height', 'width', 'diff', 'd_lo', 'd_hi'], {'n': str})}
+<p><b>Draft wording.</b> &ldquo;From the Sargonic to the Old Babylonian period, scribes let a tablet&rsquo;s height grow about twice as fast as its width as the text grew longer, whereas in Early Dynastic IIIb both grew together, a rule no ancient text states.&rdquo;</p>
+<h3>3. Forms chosen by task inside one office</h3>
+<p>Within the same site, genre and museum, Ur III tablets that mention a seal (ki&scaron;ib) are thinner (partial r = {r('16_links.csv').query("period == 'Ur III' and concept == 'seal' and measure == 'thickness' and control == '+ museum'").r.iloc[0]:.2f}). This is a first measure of the B1&rsquo;s &ldquo;control over a range of forms&rdquo;.</p>
+<h3>Corrections to sections 4&ndash;6</h3>
+<ul>
+<li>The Ur III oil, beer, bread, garlic and potash links are largely one document type, the messenger text. Without the messenger texts identified in BDTNS, they shrink to about zero or to small values. The tablets are thicker, but &ldquo;squatter&rdquo; holds only for their text length: their raw height/width is not lower.</li>
+<li>The Old Babylonian &ldquo;livestock&rdquo; link comes largely from one group of about 76 fodder accounts in Philadelphia (CBS) that CDLI catalogues as legal. Within museum it mostly disappears.</li>
+<li>Middle Assyrian loan texts are taller than the other tablets of the period, but most of these have no genre in the catalogue, so they were not compared with the same genre.</li>
+<li>The continuity between periods in section 6 does not hold up. Tested on tablets rather than keywords, only Old Babylonian and Middle Assyrian resemble each other after correction for six tests. The Middle to Neo-Assyrian link is not significant, and a &ldquo;break&rdquo; at the Ur III collapse was never shown.</li>
+<li>The reliability cut-off of 0.4 for a &ldquo;clear&rdquo; period was set after the reliabilities were known.</li>
+<li>The BabyLemmatizer hard stop (over 50% agreement) failed for the second-millennium Babylonian model, at 35% on 1,295 words. I then limited the stop to models with at least 5,000 test words. That model lemmatized about 4,800 texts, so their keywords need checking.</li>
+</ul>
 <h2>1. Texts: where they come from and how they were lemmatized</h2>
 <p>Source order per tablet, as specified: existing lemmatization first (eBL editors, Oracc, ePSD2 lemmas kept in the BabyLemmatizer data), otherwise BabyLemmatizer on the best transliteration (OARE &gt; eBL &gt; Oracc &gt; CDLI). Tablets without a transliteration fall back to a CDLI translation where there is one. Date formulae and seal legends are left out of the topic features. The seal is kept as a separate diplomatic feature.</p>
 {fig('05_sources_by_period.png', 'Text source per tablet, by period (share of tablets).')}
@@ -90,7 +112,7 @@ Topics agree with the specialists&rsquo; text types: NMI {G.nmi.get('BDTNS text 
 <li>Most lemmas are machine output. Sumerian Ur III has no out-of-training check, because the Sumerian model was trained on ED, OAkk, Lagaš II, Ebla and OB administrative texts, not Ur III.</li>
 <li>The Ur III corpus dominates the topic model. The shape&ndash;topic links within other periods are in section 5 and the per-period files.</li>
 <li>Concept = English guide word. Different senses that share one guide word count as one concept.</li>
-<li>BabyLemmatizer agreement with eBL lemmas is good for first-millennium Babylonian, moderate for Neo-Assyrian, and not established for the second-millennium Babylonian model (only about 1,300 test words in eBL), which lemmatized about 4,800 OB/OA/MB texts. Concept agreement (same English guide word) is lower than lemma agreement, at about 0.6.</li>
+<li>BabyLemmatizer agreement with eBL lemmas is good for first-millennium Babylonian, moderate for Neo-Assyrian, and poor for the second-millennium Babylonian model (35%, on only about 1,300 test words in eBL), which lemmatized about 4,800 OB/OA/MB texts. Concept agreement (same English guide word) is lower than lemma agreement, at about 0.6.</li>
 <li>The prediction tests used 5 permutations per model (slow step), so per-topic p-values cannot go below 0.17. The macro-AUC null is clear-cut. The per-topic marks are indicative. Set ST_NPERM_PRED higher for a final run.</li>
 <li>Controls nest period, not the year inside a period. In Ur III, shape and text canonical variates drift together year by year (section 5), so part of the link may be shared chronology within the period.</li>
 </ul>
