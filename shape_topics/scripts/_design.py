@@ -39,4 +39,4 @@ def residualize(Y, C):
     """OLS residuals of Y on [1, C] (C already includes the fixed effects)."""
     A = np.column_stack([np.ones(len(C)), C]); beta, *_ = np.linalg.lstsq(A, Y, rcond=None); return Y - A @ beta
 def topic_cols(d): return [c for c in d.columns if c.startswith('T') and c[1:3].isdigit()]
-def domain_cols(): return [f'd_{x}' for x in DOMAINS if x != 'other']
+def domain_cols(): return [f'd_{x}' for x in DOMAINS if x != 'other'] + ['has_seal', 'sh_name', 'sh_number']

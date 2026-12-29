@@ -14,14 +14,14 @@ from sklearn.model_selection import StratifiedKFold, KFold, cross_val_predict
 from sklearn.metrics import log_loss, roc_auc_score
 from _cfg import *; from _design import *
 reset_checks()
-N_PERM = int(os.environ.get('ST_NPERM_PRED', 5)); rng = np.random.default_rng(SEED)
+N_JOBS = int(os.environ.get('ST_JOBS', 3)); N_PERM = int(os.environ.get('ST_NPERM_PRED', 5)); rng = np.random.default_rng(SEED)
 d = load(require_geom=True); TOP = topic_cols(d)
 y = d[TOP].values.argmax(1); keep = pd.Series(y).map(pd.Series(y).value_counts()) >= 50; d, y = d[keep.values].reset_index(drop=True), y[keep.values]
 classes = np.unique(y)
 C = controls(d); Sv, _, _ = shape_matrix(d, 'vae'); Sg, _, _ = shape_matrix(d, 'geom')
 skf = StratifiedKFold(5, shuffle=True, random_state=SEED)
 def cvp(X):
-    return cross_val_predict(LogisticRegression(C=1.0, max_iter=600), X, y, cv=skf, method='predict_proba')
+    return cross_val_predict(LogisticRegression(C=1.0, max_iter=600), X, y, cv=skf, method='predict_proba', n_jobs=N_JOBS)
 def scores(P):
     Y1 = (y[:, None] == classes[None]).astype(int)
     auc = [roc_auc_score(Y1[:, k], P[:, k]) for k in range(len(classes))]
@@ -45,7 +45,7 @@ G = pd.DataFrame(dict(topic=[TOP[k] for k in classes], n=[(y == k).sum() for k i
 G.to_csv(f'{RES}/10_auc_gain_by_topic.csv', index=False)
 check(res['M0 controls'][1] > 0.6, 'controls alone predict topics (macro AUC > 0.6)', auc=round(res['M0 controls'][1], 3))
 fig, ax = plt.subplots(figsize=(7, .28 * len(G) + 1.5)); yy = np.arange(len(G))[::-1]
-ax.barh(yy, G.gain, color=np.where(G.gain > G.null95, '#c0392b', '#95a5a6')); ax.scatter(G.null95, yy, marker='|', c='k', s=60, label='95% permutation null')
+ax.barh(yy, G.gain, color=np.where(G.gain > G.null95, PAL[0], GREY)); ax.scatter(G.null95, yy, marker='|', c='k', s=60, label='95% permutation null')
 ax.set_yticks(yy); ax.set_yticklabels(G.topic, fontsize=7); ax.set_xlabel('AUC gain from shape (VAE + measures) over controls'); ax.legend(fontsize=7)
 fig.tight_layout(); fig.savefig(f'{FIG}/10_auc_gain_by_topic.png', dpi=130)
 # Naive Bayes within period
@@ -63,7 +63,7 @@ for per, g in d.groupby('period'):
                    logloss_logit=log_loss(yk, PL, labels=cl), acc_logit=float((yk == cl[PL.argmax(1)]).mean())))
 NB = pd.DataFrame(nb); NB['gain_bits_per_tablet'] = (NB.logloss_base - NB.logloss_nb) / np.log(2); NB['gain_bits_logit'] = (NB.logloss_base - NB.logloss_logit) / np.log(2); NB.to_csv(f'{RES}/10_naive_bayes_by_period.csv', index=False); print(NB)
 fig, ax = plt.subplots(figsize=(6.5, .35 * len(NB) + 1.5)); NBs = NB.sort_values('gain_bits_logit'); yy2 = np.arange(len(NBs))
-ax.barh(yy2 - .2, NBs.gain_bits_logit, height=.4, color='#2c7fb8', label='logistic regression'); ax.barh(yy2 + .2, NBs.gain_bits_per_tablet, height=.4, color='#fdae61', label='Gaussian naive Bayes')
+ax.barh(yy2 - .2, NBs.gain_bits_logit, height=.4, color=PAL[0], label='logistic regression'); ax.barh(yy2 + .2, NBs.gain_bits_per_tablet, height=.4, color=PAL[1], label='Gaussian naive Bayes')
 ax.set_yticks(yy2); ax.set_yticklabels(NBs.period); ax.axvline(0, c='k', lw=.6); ax.legend(fontsize=7)
 ax.set_xlabel('information about the topic from shape alone, within period (bits/tablet over base rates; CV)')
 fig.tight_layout(); fig.savefig(f'{FIG}/10_nb_by_period.png', dpi=130)
@@ -73,6 +73,6 @@ for j, col in enumerate(scol):
     a = cross_val_predict(RidgeCV(alphas=[.1, 1, 10, 100]), C, S[:, j], cv=kf); b = cross_val_predict(RidgeCV(alphas=[.1, 1, 10, 100]), np.column_stack([C, Tw]), S[:, j], cv=kf)
     v = S[:, j].var(); rr.append(dict(feature=col, r2_controls=1 - ((S[:, j] - a) ** 2).mean() / v, r2_controls_topics=1 - ((S[:, j] - b) ** 2).mean() / v))
 RR = pd.DataFrame(rr); RR['gain'] = RR.r2_controls_topics - RR.r2_controls; RR.to_csv(f'{RES}/10_reverse_r2.csv', index=False); print(RR)
-fig, ax = plt.subplots(figsize=(6, 6)); RRs = RR.sort_values('gain'); ax.barh(RRs.feature, RRs.gain, color='#31a354')
+fig, ax = plt.subplots(figsize=(6, 6)); RRs = RR.sort_values('gain'); ax.barh(RRs.feature, RRs.gain, color=PAL[2])
 ax.set_xlabel('CV R² gain from topic weights over controls'); fig.tight_layout(); fig.savefig(f'{FIG}/10_reverse_r2.png', dpi=130)
 manifest('10_predictive_models', n=len(d), auc_M0=float(res['M0 controls'][1]), auc_M3=float(res['M3 +VAE+measures'][1]))

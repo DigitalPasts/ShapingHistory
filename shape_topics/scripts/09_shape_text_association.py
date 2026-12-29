@@ -83,7 +83,7 @@ def heat(df, q, thr, fn, title):
     fig.colorbar(im, label='partial correlation (controls: site x genre, length, damage)', shrink=.6)
     ax.set_title(title + '\n** family-wise 5% (permutation max-|r|), * FDR 5%', fontsize=9); fig.tight_layout(); fig.savefig(fn, dpi=130)
 heat(out[('topics', 'main')], out[('topics', 'q')], out[('topics', 'thr')], f'{FIG}/09_shape_x_topics.png', 'Shape features x text topics')
-heat(out[('domains', 'main')], out[('domains', 'q')], out[('domains', 'thr')], f'{FIG}/09_shape_x_domains.png', 'Shape features x semantic domains')
+heat(out[('domains', 'main')], out[('domains', 'q')], out[('domains', 'thr')], f'{FIG}/09_shape_x_domains.png', 'Shape features x semantic domains (+ seal legend present, share of names, share of numbers)')
 # what controls do: strongest |r| per variant
 fig, ax = plt.subplots(figsize=(6, 3.5))
 for v in variants: ax.hist(np.abs(out[('topics', v)].values).ravel(), bins=40, histtype='step', label=v)

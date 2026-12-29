@@ -32,16 +32,18 @@ def binned(g, w):
     g = g.assign(bin=(g.year // w) * w + w / 2); n = g.groupby('bin').size(); ok = n[n >= MIN_BIN].index
     sh = pd.crosstab(g.bin, g.cluster, normalize='index').loc[ok]
     m = g.groupby('bin')[['shape_cv1', 'text_cv1']].agg(['mean', 'sem']).loc[ok]; return sh, m, n.loc[ok]
-cols = plt.cm.tab10(np.linspace(0, 1, 10))
+cols = PAL + [GREY] * 20
 def panel(axs, g, w, lo, hi, title):
-    sh, m, n = binned(g, w)
+    sh, m, n = binned(g, w); lo, hi = sh.index.min() - w, sh.index.max() + w  # axis = bins that have data
     ax = axs[0]; bottom = np.zeros(len(sh)); x = sh.index.values
     for k, c_ in enumerate(sh.columns): ax.bar(x, sh[c_].values, width=w * .9, bottom=bottom, color=cols[k % 10], label=f'cluster {c_}'); bottom += sh[c_].values
     ax.set_ylabel('share of tablets'); ax.set_title(title, fontsize=9); markers(ax, lo, hi)
+    if title.startswith('Ur III'): ax.legend(fontsize=6.5, loc='lower left')
     ax = axs[1]
-    for v, c_ in (('shape_cv1', '#1f77b4'), ('text_cv1', '#ff7f0e')):
+    for v, c_ in (('shape_cv1', PAL[0]), ('text_cv1', PAL[1])):
         ax.errorbar(x, m[(v, 'mean')], yerr=1.96 * m[(v, 'sem')], fmt='o-', ms=3, lw=1, color=c_, label=v.replace('_cv1', ' canonical variate 1'))
-    ax.axhline(0, c='grey', lw=.5); ax.set_ylabel('z'); markers(ax, lo, hi, labels=False)
+    ax.axhline(0, c='grey', lw=.5); ax.set_ylabel('mean canonical variate (z, 95% CI)'); markers(ax, lo, hi, labels=False)
+    if title.startswith('Ur III'): ax.legend(fontsize=6.5, loc='lower right')
     for a in axs: a.set_xlim(hi, lo)
     axs[1].set_xlabel('year BCE'); return sh, m, n
 # (c) coupling vs centralization
@@ -69,14 +71,15 @@ pst = cw.groupby('corpus_period').apply(lambda g: pd.Series(dict(start=-g.period
 per_n = d.period.value_counts(); pers = [p for p in pst.loc[pst.index.isin(per_n[per_n >= MIN_BIN].index)].sort_values('start', ascending=False).index]
 sh = pd.crosstab(d.period, d.cluster, normalize='index').loc[pers]
 m = d.groupby('period')[['shape_cv1', 'text_cv1']].agg(['mean', 'sem']).loc[pers]
-fig, axs = plt.subplots(2, 1, figsize=(13, 8), sharex=True); x = np.arange(len(pers)); bottom = np.zeros(len(pers))
+fig, axs = plt.subplots(3, 1, figsize=(13, 10), sharex=True, gridspec_kw=dict(height_ratios=[3, 2, 1.4])); x = np.arange(len(pers)); bottom = np.zeros(len(pers))
 for k, c_ in enumerate(sh.columns): axs[0].bar(x, sh[c_].values, bottom=bottom, color=cols[k % 10], label=f'topic cluster {c_}'); bottom += sh[c_].values
 axs[0].set_ylabel('share of tablets (dominant topic)'); axs[0].legend(ncol=6, fontsize=7, loc='lower left', bbox_to_anchor=(0, -0.13))
 pr_ = PR.reindex(pers)
-axs[1].bar(x, pr_.r1, color='#9ecae1', label='CCA r1 shape x topics within period'); axs[1].plot(x, pr_.null95, 'k_', ms=14, label='95% permutation null')
-axs[1].set_ylabel('canonical correlation'); ax2 = axs[1].twinx(); ax2.plot(x, pr_.centralization_mean, 's--', c='#6a3d9a', ms=4, label='centralization (codebook mean)')
-ax2.plot(x, pr_.STD, 'd:', c='#e31a1c', ms=4, label='STD (standardisation)'); ax2.set_ylabel('codebook score (1-3)'); ax2.set_ylim(.8, 3.2)
-h1, l1 = axs[1].get_legend_handles_labels(); h2, l2 = ax2.get_legend_handles_labels(); axs[1].legend(h1 + h2, l1 + l2, fontsize=6.5, loc='upper left', ncol=2)
+axs[1].bar(x, pr_.r1, color=PAL[0], label='CCA r1 shape x topics within period'); axs[1].plot(x, pr_.null95, 'k_', ms=14, label='95% permutation null')
+axs[1].set_ylabel('canonical correlation'); axs[1].legend(fontsize=6.5, loc='upper left', ncol=2)
+axs[2].plot(x, cz.mean(1).reindex(pers).values, 's-', c=PAL[6], ms=5, lw=1.5, label='centralization (mean of 12 codebook parameters)')
+axs[2].plot(x, cz['STD'].reindex(pers).values, 'd-', c=PAL[1], ms=5, lw=1.5, label='STD (standardisation parameter)'); axs[2].set_ylabel('codebook score'); axs[2].set_ylim(.8, 3.2)
+axs[2].legend(fontsize=6.5, loc='lower right', ncol=2)
 ev_by = {p: [] for p in pers}
 for _, e in EV.iterrows():
     for p in str(e.periods).split(';')[:1]:
@@ -84,19 +87,21 @@ for _, e in EV.iterrows():
         if p in ev_by: ev_by[p].append(f"{e.short}")
 for i, p in enumerate(pers):
     if ev_by[p]:
-        axs[1].axvline(i, color='#b03a2e', lw=.5, alpha=.5)
-        axs[0].text(i, 1.01, '\n'.join(sorted(set(ev_by[p]))[:4]) + (f"\n+{len(set(ev_by[p])) - 4}" if len(set(ev_by[p])) > 4 else ''), fontsize=4.8, color='#b03a2e', va='bottom', ha='center')
-axs[1].set_xticks(x); axs[1].set_xticklabels([f"{p}\n{int(pst.start[p])}-{int(pst.stop[p])}\n(n={per_n[p]})" for p in pers], fontsize=6.5)
+        ev_ = sorted(set(ev_by[p]), key=lambda t: -float(t.split()[-1]) if t.split()[-1].isdigit() else 0)
+        axs[0].text(i, 1.02, '\n'.join(ev_[:3]) + (f"\n+{len(ev_) - 3} more" if len(ev_) > 3 else ''), fontsize=5.6, linespacing=1.25, color='#b03a2e', va='bottom', ha='center')
+axs[0].set_ylim(0, 1.38); axs[0].set_yticks([0, .2, .4, .6, .8, 1])
+axs[2].set_xticks(x); axs[2].set_xticklabels([f"{p}\n{int(pst.start[p])}-{int(pst.stop[p])}\n(n={per_n[p]})" for p in pers], fontsize=6.5)
 fig.suptitle('Long run, period by period. Top: topic clusters (topics grouped by their shape profile); red = turning-point candidates in the period.\nBottom: strength of the shape-topic link within each period, with the political (centralization) scores', fontsize=9)
 fig.tight_layout(rect=(0, 0, 1, .93)); fig.savefig(f'{FIG}/11_longrun.png', dpi=140)
 pd.concat([sh.add_prefix('cluster_'), m.set_axis(['_'.join(c) for c in m.columns], axis=1), per_n.rename('n')], axis=1).loc[pers].to_csv(f'{RES}/11_longrun_periods.csv')
 # (b) dated periods
 groups = [('Ur III', ['Ur III'], 5), ('Old Babylonian', ['Old Babylonian', 'Early Old Babylonian'], 10), ('Neo-Assyrian', ['Neo-Assyrian'], 10),
           ('Neo-Babylonian & Achaemenid', ['Neo-Babylonian', 'Achaemenid'], 10), ('Middle Babylonian', ['Middle Babylonian'], 10)]
-fig, axs = plt.subplots(2, len(groups), figsize=(4 * len(groups), 6.5)); rows = []
+groups = [gr for gr in groups if (d.period.isin(gr[1]) & d.dated).sum() >= 3 * MIN_BIN]  # groups with too few dated tablets are left out
+print('dated groups:', [gr[0] for gr in groups])
+fig, axs = plt.subplots(2, len(groups), figsize=(4.4 * len(groups), 6.8)); rows = []
 for j, (name, per, w) in enumerate(groups):
     g = d[d.period.isin(per) & d.dated]
-    if len(g) < 3 * MIN_BIN: axs[0, j].set_title(f'{name}: too few dated'); continue
     lo, hi = g.year.quantile(.005), g.year.quantile(.995); g = g[g.year.between(lo, hi)]
     sh, m, n = panel(axs[:, j], g, w, lo, hi, f'{name} (dated, {len(g)} tablets)')
     rows.append(pd.concat([sh.add_prefix('cluster_'), m, n.rename('n')], axis=1).assign(group=name))

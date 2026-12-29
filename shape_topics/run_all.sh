@@ -25,6 +25,8 @@ $PY 06_lexicon.py
 $PY 07_text_features.py
 $PY 08_topics.py
 $PY 09_shape_text_association.py
+$PY 09b_keywords.py
 $PY 10_predictive_models.py
 $PY 11_chronology_politics.py
+$PY 12_report.py
 $PY -m pytest -q ../tests

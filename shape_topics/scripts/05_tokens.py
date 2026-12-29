@@ -74,6 +74,7 @@ parts.append(B[cols])
 T = pd.concat(parts, ignore_index=True)
 T['lang'] = T.lang.fillna('').str.lower().str[:3].replace({'': None})
 T = flag_dates(T); T['id'] = T.P.map(P2id)
+T['seal_line'] = (T.source == 'bl_cdli') & T.line.astype(str).str.startswith('seal:')   # seal legends: not the text's topic
 check(T.id.notna().all(), 'every token belongs to a corpus tablet')
 check(T.groupby('P').source.nunique().max() == 1, 'exactly one source per tablet')
 T.to_parquet(f'{WORK}/tokens.parquet', index=False)

@@ -94,3 +94,12 @@ def wordnet_domain(gloss, pos):
                 if h in clos: return d, s.lexname()
     ln = ss[0].lexname()
     return LEX.get(ln, 'other' if ln.startswith('adj') else None), ln
+# seven macro groups for figures (8 colours max); the rest of 'other' stays grey
+MACRO = {'livestock & food': ['animals', 'cereals', 'food_drink', 'plants_wood'],
+         'materials & objects': ['textiles', 'metals_stones', 'oils_substances', 'objects_tools', 'buildings', 'water_boats'],
+         'people & household': ['people_occupations', 'kinship_household'],
+         'exchange, law & counting': ['trade_finance', 'transfer_possession', 'law', 'measures_numbers'],
+         'state & war': ['rulership_admin', 'military'],
+         'gods, omens & body': ['cult_divinity', 'divination_astral', 'body_medicine'],
+         'land & movement': ['land_agriculture', 'motion_travel']}
+MACRO_OF = {d: m for m, ds in MACRO.items() for d in ds}

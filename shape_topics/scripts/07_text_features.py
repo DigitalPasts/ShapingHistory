@@ -13,8 +13,8 @@ from _domains import DOMAINS, wordnet_domain
 reset_checks()
 MIN_CONTENT = int(os.environ.get('ST_MIN_CONTENT', 5)); MIN_SCORE = float(os.environ.get('ST_MIN_SCORE', 1))
 c = pd.read_parquet(f'{WORK}/corpus.parquet', columns=['id', 'P', 'period', 'genre'])
-T = pd.read_parquet(f'{WORK}/tokens.parquet', columns=['id', 'source', 'lemma', 'pos', 'gw', 'lang', 'date_line', 'ebl_id', 'form', 'score'])
-T = T[~T.date_line]
+T = pd.read_parquet(f'{WORK}/tokens.parquet', columns=['id', 'source', 'lemma', 'pos', 'gw', 'lang', 'date_line', 'ebl_id', 'form', 'score', 'seal_line'])
+T = T[~T.date_line & ~T.seal_line]   # date formulae and seal legends are left out of the topic features
 T.loc[T.score < MIN_SCORE, ['lemma', 'gw']] = None   # BabyLemmatizer analyses it marks as least reliable (score 0) count as unlemmatized
 L = pd.read_parquet(f'{WORK}/lexicon.parquet')
 T['pos'] = T.pos.fillna('')
@@ -45,6 +45,8 @@ TF = td.div(td.sum(1), axis=0).add_prefix('d_'); TF['tier'] = 'translation'; TF[
 F = pd.concat([F, TF[~TF.index.isin(F.index)]])
 F.index.name = 'id'; F = F.reset_index()
 F = c.merge(F, on='id', how='left'); F['tier'] = F.tier.fillna('none')
+SEAL = set(pd.read_parquet(f'{WORK}/cdli_lines.parquet', columns=['id', 'surface']).query("surface == 'seal'").id)
+F['has_seal'] = F.id.isin(SEAL).astype(float)   # CDLI ATF has a seal-impression legend: a diplomatic feature, kept apart from topics
 F['analysis'] = (F.n_content >= MIN_CONTENT) & (F.tier != 'none')
 check(F.id.is_unique and len(F) == len(c), 'one feature row per corpus tablet')
 dcols = [f'd_{d}' for d in DOMAINS]

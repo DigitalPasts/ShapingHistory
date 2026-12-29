@@ -58,3 +58,7 @@ def bl_model(period, lang, genre):
     if l.startswith('akk') or l == '' or p in ('Old Babylonian', 'Middle Babylonian', 'Old Assyrian', 'Early Old Babylonian', 'Old Akkadian', 'Middle Hittite', 'Middle Elamite'):
         return 'babylonian-2nd'
     return None
+
+# categorical palette (fixed order, never cycled; dataviz skill default, validated for CVD on white)
+PAL = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647']
+GREY = '#b0b0b0'

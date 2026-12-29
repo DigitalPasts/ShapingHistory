@@ -1,0 +1,102 @@
+"""Step 12. Build the results page (results/report/index.html + figure copies) from the result tables and figures of
+steps 1-11. Every number on the page is read from a file written by the pipeline; nothing is typed in by hand."""
+import os, json, shutil, html, numpy as np, pandas as pd
+from _cfg import *
+reset_checks()
+OUT = f'{RES}/report'; os.makedirs(OUT, exist_ok=True)
+m = json.load(open(f'{WORK}/manifest.json'))
+r = lambda f: pd.read_csv(f'{RES}/{f}')
+src = r('05_sources_by_period.csv').set_index('period'); tiers = r('07_tiers_by_period.csv').set_index('period')
+k = r('08_k_selection.csv'); TP = r('08_topics.csv'); G = r('08_genre_checks.csv').set_index('label')
+cca = r('09_cca.csv'); TC = r('09_topic_clusters.csv'); KW = r('09b_keywords.csv')
+LM = r('10_logistic_models.csv').set_index('model'); AG = r('10_auc_gain_by_topic.csv'); NB = r('10_naive_bayes_by_period.csv'); RR = r('10_reverse_r2.csv')
+PR = pd.read_csv(f'{RES}/11_coupling_by_period.csv', index_col=0); SPC = r('11_coupling_vs_centralization.csv').iloc[0]
+val = r('04c_bl_validation.csv') if os.path.exists(f'{RES}/04c_bl_validation.csv') else None
+PCm = pd.read_csv(f'{RES}/09_partial_corr_topics_main.csv', index_col=0); Q = pd.read_csv(f'{RES}/09_partial_corr_topics_main_q.csv', index_col=0)
+n_text = int((src.drop(columns=['none'], errors='ignore')).values.sum()); n_all = int(src.values.sum()); n_an = int(tiers.analysed.sum())
+for f in sorted(os.listdir(FIG)):
+    if f.endswith('.png'): shutil.copy(f'{FIG}/{f}', f'{OUT}/{f}')
+e = html.escape
+def table(df, cols=None, fmt=None):
+    df = df[cols] if cols else df; fmt = fmt or {}
+    h = ''.join(f'<th>{e(str(c))}</th>' for c in df.columns)
+    rows = ''.join('<tr>' + ''.join(f'<td>{e(fmt[c](v) if c in fmt else (f"{v:.3f}" if isinstance(v, float) else str(v)))}</td>' for c, v in zip(df.columns, row)) + '</tr>' for row in df.itertuples(index=False))
+    return f'<div class="scroll"><table><thead><tr>{h}</tr></thead><tbody>{rows}</tbody></table></div>'
+def fig(f, cap): return f'<figure><img src="{f}" alt="{e(cap)}" loading="lazy"><figcaption>{e(cap)}</figcaption></figure>' if os.path.exists(f'{OUT}/{f}') else ''
+# strongest family-wise significant shape-topic pairs
+thr = m['09_shape_text_association']['thr_topics']
+pairs = PCm.stack().rename('r').reset_index().rename(columns={'level_0': 'feature', 'level_1': 'topic'})
+pairs = pairs[pairs.r.abs() >= thr].reindex(pairs.r.abs().sort_values(ascending=False).index).dropna().head(12)
+cl = TC.groupby('cluster').topic.apply(lambda s: '; '.join(s)).reset_index()
+gain_sig = AG[AG.gain > AG.null95]
+kw_neg = ', '.join(KW.sort_values('shape_cv1').head(12).concept); kw_pos = ', '.join(KW.sort_values('shape_cv1').tail(12).concept[::-1])
+body = f'''
+<header><h1>Tablet shape tracks what the text is about, beyond genre</h1>
+<p class="lede">Shape and topic are linked in {n_an:,} lemmatized tablets, after the controls (site &times; genre, text length, damage). The first canonical correlation between the 24 shape measures and the {len(TP)} text topics is <b>{cca.r[0]:.2f}</b>; shuffling shapes within period &times; genre gives at most {cca.null95[0]:.2f}.
+The topics split into {TC.cluster.nunique()} groups by their shape profile. On the keyword map, words of one kind sit at one end of the shape axis ({e(kw_neg)}) and words of another kind at the other ({e(kw_pos)}).</p>
+<div class="kpis">
+<div><b>{n_all:,}</b><span>silhouettes with VAE vectors</span></div>
+<div><b>{n_text:,}</b><span>with a transliteration found</span></div>
+<div><b>{n_an:,}</b><span>with &ge;5 content lemmas (analysed)</span></div>
+<div><b>{cca.r[0]:.2f}</b><span>shape&ndash;topic canonical r (null 95%: {cca.null95[0]:.2f})</span></div>
+</div></header>
+{fig('09_shape_x_topics.png', 'Partial correlations of each shape feature (rows) with each topic (columns), after the controls. ** family-wise 5% (permutation max-|r|), * FDR 5%. Rows and columns are clustered.')}
+<h2>1. Texts: where they come from and how they were lemmatized</h2>
+<p>Source order per tablet, as specified: existing lemmatization first (eBL editors, Oracc, ePSD2 lemmas kept in the BabyLemmatizer data), otherwise BabyLemmatizer on the best transliteration (OARE &gt; eBL &gt; Oracc &gt; CDLI). Tablets without a transliteration fall back to a CDLI translation where there is one. Date formulae and seal legends are left out of the topic features. The seal is kept as a separate diplomatic feature.</p>
+{fig('05_sources_by_period.png', 'Text source per tablet, by period (share of tablets).')}
+{('<p>BabyLemmatizer checked against eBL editors&rsquo; lemmas, on texts outside its training data:</p>' + table(val, fmt={'texts': str, 'words': str})) if val is not None else ''}
+<h2>2. Topics from lemmas, checked against genre and text type</h2>
+<p>Each content lemma becomes an English concept (its guide word), so Sumerian and Akkadian words for the same thing count together. NMF topic model, K chosen by stability across random starts (K = {m['08_topics']['K']}).
+Topics agree with the specialists&rsquo; text types: NMI {G.nmi.get('BDTNS text type (Ur III)', np.nan):.2f} with BDTNS (Ur III), {G.nmi.get('Archibab type (OB)', np.nan):.2f} with Archibab (OB), {G.nmi.get('OARE genre (OA)', np.nan):.2f} with OARE (OA), and {G.nmi.get('CDLI genre', np.nan):.2f} with CDLI genre. The last column gives how much of each topic genre and period explain (R&sup2;). Low values mean the topic divides a genre, such as Administrative into barley, beer and bread, sheep, oxen, textiles and reed.</p>
+{table(TP, ['label', 'main_domain', 'n_dominant', 'genre_mix', 'period_mix', 'r2_genre_period'], {'n_dominant': lambda v: f'{v:,}', 'r2_genre_period': lambda v: f'{v:.2f}'})}
+{fig('08_topics_vs_genre.png', 'Dominant topic vs CDLI genre (share of each genre).')}
+{fig('07_domains_by_period.png', 'Semantic domains (LAD > hand-checked overrides > WordNet) by period.')}
+<h2>3. Which shapes go with which topics</h2>
+<p>Strongest family-wise significant pairs (partial r):</p>
+{table(pairs, fmt={'r': lambda v: f'{v:+.3f}'})}
+<p>Topic groups by shape profile (hierarchical clustering of the topics&rsquo; correlation profiles):</p>{table(cl)}
+{fig('09b_keyword_map.png', 'Keywords placed by their correlation with the first two shape canonical variates (residualised). Coloured: beyond the 95% permutation max-|r|.')}
+{fig('09_shape_x_domains.png', 'Shape features x semantic domains, plus seal legend present and shares of names and numbers.')}
+{fig('09_controls_effect.png', 'How the controls change the size of the shape-topic correlations.')}
+<h2>4. Prediction tests: logistic regression and naive Bayes</h2>
+<p>Predicting a tablet&rsquo;s dominant topic: controls alone give macro AUC {LM.macro_auc['M0 controls']:.3f}; adding VAE and measures gives {LM.macro_auc['M3 +VAE+measures']:.3f} (95% of within-stratum shuffles stay below {LM.null_macro_auc_95.iloc[0]:.3f}). {len(gain_sig)} of {len(AG)} topics gain more than their permutation null.</p>
+{table(LM.reset_index(), fmt={})}
+{fig('10_auc_gain_by_topic.png', 'AUC gain per topic from shape over controls; ticks = 95% permutation null.')}
+{fig('10_nb_by_period.png', 'Within each period, shape alone: information about the topic over base rates (logistic regression vs Gaussian naive Bayes).')}
+{fig('10_reverse_r2.png', 'Reverse direction: how much topic weights add to explaining each shape feature (CV R² gain over controls).')}
+<h2>5. Time, turning points and political scores</h2>
+<p>Coupling within each period (canonical r minus its permutation-null mean) against the centralization codebook: Spearman {SPC.rho_mean:+.2f} (p = {SPC.p_mean:.2f}) with the mean score and {SPC.rho_std:+.2f} (p = {SPC.p_std:.2f}) with standardisation (STD), n = {int(SPC.n)} periods. This is exploratory.</p>
+{fig('11_longrun.png', 'Period by period: topic clusters, shape-topic coupling, codebook scores; turning-point candidates listed per period.')}
+{fig('11_dated_periods.png', 'Within dated periods: topic clusters and canonical variates per time bin; red lines = turning-point candidates.')}
+{fig('11_coupling_vs_centralization.png', 'Coupling vs centralization scores, per period.')}
+{table(PR.reset_index(), ['period', 'n', 'r1', 'null95', 'coupling', 'centralization_mean', 'STD'], {'n': str})}
+<h2>Caveats</h2>
+<ul>
+<li>The VAE was trained with an auxiliary period loss, so every test controls period (inside site &times; genre).</li>
+<li>Silhouettes carry collection history (museum lots). Museum is not controlled, following the decision of 22 Dec 2026.</li>
+<li>Most lemmas are machine output. Sumerian Ur III has no out-of-training check, because the Sumerian model was trained on ED, OAkk, Lagaš II, Ebla and OB administrative texts, not Ur III.</li>
+<li>The Ur III corpus dominates the topic model. The shape&ndash;topic links within other periods are in section 5 and the per-period files.</li>
+<li>Concept = English guide word. Different senses that share one guide word count as one concept.</li>
+</ul>
+<p class="small">Code: branch claude/project-thread-aie4ip, folder shape_topics/ (run_all.sh). Each step has hard checks (WORK/checks_*.jsonl) and a manifest of inputs (md5) and row counts.</p>
+'''
+page = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tablet shape and text topics</title>
+<meta name="claude:search" content="Results report of an experiment linking cuneiform tablet shape features (VAE vectors and silhouette measures) to text topics derived from lemmatized transliterations. Heatmaps, keyword map, prediction tests and a period-by-period view with turning points and centralization scores. Research report, figures and tables.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap">
+<style>
+:root{{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mut:light-dark(#555,#aaa);--line:light-dark(#ddd,#333);--acc:#e4002b}}
+:root[data-theme=light]{{color-scheme:light}}:root[data-theme=dark]{{color-scheme:dark}}
+*{{box-sizing:border-box;min-width:0}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}}
+main{{max-width:1240px;margin:0 auto;padding:24px 16px 64px}}header{{border-top:8px solid var(--ink);padding-top:16px}}
+h1{{font-family:Archivo;font-stretch:112%;font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px}}
+h2{{font-size:24px;margin:48px 0 8px;border-top:2px solid var(--ink);padding-top:10px}}.lede{{font-size:18px;max-width:70ch}}
+.kpis{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px;margin:20px 0}}.kpis div{{border-top:3px solid var(--acc);padding-top:6px}}
+.kpis b{{display:block;font-size:34px;font-weight:800}}.kpis span{{color:var(--mut);font-size:14px}}
+figure{{margin:24px 0}}img{{max-width:100%;height:auto;background:#fff}}figcaption{{color:var(--mut);font-size:14px;max-width:80ch}}
+.scroll{{overflow-x:auto}}table{{border-collapse:collapse;font-size:14px;margin:12px 0}}td,th{{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}}
+th{{font-weight:600}}.small{{color:var(--mut);font-size:13px}}p,ul{{max-width:75ch}}
+</style></head><body><main>{body}</main></body></html>'''
+open(f'{OUT}/index.html', 'w').write(page)
+check(os.path.getsize(f'{OUT}/index.html') > 5000, 'report written', bytes=os.path.getsize(f'{OUT}/index.html'))
+manifest('12_report', figures=len([f for f in os.listdir(OUT) if f.endswith('.png')]))
