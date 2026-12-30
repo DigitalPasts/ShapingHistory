@@ -1,0 +1,9 @@
+task,classifier,numbers,tablets,accuracy,balanced_accuracy,macro_f1,balanced_accuracy_administrative_only,balanced_accuracy_inside_periods
+period,logistic regression,1536,6667,0.5362,0.3968,0.3518,0.3971,
+period,boosted trees,1536,6667,0.6321,0.3605,0.3843,0.3576,
+period,logistic regression,24,6667,0.3345,0.4263,0.2136,0.4458,
+period,boosted trees,24,6667,0.532,0.3675,0.3301,0.3726,
+genre,logistic regression,1536,5848,0.4904,0.2649,0.2184,,0.3083
+genre,boosted trees,1536,5848,0.5858,0.2764,0.2452,,0.3522
+genre,logistic regression,24,5848,0.4463,0.281,0.2128,,0.2846
+genre,boosted trees,24,5848,0.527,0.2867,0.239,,0.3352

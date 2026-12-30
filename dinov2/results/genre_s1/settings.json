@@ -1,0 +1,31 @@
+{
+ "task": "genre",
+ "seed": 1,
+ "epochs": 10,
+ "patience": 3,
+ "batch": 64,
+ "lr": 1e-05,
+ "head_lr": 0.001,
+ "workers": 8,
+ "limit": null,
+ "tag": "",
+ "out": "../runs",
+ "kind": "finetuned",
+ "start": "vit_base_patch14_dinov2.lvd142m",
+ "classes": [
+  "Administrative",
+  "Divination",
+  "Historiography",
+  "Legal",
+  "Letter",
+  "Lexicography",
+  "Literature",
+  "Magic",
+  "Monumental",
+  "Technical"
+ ],
+ "device": "cuda",
+ "torch": "2.16.0+cu132",
+ "train": 40928,
+ "val": 5848
+}

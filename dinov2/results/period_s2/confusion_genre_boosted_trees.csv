@@ -1,0 +1,11 @@
+label,Administrative,Divination,Legal,Letter,Lexicography,Literature,Magic,Monumental,Technical
+Administrative,2925,21,454,135,178,217,2,12,12
+Divination,4,92,3,19,4,18,7,2,2
+Historiography,3,0,2,2,5,1,1,0,0
+Legal,149,6,252,83,28,45,0,0,2
+Letter,63,17,63,184,6,35,2,2,0
+Lexicography,18,20,10,6,121,59,8,1,7
+Literature,34,49,10,18,75,121,5,0,8
+Magic,10,25,3,3,8,21,8,1,2
+Monumental,8,11,3,3,4,6,4,9,2
+Technical,5,14,8,14,20,22,6,0,0

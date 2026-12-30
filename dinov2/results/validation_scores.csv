@@ -1,4 +1,20 @@
 task,classifier,numbers,tablets,accuracy,balanced_accuracy,macro_f1,balanced_accuracy_administrative_only,balanced_accuracy_inside_periods,run
+period,logistic regression,1536,6667,0.5362,0.3968,0.3518,0.3971,,adapted_s0
+period,boosted trees,1536,6667,0.6321,0.3605,0.3843,0.3576,,adapted_s0
+period,logistic regression,24,6667,0.3345,0.4263,0.2136,0.4458,,adapted_s0
+period,boosted trees,24,6667,0.532,0.3675,0.3301,0.3726,,adapted_s0
+genre,logistic regression,1536,5848,0.4904,0.2649,0.2184,,0.3083,adapted_s0
+genre,boosted trees,1536,5848,0.5858,0.2764,0.2452,,0.3522,adapted_s0
+genre,logistic regression,24,5848,0.4463,0.281,0.2128,,0.2846,adapted_s0
+genre,boosted trees,24,5848,0.527,0.2867,0.239,,0.3352,adapted_s0
+period,logistic regression,1536,6667,0.5334,0.4373,0.3803,0.4154,,adapted_s0_448
+period,boosted trees,1536,6667,0.6228,0.3828,0.4142,0.3706,,adapted_s0_448
+period,logistic regression,24,6667,0.2893,0.3919,0.1927,0.3569,,adapted_s0_448
+period,boosted trees,24,6667,0.4999,0.3583,0.3255,0.3483,,adapted_s0_448
+genre,logistic regression,1536,5848,0.4776,0.2602,0.2126,,0.3078,adapted_s0_448
+genre,boosted trees,1536,5848,0.5857,0.2804,0.2496,,0.3618,adapted_s0_448
+genre,logistic regression,24,5848,0.4155,0.287,0.2022,,0.2933,adapted_s0_448
+genre,boosted trees,24,5848,0.5002,0.2659,0.223,,0.3263,adapted_s0_448
 period,logistic regression,1536,6667,0.5628,0.466,0.4044,0.4508,,adapted_s0_trial
 period,boosted trees,1536,6667,0.649,0.4096,0.4368,0.3917,,adapted_s0_trial
 period,logistic regression,24,6667,0.3208,0.4344,0.208,0.4058,,adapted_s0_trial
@@ -7,6 +23,60 @@ genre,logistic regression,1536,5848,0.4998,0.2877,0.232,,0.3079,adapted_s0_trial
 genre,boosted trees,1536,5848,0.5985,0.3062,0.2755,,0.385,adapted_s0_trial
 genre,logistic regression,24,5848,0.46,0.2888,0.2146,,0.2905,adapted_s0_trial
 genre,boosted trees,24,5848,0.5279,0.2869,0.2367,,0.3136,adapted_s0_trial
+period,logistic regression,1536,6667,0.4827,0.3819,0.2957,0.3622,,genre_s0
+period,boosted trees,1536,6667,0.5653,0.3215,0.3242,0.3014,,genre_s0
+period,logistic regression,24,6667,0.2952,0.3505,0.1846,0.3165,,genre_s0
+period,boosted trees,24,6667,0.4908,0.3038,0.2667,0.2929,,genre_s0
+genre,logistic regression,1536,5848,0.4978,0.3082,0.2434,,0.336,genre_s0
+genre,boosted trees,1536,5848,0.5622,0.3015,0.2646,,0.3485,genre_s0
+genre,logistic regression,24,5848,0.459,0.319,0.2303,,0.2857,genre_s0
+genre,boosted trees,24,5848,0.5253,0.3032,0.2499,,0.3295,genre_s0
+genre,the model's own layer,1536,5848,0.4986,0.2946,0.2062,,0.3481,genre_s0
+period,logistic regression,1536,6667,0.5752,0.4689,0.4035,0.4587,,genre_s1
+period,boosted trees,1536,6667,0.6567,0.4487,0.4565,0.4306,,genre_s1
+period,logistic regression,24,6667,0.3985,0.4886,0.2584,0.4346,,genre_s1
+period,boosted trees,24,6667,0.5883,0.4109,0.3762,0.3974,,genre_s1
+genre,logistic regression,1536,5848,0.5284,0.3152,0.2578,,0.3669,genre_s1
+genre,boosted trees,1536,5848,0.6206,0.3405,0.3066,,0.3958,genre_s1
+genre,logistic regression,24,5848,0.4942,0.3574,0.2702,,0.3605,genre_s1
+genre,boosted trees,24,5848,0.5778,0.3567,0.3006,,0.3867,genre_s1
+genre,the model's own layer,1536,5848,0.5063,0.3406,0.2588,,0.3565,genre_s1
+period,logistic regression,1536,6667,0.5754,0.488,0.4153,0.4545,,genre_s2
+period,boosted trees,1536,6667,0.6597,0.4531,0.4717,0.4231,,genre_s2
+period,logistic regression,24,6667,0.3808,0.4425,0.2398,0.4322,,genre_s2
+period,boosted trees,24,6667,0.5869,0.4322,0.3919,0.395,,genre_s2
+genre,logistic regression,1536,5848,0.5176,0.2936,0.2439,,0.3513,genre_s2
+genre,boosted trees,1536,5848,0.6127,0.3353,0.3027,,0.3899,genre_s2
+genre,logistic regression,24,5848,0.5,0.3675,0.2714,,0.3437,genre_s2
+genre,boosted trees,24,5848,0.572,0.3404,0.286,,0.386,genre_s2
+genre,the model's own layer,1536,5848,0.6082,0.3119,0.2592,,0.326,genre_s2
+period,logistic regression,1536,6667,0.5914,0.4789,0.4321,0.4542,,period_s0
+period,boosted trees,1536,6667,0.6688,0.4835,0.4892,0.4627,,period_s0
+period,logistic regression,24,6667,0.5187,0.5569,0.3826,0.5695,,period_s0
+period,boosted trees,24,6667,0.6175,0.4886,0.4515,0.466,,period_s0
+period,the model's own layer,1536,6667,0.4771,0.5336,0.3715,0.5392,,period_s0
+genre,logistic regression,1536,5848,0.5286,0.3156,0.2554,,0.35,period_s0
+genre,boosted trees,1536,5848,0.6229,0.3316,0.293,,0.4034,period_s0
+genre,logistic regression,24,5848,0.507,0.3373,0.2563,,0.3356,period_s0
+genre,boosted trees,24,5848,0.5831,0.3138,0.2669,,0.3848,period_s0
+period,logistic regression,1536,6667,0.6243,0.5156,0.4782,0.491,,period_s1
+period,boosted trees,1536,6667,0.7,0.5281,0.537,0.5131,,period_s1
+period,logistic regression,24,6667,0.5668,0.6055,0.4184,0.6198,,period_s1
+period,boosted trees,24,6667,0.6532,0.5302,0.5003,0.512,,period_s1
+period,the model's own layer,1536,6667,0.5505,0.554,0.4011,0.5346,,period_s1
+genre,logistic regression,1536,5848,0.5299,0.3123,0.2558,,0.3699,period_s1
+genre,boosted trees,1536,5848,0.6402,0.3505,0.3142,,0.4094,period_s1
+genre,logistic regression,24,5848,0.5031,0.3367,0.2613,,0.3277,period_s1
+genre,boosted trees,24,5848,0.5932,0.347,0.2948,,0.3906,period_s1
+period,logistic regression,1536,6667,0.6409,0.5125,0.483,0.4909,,period_s2
+period,boosted trees,1536,6667,0.6993,0.5245,0.5391,0.4945,,period_s2
+period,logistic regression,24,6667,0.5982,0.5772,0.4494,0.6061,,period_s2
+period,boosted trees,24,6667,0.6591,0.5381,0.5196,0.5295,,period_s2
+period,the model's own layer,1536,6667,0.6253,0.5553,0.4393,0.5756,,period_s2
+genre,logistic regression,1536,5848,0.5438,0.323,0.2624,,0.3798,period_s2
+genre,boosted trees,1536,5848,0.6347,0.343,0.3063,,0.3997,period_s2
+genre,logistic regression,24,5848,0.5197,0.3376,0.2617,,0.3326,period_s2
+genre,boosted trees,24,5848,0.5988,0.3451,0.2921,,0.4075,period_s2
 period,logistic regression,1536,6667,0.579,0.4849,0.4247,0.4697,,published_224
 period,boosted trees,1536,6667,0.655,0.4137,0.4348,0.4022,,published_224
 period,logistic regression,24,6667,0.3384,0.4439,0.2155,0.4598,,published_224

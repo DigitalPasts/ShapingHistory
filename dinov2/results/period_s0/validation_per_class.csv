@@ -1,0 +1,136 @@
+task,classifier,numbers,label,recall
+period,logistic regression,1536,Achaemenid,0.4529
+period,logistic regression,1536,ED I-II,0.2778
+period,logistic regression,1536,ED IIIa,0.3793
+period,logistic regression,1536,ED IIIb,0.5583
+period,logistic regression,1536,Early Old Babylonian,0.2101
+period,logistic regression,1536,Ebla,0.6429
+period,logistic regression,1536,Hellenistic,0.3
+period,logistic regression,1536,Lagash II,0.0833
+period,logistic regression,1536,Middle Assyrian,0.3894
+period,logistic regression,1536,Middle Babylonian,0.4007
+period,logistic regression,1536,Neo-Assyrian,0.8786
+period,logistic regression,1536,Neo-Babylonian,0.4813
+period,logistic regression,1536,Old Akkadian,0.5246
+period,logistic regression,1536,Old Assyrian,0.694
+period,logistic regression,1536,Old Babylonian,0.3643
+period,logistic regression,1536,Proto-Elamite,0.5507
+period,logistic regression,1536,Ur III,0.7354
+period,logistic regression,1536,Uruk III,0.4762
+period,logistic regression,1536,Uruk IV,0.7
+period,boosted trees,1536,Achaemenid,0.4471
+period,boosted trees,1536,ED I-II,0.1111
+period,boosted trees,1536,ED IIIa,0.3793
+period,boosted trees,1536,ED IIIb,0.6667
+period,boosted trees,1536,Early Old Babylonian,0.1092
+period,boosted trees,1536,Ebla,0.6429
+period,boosted trees,1536,Hellenistic,0.2
+period,boosted trees,1536,Lagash II,0.0833
+period,boosted trees,1536,Middle Assyrian,0.3628
+period,boosted trees,1536,Middle Babylonian,0.4879
+period,boosted trees,1536,Neo-Assyrian,0.895
+period,boosted trees,1536,Neo-Babylonian,0.5533
+period,boosted trees,1536,Old Akkadian,0.4699
+period,boosted trees,1536,Old Assyrian,0.6791
+period,boosted trees,1536,Old Babylonian,0.5515
+period,boosted trees,1536,Proto-Elamite,0.5942
+period,boosted trees,1536,Ur III,0.8093
+period,boosted trees,1536,Uruk III,0.4444
+period,boosted trees,1536,Uruk IV,0.7
+period,logistic regression,24,Achaemenid,0.5176
+period,logistic regression,24,ED I-II,0.6111
+period,logistic regression,24,ED IIIa,0.5517
+period,logistic regression,24,ED IIIb,0.5583
+period,logistic regression,24,Early Old Babylonian,0.2857
+period,logistic regression,24,Ebla,0.8571
+period,logistic regression,24,Hellenistic,0.5
+period,logistic regression,24,Lagash II,0.5833
+period,logistic regression,24,Middle Assyrian,0.4513
+period,logistic regression,24,Middle Babylonian,0.3562
+period,logistic regression,24,Neo-Assyrian,0.8281
+period,logistic regression,24,Neo-Babylonian,0.4438
+period,logistic regression,24,Old Akkadian,0.4317
+period,logistic regression,24,Old Assyrian,0.7164
+period,logistic regression,24,Old Babylonian,0.2397
+period,logistic regression,24,Proto-Elamite,0.7246
+period,logistic regression,24,Ur III,0.6213
+period,logistic regression,24,Uruk III,0.6032
+period,logistic regression,24,Uruk IV,0.7
+period,boosted trees,24,Achaemenid,0.4412
+period,boosted trees,24,ED I-II,0.1111
+period,boosted trees,24,ED IIIa,0.4483
+period,boosted trees,24,ED IIIb,0.6417
+period,boosted trees,24,Early Old Babylonian,0.1597
+period,boosted trees,24,Ebla,0.7857
+period,boosted trees,24,Hellenistic,0.2
+period,boosted trees,24,Lagash II,0.0833
+period,boosted trees,24,Middle Assyrian,0.4425
+period,boosted trees,24,Middle Babylonian,0.4471
+period,boosted trees,24,Neo-Assyrian,0.8895
+period,boosted trees,24,Neo-Babylonian,0.5303
+period,boosted trees,24,Old Akkadian,0.5191
+period,boosted trees,24,Old Assyrian,0.6642
+period,boosted trees,24,Old Babylonian,0.4125
+period,boosted trees,24,Proto-Elamite,0.6232
+period,boosted trees,24,Ur III,0.7559
+period,boosted trees,24,Uruk III,0.4286
+period,boosted trees,24,Uruk IV,0.7
+period,the model's own layer,1536,Achaemenid,0.5765
+period,the model's own layer,1536,ED I-II,0.3889
+period,the model's own layer,1536,ED IIIa,0.4483
+period,the model's own layer,1536,ED IIIb,0.5583
+period,the model's own layer,1536,Early Old Babylonian,0.2689
+period,the model's own layer,1536,Ebla,0.9286
+period,the model's own layer,1536,Hellenistic,0.55
+period,the model's own layer,1536,Lagash II,0.4167
+period,the model's own layer,1536,Middle Assyrian,0.4602
+period,the model's own layer,1536,Middle Babylonian,0.2653
+period,the model's own layer,1536,Neo-Assyrian,0.8772
+period,the model's own layer,1536,Neo-Babylonian,0.3631
+period,the model's own layer,1536,Old Akkadian,0.3443
+period,the model's own layer,1536,Old Assyrian,0.7463
+period,the model's own layer,1536,Old Babylonian,0.3578
+period,the model's own layer,1536,Proto-Elamite,0.7536
+period,the model's own layer,1536,Ur III,0.4681
+period,the model's own layer,1536,Uruk III,0.6667
+period,the model's own layer,1536,Uruk IV,0.7
+genre,logistic regression,1536,Administrative,0.6044
+genre,logistic regression,1536,Divination,0.3709
+genre,logistic regression,1536,Historiography,0.0
+genre,logistic regression,1536,Legal,0.4159
+genre,logistic regression,1536,Letter,0.4704
+genre,logistic regression,1536,Lexicography,0.384
+genre,logistic regression,1536,Literature,0.2969
+genre,logistic regression,1536,Magic,0.1852
+genre,logistic regression,1536,Monumental,0.26
+genre,logistic regression,1536,Technical,0.1685
+genre,boosted trees,1536,Administrative,0.7288
+genre,boosted trees,1536,Divination,0.6291
+genre,boosted trees,1536,Historiography,0.0
+genre,boosted trees,1536,Legal,0.4354
+genre,boosted trees,1536,Letter,0.4677
+genre,boosted trees,1536,Lexicography,0.452
+genre,boosted trees,1536,Literature,0.3688
+genre,boosted trees,1536,Magic,0.0741
+genre,boosted trees,1536,Monumental,0.16
+genre,boosted trees,1536,Technical,0.0
+genre,logistic regression,24,Administrative,0.5756
+genre,logistic regression,24,Divination,0.6093
+genre,logistic regression,24,Historiography,0.1429
+genre,logistic regression,24,Legal,0.4071
+genre,logistic regression,24,Letter,0.3145
+genre,logistic regression,24,Lexicography,0.544
+genre,logistic regression,24,Literature,0.2438
+genre,logistic regression,24,Magic,0.1852
+genre,logistic regression,24,Monumental,0.34
+genre,logistic regression,24,Technical,0.0112
+genre,boosted trees,24,Administrative,0.68
+genre,boosted trees,24,Divination,0.5629
+genre,boosted trees,24,Historiography,0.0
+genre,boosted trees,24,Legal,0.4602
+genre,boosted trees,24,Letter,0.422
+genre,boosted trees,24,Lexicography,0.456
+genre,boosted trees,24,Literature,0.2688
+genre,boosted trees,24,Magic,0.0741
+genre,boosted trees,24,Monumental,0.18
+genre,boosted trees,24,Technical,0.0337
