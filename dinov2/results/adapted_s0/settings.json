@@ -1,0 +1,16 @@
+{
+ "seed": 0,
+ "epochs": 5,
+ "batch": 64,
+ "lr": 0.0001,
+ "rank": 8,
+ "workers": 8,
+ "limit": null,
+ "tag": "",
+ "out": "../runs",
+ "kind": "adapted",
+ "start": "vit_base_patch14_dinov2.lvd142m",
+ "device": "cuda",
+ "torch": "2.16.0+cu132",
+ "train": 46652
+}

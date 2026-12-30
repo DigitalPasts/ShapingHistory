@@ -40,6 +40,7 @@ def make_cache():
         assert a.shape == (512, 512), f
         out[i] = np.packbits(a > 127, axis=1)
     out.flush()
+    del out
     os.replace(f'{CACHE}/bits.tmp.npy', f'{CACHE}/bits.npy')
     print(len(t), 'tablets ready in', CACHE)
 
