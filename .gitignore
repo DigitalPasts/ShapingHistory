@@ -184,3 +184,7 @@ memory/
 
 # Literature PDFs (too large for git)
 paper/literature/
+
+# DINOv2 training (dinov2/)
+dinov2/cache/
+dinov2/runs/

@@ -7,6 +7,7 @@ Publication: https://arxiv.org/abs/2406.04039
 ## Table of Contents
 
 - [Introduction](#introduction)
+- [DINOv2 training (December 2026)](#dinov2-training-december-2026)
 - [Setup & Installation](#setup--installation)
 - [Usage](#usage)
 - [Results](#results)
@@ -15,6 +16,10 @@ Publication: https://arxiv.org/abs/2406.04039
 ## Introduction
 
 Cuneiform writing from ancient Mesopotamia offers invaluable insights into ancient civilizations. However, many of these clay tablets remain undated due to the scarcity of experts and established guidelines. Our project aims to automate and standardize the dating process using machine learning, specifically deep learning techniques based on generative modeling.
+
+## DINOv2 training (December 2026)
+
+The redrawn silhouettes, labels, code and instructions for training DINOv2 on tablet period and genre are in [`dinov2/`](dinov2/README.md). They are independent of the numbered notebooks, which belong to the 2024 paper.
 
 ## Setup & Installation
 
